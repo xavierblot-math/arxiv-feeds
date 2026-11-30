@@ -4,7 +4,39 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 29 Nov 2026 23:43:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:28:26 +0000</lastBuildDate>
+    <item>
+      <title>All-genus equivalence between $\mathbb{P}^1$ and resolved conifold with diagonal and anti-diagonal actions via topological recursion</title>
+      <link>https://arxiv.org/abs/2611.35709</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.35709</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Dingkang Xiong, Jinghao Yu, Jian Zhou</author>
+      <description>&lt;p&gt;&lt;b&gt;Dingkang Xiong, Jinghao Yu, Jian Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math-ph, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Liu--Yang--Zhang--Zhou (LYZZ) conjectures relating the descendant Gromov--Witten partition functions of \(\mathbb P^1\) and the equivariant resolved conifold with two torus actions through linear changes of dilaton-shifted coordinates on their big phase spaces. We prove the transformation for the anti-diagonal torus action and establish a Hodge-twisted version for the diagonal torus action via Eynard--Orantin topological recursion. In particular, we provide the spectral curve for the resolved conifold with the anti-diagonal torus action and the diagonal torus action with Hodge twists.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.35709"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>On the symplectic deformation invariance of Kodaira dimension for threefolds</title>
+      <link>https://arxiv.org/abs/2611.37066</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37066</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Jingcao Wu</author>
+      <description>&lt;p&gt;&lt;b&gt;Jingcao Wu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math.SG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the symplectic deformation invariance of Kodaira dimension for smooth projective threefolds. We give a cohomological criterion for recovering the pullback of the canonical class of a smooth model and apply it to iterated point blow-ups. This yields an invariance result for non-uniruled threefolds whose canonical classes are divisible by two modulo torsion. We also discuss local Gromov--Witten invariants of divisorial contractions and the additional questions that arise for curve centres.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.37066"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Correspondence between Gravitational Virtual Structure Constants and Gravitational Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces</title>
+      <link>https://arxiv.org/abs/2611.37147</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37147</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Masao Jinzenji</author>
+      <description>&lt;p&gt;&lt;b&gt;Masao Jinzenji&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper, we clarify the relation between the generalized hypergeometric functions used in the mirror computation of a Calabi-Yau hypersurface in $CP^{k-1}$ and gravitational Gromov-Witten invariants of a certain type. As a result, we give a proof of Givental&amp;#x27;s version of the mirror theorem for the Calabi-Yau hypersurface from the point of view of virtual structure constants. Our result also includes an extension of Givental&amp;#x27;s version of the mirror theorem. Moreover, we define ``ghost Gromov-Witten invariants&amp;#x27;&amp;#x27; $\langle {\cal O}_{h^{k-2}}{\cal O}_{h^{-1}}\rangle_{0,d}$ and discuss their properties in the last part of this paper.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.37147"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Genus-one Landau-Ginzburg-Saito theory for descendant Gromov-Witten theory on the projective line</title>
+      <link>https://arxiv.org/abs/2611.36915</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36915</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Vyacheslav Lysov</author>
+      <description>&lt;p&gt;&lt;b&gt;Vyacheslav Lysov&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math-ph, hep-th, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We define the genus-one correlation functions for the descendants in the Landau-Ginzburg-Saito theory. We show that the correlation functions obey puncture, divisor, dilaton, and genus-one topological recursion relations. We define a mirror map for the genus-one observables. We prove that the genus-one LGS correlation functions of the mirror observables are equal to the genus-one GW invariants on the projective line with descendants.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.36915"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Genus one mirror symmetry and surfaces with trivial first Chern class</title>
       <link>https://arxiv.org/abs/2611.34594</link>

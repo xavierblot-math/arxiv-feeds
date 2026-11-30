@@ -4,7 +4,47 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 29 Nov 2026 23:43:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:28:26 +0000</lastBuildDate>
+    <item>
+      <title>All-genus equivalence between $\mathbb{P}^1$ and resolved conifold with diagonal and anti-diagonal actions via topological recursion</title>
+      <link>https://arxiv.org/abs/2611.35709</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.35709</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Dingkang Xiong, Jinghao Yu, Jian Zhou</author>
+      <description>&lt;p&gt;&lt;b&gt;Dingkang Xiong, Jinghao Yu, Jian Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: topological recursion · math.AG, math-ph, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Liu--Yang--Zhang--Zhou (LYZZ) conjectures relating the descendant Gromov--Witten partition functions of \(\mathbb P^1\) and the equivariant resolved conifold with two torus actions through linear changes of dilaton-shifted coordinates on their big phase spaces. We prove the transformation for the anti-diagonal torus action and establish a Hodge-twisted version for the diagonal torus action via Eynard--Orantin topological recursion. In particular, we provide the spectral curve for the resolved conifold with the anti-diagonal torus action and the diagonal torus action with Hodge twists.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.35709"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Correspondence between Gravitational Virtual Structure Constants and Gravitational Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces</title>
+      <link>https://arxiv.org/abs/2611.37147</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37147</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Masao Jinzenji</author>
+      <description>&lt;p&gt;&lt;b&gt;Masao Jinzenji&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Givental · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper, we clarify the relation between the generalized hypergeometric functions used in the mirror computation of a Calabi-Yau hypersurface in $CP^{k-1}$ and gravitational Gromov-Witten invariants of a certain type. As a result, we give a proof of Givental&amp;#x27;s version of the mirror theorem for the Calabi-Yau hypersurface from the point of view of virtual structure constants. Our result also includes an extension of Givental&amp;#x27;s version of the mirror theorem. Moreover, we define ``ghost Gromov-Witten invariants&amp;#x27;&amp;#x27; $\langle {\cal O}_{h^{k-2}}{\cal O}_{h^{-1}}\rangle_{0,d}$ and discuss their properties in the last part of this paper.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.37147"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Genus-one Landau-Ginzburg-Saito theory for descendant Gromov-Witten theory on the projective line</title>
+      <link>https://arxiv.org/abs/2611.36915</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36915</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Vyacheslav Lysov</author>
+      <description>&lt;p&gt;&lt;b&gt;Vyacheslav Lysov&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: topological recursion · math-ph, hep-th, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We define the genus-one correlation functions for the descendants in the Landau-Ginzburg-Saito theory. We show that the correlation functions obey puncture, divisor, dilaton, and genus-one topological recursion relations. We define a mirror map for the genus-one observables. We prove that the genus-one LGS correlation functions of the mirror observables are equal to the genus-one GW invariants on the projective line with descendants.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.36915"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>$\mathcal{N}=2^*$ Partition Function on $\mathbb{S}^4$ and Gauss-deformed Zeta functions</title>
+      <link>https://arxiv.org/abs/2611.37723</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37723</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Timoth\'e Alezraa, Stefan Hohenegger, Taro Kimura</author>
+      <description>&lt;p&gt;&lt;b&gt;Timoth\&amp;#x27;e Alezraa, Stefan Hohenegger, Taro Kimura&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: resurgence · hep-th, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Using localisation techniques, the partition function of $\mathcal{N}=2^*$ Super-Yang-Mills theory on $\mathbb{S}^4$ with gauge group $U(2)$, can be computed explicitly in integral form. At any fixed order in the mass expansion, its contributions take the form of asymptotic series in the gauge coupling, with vanishing radius of convergence. Resurgence techniques can be further used to provide physical meaning to these expansions, however, the resulting expressions generally remain complicated (albeit convergent) series. In this work, focusing on the perturbative contribution to the partition function, we propose to alternatively regularise the asymptotic series, which allows us to express them as finite combinations of \emph{Gauss-deformed zeta functions}. These functions resemble Mellin representations of the Riemann zeta function supplemented by Gaussian kernels. Further organising the mass expansion according to the \emph{depth} of these functions, allows us to express the leading terms in a remarkably compact form. Moreover, this organisation reveals non-trivial relations among specific contributions of the perturbative partition function.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.37723"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A new formalism for spin alignment with off-shell effects</title>
+      <link>https://arxiv.org/abs/2611.37467</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37467</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Wen-Bo Dong, Yi-Liang Yin, Qun Wang</author>
+      <description>&lt;p&gt;&lt;b&gt;Wen-Bo Dong, Yi-Liang Yin, Qun Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-ph, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop a new formalism for studying spin alignment, which can include the off-shell correction and the $\mathcal{O}(\partial)$ contribution in a self-consistent way. This formalism is based on the Dyson-Schwinger equations expanded to the leading and next-to-leading orders of space-time gradient expansion on a closed time path contour. In addition to the well-studied Poisson bracket term, we systematically include the less-explored intrinsic gradient corrections to self-energies. Instead of reducing these equations into spin Boltzmann equations with the quasi-particle approximation, we solve them directly and obtain the formal solutions order by order in gradient expansion. Applying this formalism to the $\rho$ meson in a pion gas, we find that the spin alignment can arise from the difference between the longitudinal and transverse spectral components at leading order and from thermal shear at the next-to-leading order. Although Poisson bracket and next-to-leading order self-energy generate the non-vanishing thermal vorticity contribution individually, these contributions cancel precisely when combined, leading to no contribution to spin alignment induced at first order in thermal vorticity. We also make a numerical calculation and our numerical results suggest that the thermal shear may induce a significant spin alignment.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.37467"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Colored Jones polynomial of figure eight knot and non-perturbative topological recursion</title>
       <link>https://arxiv.org/abs/2611.34110</link>

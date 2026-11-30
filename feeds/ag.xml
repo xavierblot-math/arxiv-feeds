@@ -4,7 +4,15 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 29 Nov 2026 23:43:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:28:26 +0000</lastBuildDate>
+    <item>
+      <title>Purity and Quot schemes on surfaces</title>
+      <link>https://arxiv.org/abs/2611.37716</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37716</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Shivang Jindal, Archi Kaushik, Sergej Monavari, Andrea T. Ricolfi, Sebastian Schlegel Mejia</author>
+      <description>&lt;p&gt;&lt;b&gt;Shivang Jindal, Archi Kaushik, Sergej Monavari, Andrea T. Ricolfi, Sebastian Schlegel Mejia&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Sergej Monavari · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $S$ be a smooth quasiprojective surface and let ${\mathscr E}$ be a locally free sheaf on $S$. Our main result is that the pushforward of the constant mixed Hodge module on the Quot scheme of points $\mathsf{Quot}^n({\mathscr E})$ to the symmetric product $\mathsf{Sym}^{n}(S)$ is pure. Furthermore, we completely determine the decomposition theorem for the Quot-to-Chow morphism, generalizing the work of G\&amp;quot;ottsche--Soergel for Hilbert schemes. We deduce several consequences: for instance, (i) we compute the Hodge--Deligne series of $\mathsf{Quot}^n({\mathscr E})$, generalizing G\&amp;quot;ottsche&amp;#x27;s formula for Hilbert schemes to higher ranks, (ii) we give a positive answer to an open question of Mozgovoy, by showing that the cohomology of $\mathsf{Quot}^n({\mathscr E})$ is pure whenever the cohomology of $S$ is pure, (iii) we prove a Kirwan surjectivity result in Borel--Moore homology for Quot schemes on surfaces, and (iv) we reprove a result of Davison, on the purity of the Borel--Moore homology of the stack of $0$-dimensional coherent sheaves on $S$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.37716"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Invariance of log plurigenera in families of compact K\"ahler manifolds</title>
       <link>https://arxiv.org/abs/2611.34933</link>

@@ -4,7 +4,15 @@
     <title>arXiv – Mathematical Physics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 29 Nov 2026 23:43:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:28:26 +0000</lastBuildDate>
+    <item>
+      <title>All-genus equivalence between $\mathbb{P}^1$ and resolved conifold with diagonal and anti-diagonal actions via topological recursion</title>
+      <link>https://arxiv.org/abs/2611.35709</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.35709</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Dingkang Xiong, Jinghao Yu, Jian Zhou</author>
+      <description>&lt;p&gt;&lt;b&gt;Dingkang Xiong, Jinghao Yu, Jian Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Jian Zhou · math.AG, math-ph, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Liu--Yang--Zhang--Zhou (LYZZ) conjectures relating the descendant Gromov--Witten partition functions of \(\mathbb P^1\) and the equivariant resolved conifold with two torus actions through linear changes of dilaton-shifted coordinates on their big phase spaces. We prove the transformation for the anti-diagonal torus action and establish a Hodge-twisted version for the diagonal torus action via Eynard--Orantin topological recursion. In particular, we provide the spectral curve for the resolved conifold with the anti-diagonal torus action and the diagonal torus action with Hodge twists.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.35709"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Colored Jones polynomial of figure eight knot and non-perturbative topological recursion</title>
       <link>https://arxiv.org/abs/2611.34110</link>
