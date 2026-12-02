@@ -4,7 +4,47 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:28:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:20:31 +0000</lastBuildDate>
+    <item>
+      <title>Exotic complex structure on $\mathbb{CP}^{6}$</title>
+      <link>https://arxiv.org/abs/2611.38819</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.38819</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Kefeng Liu, Wei Xia, Hao Xu</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Wei Xia, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG, math.DG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;There exist exotic complex structures on $\mathbb{CP}^{6}$. We obtain them from the family of complex six-spheres constructed by Alp\&amp;quot;oge, for which Engel gives a self-contained proof. For every complex threefold diffeomorphic to $S^6$, we give an explicit smooth model for its Hilbert square and exceptional divisor as the pair $(\mathbb{CP}^6,Q^5)$. The sixfold has primitive first Chern class, whereas the first Chern class of standard $\mathbb{CP}^{6}$ is seven times the hyperplane class. We show that the resulting complex structure is not tamed by any symplectic form, and that under a numerical condition the Hilbert square determines its underlying complex threefold. We relate this construction to rigidity theorems for projective space and study its higher-dimensional analogues.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.38819"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kahler-Einstein metrics on quartic hypersurfaces</title>
+      <link>https://arxiv.org/abs/2611.38927</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.38927</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Kefeng Liu, Hao Xu</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove K-stability, and hence the existence of K\&amp;quot;ahler--Einstein metrics, for all smooth quartic Fano hypersurfaces.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.38927"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gromov--Witten Theory of Smooth Pairs via Projective Bundles</title>
+      <link>https://arxiv.org/abs/2611.40305</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.40305</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Yu Wang, Fenglong You</author>
+      <description>&lt;p&gt;&lt;b&gt;Yu Wang, Fenglong You&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Fenglong You · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \(P=\mathbb P_X(\mathcal O_X(-D)\oplus\mathcal O_X)\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \cite{WY} without a nefness assumption on $D$. As a corollary, we also have a log--orbifold correspondence for these invariants of the projective bundle \(P\) when $D$ is nef.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.40305"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Good minimal models and termination with scaling for compact K\"ahler pairs</title>
+      <link>https://arxiv.org/abs/2611.41013</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.41013</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Zhengyu Hu, Kefeng Liu</author>
+      <description>&lt;p&gt;&lt;b&gt;Zhengyu Hu, Kefeng Liu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;The good divisorial Zariski decomposition (GZD) asserts that if $(X,B)$ is a log smooth compact K\&amp;quot;ahler pair with boundary $\mathbb{Q}$-divisor $B$ and $K_X+B$ is pseudoeffective, then on some modification $\mu\colon W\to X$ the divisorial Zariski decomposition $\mu^*(K_X+B)\sim_{\mathbb{Q}} P+N$ has semiample positive part $P$. This was proved by OpenAI in a preprint. Assuming (GZD), we prove that a log canonical pair $(X,B)$ on a normal compact K\&amp;quot;ahler space has a good minimal model or a Mori fibre space. We also prove that any minimal model program for $K_X+B$ with K\&amp;quot;ahler scaling terminates if $(X,B)$ is a divisorial log terminal pair and $X$ is globally strongly $\mathbb{Q}$-factorial. In both results the boundary $B$ may have real coefficients.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.41013"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One-fibre determination and maximal domains for projectively flat Finsler metrics</title>
+      <link>https://arxiv.org/abs/2611.39656</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.39656</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Benling Li, Kefeng Liu, Liangdi Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Benling Li, Kefeng Liu, Liangdi Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In the regular case, Hilbert&amp;#x27;s fourth problem asks for the classification of projectively flat Finsler metrics. For constant flag curvature, the local classification determines the metric from the restrictions of the metric and its projective factor to one tangent fibre; in nonpositive curvature this is unconditional, while in positive curvature it requires the metric to admit a complex extension. We remove this requirement: smooth solutions are automatically real analytic, and smooth data admit a local solution exactly when real analytic. Hence the metric and its projective factor on one fibre determine every solution on any connected coordinate domain, with no completeness assumption. Without completeness we also determine the maximal connected base domain on which the equivalent scalar equation has a smooth solution in every nonzero direction; it is convex, explicit, and contains the strong-convexity locus. For equal Randers data we compute this locus in every dimension: at and beyond a critical parameter it consists of two convex components. For general data, however, a component of the locus need not be convex in dimensions at least three; we give a Hilbert-metric example.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.39656"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Purity and Quot schemes on surfaces</title>
       <link>https://arxiv.org/abs/2611.37716</link>

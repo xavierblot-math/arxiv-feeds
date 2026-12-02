@@ -4,7 +4,55 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:28:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:20:31 +0000</lastBuildDate>
+    <item>
+      <title>Gromov--Witten Theory of Smooth Pairs via Projective Bundles</title>
+      <link>https://arxiv.org/abs/2611.40305</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.40305</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Yu Wang, Fenglong You</author>
+      <description>&lt;p&gt;&lt;b&gt;Yu Wang, Fenglong You&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \(P=\mathbb P_X(\mathcal O_X(-D)\oplus\mathcal O_X)\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \cite{WY} without a nefness assumption on $D$. As a corollary, we also have a log--orbifold correspondence for these invariants of the projective bundle \(P\) when $D$ is nef.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.40305"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Convergence of Gromov-Witten potentials by localization</title>
+      <link>https://arxiv.org/abs/2611.41362</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.41362</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Hiroshi Iritani</author>
+      <description>&lt;p&gt;&lt;b&gt;Hiroshi Iritani&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math.SG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the equivariant genus-g descendant Gromov-Witten potential of a smooth projective variety X is a convergent power series in infinitely many variables for each g, provided that X is equipped with a torus action with only isolated fixed points and isolated 1-dimensional orbits.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.41362"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Long-time asymptotic behavior of the defocusing mKdV equation with a finite-genus algebro-geometric background</title>
+      <link>https://arxiv.org/abs/2611.38413</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.38413</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Engui Fan, Yuan Li, Yiling Yang</author>
+      <description>&lt;p&gt;&lt;b&gt;Engui Fan, Yuan Li, Yiling Yang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · math-ph, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper, we investigate long-time asymptotics of the defocusing modified Korteweg--de Vries equation with a finite-genus algebro-geometric background by utilizing the nonlinear steepest descent analysis. With the critical lines, we divide the $(x,t)$-half plane into four types of asymptotic regions $\mathcal{T}_{\mathrm{I}}$--$\mathcal{T}_{\mathrm{IV}}$ for both even and odd genus, as well as an additional central transition region $\mathcal{T}_{\mathrm{0}}$ for odd genus. Among them, the regions $\mathcal{T}_{\mathrm{III}}$ and $\mathcal{T}_{\mathrm{IV}}$ are the Zakharov-Manakov region and the fast decaying region, respectively. While in two transition regions $\mathcal{T}_{\mathrm{I}}$ and $\mathcal{T}_{\mathrm{II}}$ where the two symmetric saddle points approach their respective branch points, the long-time asymptotics can be expressed in terms of the solution of a Painlev\&amp;#x27;e XXXIV model. In the transition $\mathcal{T}_{\mathrm{0}}$ where the two real saddle points coalesce at the originfor odd genus, the long-time asymptotics can be described by the Painlev\&amp;#x27;e II transcendent.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.38413"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Non-Linear Schr\"odinger and Korteweg-de Vries from 4d Chern-Simons Theory</title>
+      <link>https://arxiv.org/abs/2611.39230</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.39230</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Roland Bittleston</author>
+      <description>&lt;p&gt;&lt;b&gt;Roland Bittleston&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · hep-th, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We realise the non-linear Schr\&amp;quot;odinger and Korteweg-de Vries equations as reductions of four-dimensional Chern-Simons theory with gauge group $\mathrm{SL}_2(\mathbb{C})$, spectral curve $\mathbb{CP}^1$ and meromorphic one-form $\mathrm{d}z$. The construction uses singular boundary conditions at the double pole at infinity, together with compensating source terms that give a well-defined variational problem. We derive the Lax connections and two-dimensional actions of both models and identify compatible real structures. We then introduce a broader family of singular boundary conditions determined by a rank-one nilpotent endomorphism of $T^*\Sigma$. Under suitable reality and non-degeneracy assumptions, we show that these variational problems are locally equivalent to the NLS or KdV constructions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.39230"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Remarks on the complete integrability of the $A_\pm$ equation</title>
+      <link>https://arxiv.org/abs/2611.40070</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.40070</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Yarema Prykarpatskyy</author>
+      <description>&lt;p&gt;&lt;b&gt;Yarema Prykarpatskyy&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Korteweg-de Vries · nlin.SI · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the integrability properties of Alexeyev&amp;#x27;s $A_\pm$ equation by means of the gradient-holonomic approach. The Lax--Noether equation is investigated, and the first coefficients of its asymptotic solution are explicitly calculated. For the $A_+$ equation, two compatible formal Hamiltonian operators are constructed directly by the gradient-holonomic scheme using the conservation laws, and the corresponding recursion operator is obtained. A logarithmic point transformation identifies the equation on the nonvanishing branch with the Calogero--Degasperis--Fokas family. A differential substitution into the Korteweg--de Vries equation provides an independent construction of infinitely many local conservation laws, with functional independence of arbitrary finite initial subfamilies on suitable open sets. A combined Lax representation is established on the positive periodic branch. The distinction between the formal bi-Hamiltonian representation and its periodic realization is discussed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.40070"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hamiltonian Legendrian Curve Flows in Sasakian 3-Space Forms: mKdV equations and pseudo-Hermitian Geometry</title>
+      <link>https://arxiv.org/abs/2611.39360</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.39360</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Shimpei Kobayashi</author>
+      <description>&lt;p&gt;&lt;b&gt;Shimpei Kobayashi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Hamiltonian flow of horizontal length on closed Legendrian curves in three-dimensional Sasakian space forms. In the Heisenberg group, the contact volume induces a symplectic form for the classical planar filament flow on curves of zero signed area. Throughout the Sasakian family, the Tanaka--Webster curvature satisfies the focusing modified Korteweg--de Vries equation up to a translation in arclength. We characterize the periodic curvature profiles that give closed curves moving by ambient isometries in the Heisenberg group, and construct two families in the universal cover of the real special linear group of degree two. In both spaces the projected curve must close, and its horizontal lift then closes precisely when the signed area vanishes. In the Heisenberg group the zero-area locus is a single real-analytic graph joining the translating figure-eight to the small-amplitude limit. Every rational rotation number strictly between zero and one occurs as the turn per curvature period of a closed rotating curve. In the hyperbolic model we obtain a real-analytic family of closed curves moved by boosts and, for each such rational turn, closed rotating curves at all sufficiently large curvature scales. In both models, for every rational turn sufficiently close to a full turn from below, a lifted rotation sweeps out an embedded torus, at sufficiently large curvature scales in the hyperbolic model.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.39360"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>All-genus equivalence between $\mathbb{P}^1$ and resolved conifold with diagonal and anti-diagonal actions via topological recursion</title>
       <link>https://arxiv.org/abs/2611.35709</link>
@@ -12,6 +60,14 @@
       <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
       <author>Dingkang Xiong, Jinghao Yu, Jian Zhou</author>
       <description>&lt;p&gt;&lt;b&gt;Dingkang Xiong, Jinghao Yu, Jian Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math-ph, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Liu--Yang--Zhang--Zhou (LYZZ) conjectures relating the descendant Gromov--Witten partition functions of \(\mathbb P^1\) and the equivariant resolved conifold with two torus actions through linear changes of dilaton-shifted coordinates on their big phase spaces. We prove the transformation for the anti-diagonal torus action and establish a Hodge-twisted version for the diagonal torus action via Eynard--Orantin topological recursion. In particular, we provide the spectral curve for the resolved conifold with the anti-diagonal torus action and the diagonal torus action with Hodge twists.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.35709"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Genus-one Landau-Ginzburg-Saito theory for descendant Gromov-Witten theory on the projective line</title>
+      <link>https://arxiv.org/abs/2611.36915</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36915</guid>
+      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
+      <author>Vyacheslav Lysov</author>
+      <description>&lt;p&gt;&lt;b&gt;Vyacheslav Lysov&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math-ph, hep-th, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We define the genus-one correlation functions for the descendants in the Landau-Ginzburg-Saito theory. We show that the correlation functions obey puncture, divisor, dilaton, and genus-one topological recursion relations. We define a mirror map for the genus-one observables. We prove that the genus-one LGS correlation functions of the mirror observables are equal to the genus-one GW invariants on the projective line with descendants.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.36915"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>On the symplectic deformation invariance of Kodaira dimension for threefolds</title>
@@ -28,14 +84,6 @@
       <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
       <author>Masao Jinzenji</author>
       <description>&lt;p&gt;&lt;b&gt;Masao Jinzenji&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper, we clarify the relation between the generalized hypergeometric functions used in the mirror computation of a Calabi-Yau hypersurface in $CP^{k-1}$ and gravitational Gromov-Witten invariants of a certain type. As a result, we give a proof of Givental&amp;#x27;s version of the mirror theorem for the Calabi-Yau hypersurface from the point of view of virtual structure constants. Our result also includes an extension of Givental&amp;#x27;s version of the mirror theorem. Moreover, we define ``ghost Gromov-Witten invariants&amp;#x27;&amp;#x27; $\langle {\cal O}_{h^{k-2}}{\cal O}_{h^{-1}}\rangle_{0,d}$ and discuss their properties in the last part of this paper.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.37147"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Genus-one Landau-Ginzburg-Saito theory for descendant Gromov-Witten theory on the projective line</title>
-      <link>https://arxiv.org/abs/2611.36915</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.36915</guid>
-      <pubDate>Mon, 30 Nov 2026 18:28:01 +0000</pubDate>
-      <author>Vyacheslav Lysov</author>
-      <description>&lt;p&gt;&lt;b&gt;Vyacheslav Lysov&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math-ph, hep-th, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We define the genus-one correlation functions for the descendants in the Landau-Ginzburg-Saito theory. We show that the correlation functions obey puncture, divisor, dilaton, and genus-one topological recursion relations. We define a mirror map for the genus-one observables. We prove that the genus-one LGS correlation functions of the mirror observables are equal to the genus-one GW invariants on the projective line with descendants.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.36915"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Genus one mirror symmetry and surfaces with trivial first Chern class</title>

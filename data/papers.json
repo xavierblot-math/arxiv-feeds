@@ -7295,5 +7295,479 @@
   "seen": "2026-11-30T18:28:01.666726+00:00",
   "summary": "Using localisation techniques, the partition function of $\\mathcal{N}=2^*$ Super-Yang-Mills theory on $\\mathbb{S}^4$ with gauge group $U(2)$, can be computed explicitly in integral form. At any fixed order in the mass expansion, its contributions take the form of asymptotic series in the gauge coupling, with vanishing radius of convergence. Resurgence techniques can be further used to provide physical meaning to these expansions, however, the resulting expressions generally remain complicated (albeit convergent) series. In this work, focusing on the perturbative contribution to the partition function, we propose to alternatively regularise the asymptotic series, which allows us to express them as finite combinations of \\emph{Gauss-deformed zeta functions}. These functions resemble Mellin representations of the Riemann zeta function supplemented by Gaussian kernels. Further organising the mass expansion according to the \\emph{depth} of these functions, allows us to express the leading terms in a remarkably compact form. Moreover, this organisation reveals non-trivial relations among specific contributions of the perturbative partition function.",
   "title": "$\\mathcal{N}=2^*$ Partition Function on $\\mathbb{S}^4$ and Gauss-deformed Zeta functions"
+ },
+ "2611.38386": {
+  "announce": "cross",
+  "authors": [
+   "Eli Hawkins",
+   "Kasia Rejzner",
+   "Stav Zalel"
+  ],
+  "cats": [
+   "math-ph",
+   "hep-th",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "star product"
+   ]
+  },
+  "id": "2611.38386",
+  "link": "https://arxiv.org/abs/2611.38386",
+  "matched": [
+   "star product"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We explicitly show the equivalence between three approaches to constructing QFT expectation values on a causal set: the operator approach, the path-integral approach and the algebraic approach (using deformation quantisation). In the algebraic approach, observables are modelled as polynomial functionals of off-shell field configurations, and quantisation maps translate star products of functionals into products of field operators; in-in correlators are computed using M{\\o}ller operators, while in-out correlators and matrix elements between particle states use the time-ordering operator applied to the formal $S$-matrix. Evaluating M{\\o}ller operators on a causal set is tractable, and we give examples of how it can be done in practice. We compare diagrammatic computations of M{\\o}ller operators and expectation values of field operators, emphasizing the equivalence of the approaches. We give a double path integral expression for the vacuum expectation value of a M{\\o}ller operator and, more generally, for in-in correlators of anti-causally and causally ordered products of interacting fields. Unlike in the continuum, both sides of these identities are independently well defined.",
+  "title": "Causal set QFT from deformation quantisation"
+ },
+ "2611.38413": {
+  "announce": "cross",
+  "authors": [
+   "Engui Fan",
+   "Yuan Li",
+   "Yiling Yang"
+  ],
+  "cats": [
+   "math-ph",
+   "math.MP",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2611.38413",
+  "link": "https://arxiv.org/abs/2611.38413",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "In this paper, we investigate long-time asymptotics of the defocusing modified Korteweg--de Vries equation with a finite-genus algebro-geometric background by utilizing the nonlinear steepest descent analysis. With the critical lines, we divide the $(x,t)$-half plane into four types of asymptotic regions $\\mathcal{T}_{\\mathrm{I}}$--$\\mathcal{T}_{\\mathrm{IV}}$ for both even and odd genus, as well as an additional central transition region $\\mathcal{T}_{\\mathrm{0}}$ for odd genus. Among them, the regions $\\mathcal{T}_{\\mathrm{III}}$ and $\\mathcal{T}_{\\mathrm{IV}}$ are the Zakharov-Manakov region and the fast decaying region, respectively. While in two transition regions $\\mathcal{T}_{\\mathrm{I}}$ and $\\mathcal{T}_{\\mathrm{II}}$ where the two symmetric saddle points approach their respective branch points, the long-time asymptotics can be expressed in terms of the solution of a Painlev\\'e XXXIV model. In the transition $\\mathcal{T}_{\\mathrm{0}}$ where the two real saddle points coalesce at the originfor odd genus, the long-time asymptotics can be described by the Painlev\\'e II transcendent.",
+  "title": "Long-time asymptotic behavior of the defocusing mKdV equation with a finite-genus algebro-geometric background"
+ },
+ "2611.38819": {
+  "announce": "cross",
+  "authors": [
+   "Kefeng Liu",
+   "Wei Xia",
+   "Hao Xu"
+  ],
+  "cats": [
+   "math.AG",
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2611.38819",
+  "link": "https://arxiv.org/abs/2611.38819",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "There exist exotic complex structures on $\\mathbb{CP}^{6}$. We obtain them from the family of complex six-spheres constructed by Alp\\\"oge, for which Engel gives a self-contained proof. For every complex threefold diffeomorphic to $S^6$, we give an explicit smooth model for its Hilbert square and exceptional divisor as the pair $(\\mathbb{CP}^6,Q^5)$. The sixfold has primitive first Chern class, whereas the first Chern class of standard $\\mathbb{CP}^{6}$ is seven times the hyperplane class. We show that the resulting complex structure is not tamed by any symplectic form, and that under a numerical condition the Hilbert square determines its underlying complex threefold. We relate this construction to rigidity theorems for projective space and study its higher-dimensional analogues.",
+  "title": "Exotic complex structure on $\\mathbb{CP}^{6}$"
+ },
+ "2611.38927": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Hao Xu"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2611.38927",
+  "link": "https://arxiv.org/abs/2611.38927",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We prove K-stability, and hence the existence of K\\\"ahler--Einstein metrics, for all smooth quartic Fano hypersurfaces.",
+  "title": "Kahler-Einstein metrics on quartic hypersurfaces"
+ },
+ "2611.39128": {
+  "announce": "new",
+  "authors": [
+   "A. V. Belitsky"
+  ],
+  "cats": [
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2611.39128",
+  "link": "https://arxiv.org/abs/2611.39128",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We develop a formalism for studying four-point correlation functions of weight-$k$ half-BPS operators in the null limit, i.e., when all nearest-neighbor distances become light-like. We use crossing relations to constrain the form of these correlators. This currently restricts our analysis to cases involving at least one dimension-two operator. The restriction ensures that only one R-symmetry representation propagates in each of the two partial-wave channels of the OPE. Despite this single internal-symmetry representation, the sum receives contributions from a plethora of higher-spin towers that are degenerate at the level of bare dimensions. Interactions lift their degeneracy. In the planar limit, the null frame of the correlator sources a stable gauge-field flux. To tackle the resulting sums, we recast them as averages over the GKP vacuum. Although the spectrum of excitations on the GKP background is well known, we calculate perturbative expansions for the measures and form factors governing the creation and absorption of flux-tube excitations by operator sources. Once these ingredients are fixed, we calculate all remaining correlators through three loops and predict the four-loop contribution for one particular infinite family.",
+  "title": "Flux tube and crossing"
+ },
+ "2611.39230": {
+  "announce": "new",
+  "authors": [
+   "Roland Bittleston"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ],
+   "topics": [
+    "r-KdV"
+   ]
+  },
+  "id": "2611.39230",
+  "link": "https://arxiv.org/abs/2611.39230",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries",
+   "r-KdV"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We realise the non-linear Schr\\\"odinger and Korteweg-de Vries equations as reductions of four-dimensional Chern-Simons theory with gauge group $\\mathrm{SL}_2(\\mathbb{C})$, spectral curve $\\mathbb{CP}^1$ and meromorphic one-form $\\mathrm{d}z$. The construction uses singular boundary conditions at the double pole at infinity, together with compensating source terms that give a well-defined variational problem. We derive the Lax connections and two-dimensional actions of both models and identify compatible real structures. We then introduce a broader family of singular boundary conditions determined by a rank-one nilpotent endomorphism of $T^*\\Sigma$. Under suitable reality and non-degeneracy assumptions, we show that these variational problems are locally equivalent to the NLS or KdV constructions.",
+  "title": "Non-Linear Schr\\\"odinger and Korteweg-de Vries from 4d Chern-Simons Theory"
+ },
+ "2611.39360": {
+  "announce": "new",
+  "authors": [
+   "Shimpei Kobayashi"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2611.39360",
+  "link": "https://arxiv.org/abs/2611.39360",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We study the Hamiltonian flow of horizontal length on closed Legendrian curves in three-dimensional Sasakian space forms. In the Heisenberg group, the contact volume induces a symplectic form for the classical planar filament flow on curves of zero signed area. Throughout the Sasakian family, the Tanaka--Webster curvature satisfies the focusing modified Korteweg--de Vries equation up to a translation in arclength. We characterize the periodic curvature profiles that give closed curves moving by ambient isometries in the Heisenberg group, and construct two families in the universal cover of the real special linear group of degree two. In both spaces the projected curve must close, and its horizontal lift then closes precisely when the signed area vanishes. In the Heisenberg group the zero-area locus is a single real-analytic graph joining the translating figure-eight to the small-amplitude limit. Every rational rotation number strictly between zero and one occurs as the turn per curvature period of a closed rotating curve. In the hyperbolic model we obtain a real-analytic family of closed curves moved by boosts and, for each such rational turn, closed rotating curves at all sufficiently large curvature scales. In both models, for every rational turn sufficiently close to a full turn from below, a lifted rotation sweeps out an embedded torus, at sufficiently large curvature scales in the hyperbolic model.",
+  "title": "Hamiltonian Legendrian Curve Flows in Sasakian 3-Space Forms: mKdV equations and pseudo-Hermitian Geometry"
+ },
+ "2611.39656": {
+  "announce": "new",
+  "authors": [
+   "Benling Li",
+   "Kefeng Liu",
+   "Liangdi Zhang"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2611.39656",
+  "link": "https://arxiv.org/abs/2611.39656",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "In the regular case, Hilbert's fourth problem asks for the classification of projectively flat Finsler metrics. For constant flag curvature, the local classification determines the metric from the restrictions of the metric and its projective factor to one tangent fibre; in nonpositive curvature this is unconditional, while in positive curvature it requires the metric to admit a complex extension. We remove this requirement: smooth solutions are automatically real analytic, and smooth data admit a local solution exactly when real analytic. Hence the metric and its projective factor on one fibre determine every solution on any connected coordinate domain, with no completeness assumption. Without completeness we also determine the maximal connected base domain on which the equivalent scalar equation has a smooth solution in every nonzero direction; it is convex, explicit, and contains the strong-convexity locus. For equal Randers data we compute this locus in every dimension: at and beyond a critical parameter it consists of two convex components. For general data, however, a component of the locus need not be convex in dimensions at least three; we give a Hilbert-metric example.",
+  "title": "One-fibre determination and maximal domains for projectively flat Finsler metrics"
+ },
+ "2611.40070": {
+  "announce": "new",
+  "authors": [
+   "Yarema Prykarpatskyy"
+  ],
+  "cats": [
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2611.40070",
+  "link": "https://arxiv.org/abs/2611.40070",
+  "matched": [
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We study the integrability properties of Alexeyev's $A_\\pm$ equation by means of the gradient-holonomic approach. The Lax--Noether equation is investigated, and the first coefficients of its asymptotic solution are explicitly calculated. For the $A_+$ equation, two compatible formal Hamiltonian operators are constructed directly by the gradient-holonomic scheme using the conservation laws, and the corresponding recursion operator is obtained. A logarithmic point transformation identifies the equation on the nonvanishing branch with the Calogero--Degasperis--Fokas family. A differential substitution into the Korteweg--de Vries equation provides an independent construction of infinitely many local conservation laws, with functional independence of arbitrary finite initial subfamilies on suitable open sets. A combined Lax representation is established on the positive periodic branch. The distinction between the formal bi-Hamiltonian representation and its periodic realization is discussed.",
+  "title": "Remarks on the complete integrability of the $A_\\pm$ equation"
+ },
+ "2611.40225": {
+  "announce": "cross",
+  "authors": [
+   "Dietmar Bisch",
+   "Remus Nicoara"
+  ],
+  "cats": [
+   "math.OA",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2611.40225",
+  "link": "https://arxiv.org/abs/2611.40225",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We prove that if a nondegenerate commuting square with connected inclusion graphs and compatible Markov traces produces a finite-depth subfactor, then the four algebras in the commuting square admit matrix units in which all four inclusions have \\emph{algebraic} coefficients. Fixing the algebras in the quadrilateral, the inclusion matrices and an upper bound on the depth of the resulting subfactor, we show that there are only finitely many such commuting squares up to trace-preserving isomorphism. More importantly, one number field suffices to define these commuting squares. For commuting square subfactors of arbitrary depth, we determine from the minimal polynomial of the Jones index the set of rational numbers that occur as traces of projections in the higher relative commutants. This yields a powerful obstruction to realizing a hyperfinite subfactor as a commuting square subfactor. We apply our techniques to Hadamard (or spin model) subfactors and show that every entry of a dephased complex Hadamard matrix is algebraic if its associated Hadamard subfactor has finite depth. Thus, we obtain a number-theoretic criterion for infinite depth. It suffices that one entry of the dephased matrix be transcendental.",
+  "title": "Number-theoretic obstructions for commuting square subfactors"
+ },
+ "2611.40305": {
+  "announce": "new",
+  "authors": [
+   "Yu Wang",
+   "Fenglong You"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Fenglong You"
+   ],
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2611.40305",
+  "link": "https://arxiv.org/abs/2611.40305",
+  "matched": [
+   "Fenglong You",
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \\(P=\\mathbb P_X(\\mathcal O_X(-D)\\oplus\\mathcal O_X)\\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \\cite{WY} without a nefness assumption on $D$. As a corollary, we also have a log--orbifold correspondence for these invariants of the projective bundle \\(P\\) when $D$ is nef.",
+  "title": "Gromov--Witten Theory of Smooth Pairs via Projective Bundles"
+ },
+ "2611.40549": {
+  "announce": "cross",
+  "authors": [
+   "Abhishek Chowdhury"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.DG",
+   "math.MP",
+   "math.SP",
+   "quant-ph"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2611.40549",
+  "link": "https://arxiv.org/abs/2611.40549",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We study a spin-$s$ Wilson line with scalar coupling $\\zeta$ in the one-instanton sector of five-dimensional non-Lorentzian $SU(2)$ gauge theory. At zero discrete theta angle this sector carries one unit of null momentum in the proposed light-cone description of the six-dimensional $A_1$ $(2,0)$ theory. Spatial self-duality reduces the classical dynamics of an isolated instanton exactly to motion of its centre, size and gauge orientation (moduli). The line is conformal when its Hamiltonian admits a scale-invariant self-adjoint realization bounded below. With bosonic moduli alone, instanton recoil protects every line with $s\\le4$. For each $s\\ge9/2$ a range of $\\zeta$ gives fall to the centre at one discrete theta angle and a unique self-adjoint Hamiltonian at the other. Fermion zero modes change this conclusion. At the half-BPS endpoints $\\zeta=\\pm1$, reduction along the quaternionic Hopf fibration fixes the lowest angular eigenvalue at $-8$ for every nonzero spin, one unit above the Hardy threshold for collapse. The corresponding twistor-spinor states carry the same representations as the lowest Landau levels in the four-dimensional quantum Hall problem on $S^4$. At either theta angle, every line with $s\\ge1$ loses conformality in a range containing $\\zeta=0$, while the fundamental line has a unique self-adjoint, scale-invariant Hamiltonian throughout $|\\zeta|\\le1$. The curvature of the non-Abelian Berry connection acts as a magnetic field on the instanton centre. At large spin the Pauli energy of the centre fermion zero modes cancels the leading Landau zero-point energy, localizing the centre within a distance of order $\\rho/\\sqrt{s}$ of the line for an instanton of size $\\rho$. The critical attraction $E_c=4s(s+1)(1-\\zeta_c^2)$ obeys $E_c\\ge1+3/(2s)-3/(4s^2)$ for $s\\ge1$ and has the large-spin expansion $E_c=1+3/(2s)-9/(56s^2)+O(s^{-3})$.",
+  "title": "Instanton self-localization and conformality loss of 5d non-Lorentzian Wilson lines"
+ },
+ "2611.40746": {
+  "announce": "cross",
+  "authors": [
+   "Shrijaya Maity",
+   "Sajal Mukherjee",
+   "Ranjan Laha"
+  ],
+  "cats": [
+   "gr-qc",
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2611.40746",
+  "link": "https://arxiv.org/abs/2611.40746",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "In the present paper, we investigate the evolution of a compact object orbiting a slowly rotating massive body surrounded by an anisotropic dark matter distribution. The dynamical friction arising from the surrounding dark matter dissipates the orbital energy, momentum, and Carter constant, modifying the evolution of generic eccentric and inclined orbits.Within the linear-spin approximation of the central object, we derive the evolution of these orbits under the combined effects of gravitational radiation and dark matter dissipation. We find that the inclination evolves because of the spin of the central object, and that the angular anisotropy of the dark matter profile changes the cumulative dephasing of the emitted waveform. In addition, we compare the waveform and dephasing with and without the anisotropy. We believe that the present framework can be particularly useful to incorporate anisotropic environmental effects, which are relevant for modeling of generic orbits in long-lived inspiral -- typically occurring in extreme and intermediate-mass-ratio systems.",
+  "title": "Dark matter affecting binary evolution: formalism for generic orbits"
+ },
+ "2611.41013": {
+  "announce": "new",
+  "authors": [
+   "Zhengyu Hu",
+   "Kefeng Liu"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2611.41013",
+  "link": "https://arxiv.org/abs/2611.41013",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "The good divisorial Zariski decomposition (GZD) asserts that if $(X,B)$ is a log smooth compact K\\\"ahler pair with boundary $\\mathbb{Q}$-divisor $B$ and $K_X+B$ is pseudoeffective, then on some modification $\\mu\\colon W\\to X$ the divisorial Zariski decomposition $\\mu^*(K_X+B)\\sim_{\\mathbb{Q}} P+N$ has semiample positive part $P$. This was proved by OpenAI in a preprint. Assuming (GZD), we prove that a log canonical pair $(X,B)$ on a normal compact K\\\"ahler space has a good minimal model or a Mori fibre space. We also prove that any minimal model program for $K_X+B$ with K\\\"ahler scaling terminates if $(X,B)$ is a divisorial log terminal pair and $X$ is globally strongly $\\mathbb{Q}$-factorial. In both results the boundary $B$ may have real coefficients.",
+  "title": "Good minimal models and termination with scaling for compact K\\\"ahler pairs"
+ },
+ "2611.41019": {
+  "announce": "new",
+  "authors": [
+   "Jordi Daura Serrano",
+   "Marie-Am\\'elie Lawm"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2611.41019",
+  "link": "https://arxiv.org/abs/2611.41019",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We study the existence of spin and invariant spin structures on cohomogeneity one manifolds, obtaining explicit criteria in terms of their isotropy data and fundamental groups. We treat all four types of cohomogeneity one actions without exceptional orbits, under suitable connectedness assumptions. We illustrate our results on several families of manifolds, notably showing that the natural cohomogeneity one actions on certain Brieskorn homotopy spheres, including exotic spheres, do not lift to their spin structures.",
+  "title": "Spin structures on cohomogeneity one manifolds"
+ },
+ "2611.41157": {
+  "announce": "cross",
+  "authors": [
+   "Jahed Abedi"
+  ],
+  "cats": [
+   "gr-qc",
+   "astro-ph.HE",
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2611.41157",
+  "link": "https://arxiv.org/abs/2611.41157",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "Guo and Mathur argued that radiation falling onto a reflecting surface just outside a horizon forms a trapped surface before its reflection returns, so no echoes escape. We ask what is seen if the backreacted geometry passes a narrow band at the superradiant threshold, $|\\omega-m\\Omega_H|\\lesssim k_c$. We set $k_c=\\pi/L_*$, with $L_*$ the tortoise distance from a Planck-distance surface with Boltzmann reflectivity to the equal-area sphere of the backreacted hole. The transmission vanishes at threshold, so the surviving echo has a central dip. A re-formed surface, assumed here, turns it into a few cavity modes. In Cosmic Explorer (CE) a face-on GW150914-like echo at 410 Mpc has SNR $1.8$ and a GW231123-like one at $2.2$ Gpc has $9.4$ ($0.40$ in LIGO at O4). The SNR rises steeply with remnant spin up to $\\chi_f\\simeq0.84$, that of GW231123, as the ringdown nears $m\\Omega_H$ and the transmission steepens. As a detected merger triggers the search, we count signals with SNR $>5$, with source-by-source spins (ranges: common Boltzmann reflectivity phase). In 10 yr CE would see $0.075$--$0.15$ GWTC-5.0 stellar-mass echoes, mostly binaries above $100\\,M_\\odot$, where only GW231123 lies. The model gives them lower spins; with its spin the count is $2.6$ ($0.035$--$7.2$) and reaches one at SNR $6.5$ ($1.9$--$8.7$). In 4 yr DECIGO would see $0.49$--$14$, $67$--$150$ or $4.6$--$19$ massive-black-hole echoes in three 2016 catalogues and $540$--$900$ in a pulsar-timing-calibrated 2023 one ($0.30$--$9.4$, $43$--$100$, $2.7$--$14$ and $300$--$570$ with SNR $>8$; most under the white-dwarf foreground); LISA at most $2.8$, Taiji $9.4$. Where under one is expected, the loudest has SNR $0.20$--$0.25$ (LIGO A+), $0.79$--$0.97$ (Einstein Telescope), $2.3$--$2.9$ (CE) and at most $3.5$ (TianQin). All numbers are optimistic, conditional on the escape hypothesis, packet energy, background choice and source spins.",
+  "title": "The window that survives: detectability of gravitational-wave echoes after horizon backreaction"
+ },
+ "2611.41172": {
+  "announce": "cross",
+  "authors": [
+   "Daoguang Li",
+   "Kaixiang Lu",
+   "Mingdi Xu",
+   "Xiang-Ping Jiang",
+   "Lei Pan"
+  ],
+  "cats": [
+   "quant-ph",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2611.41172",
+  "link": "https://arxiv.org/abs/2611.41172",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We establish a Lieb--Mattis ordering theorem for Liouvillian decay rates generated by isotropic triplets of Hermitian jump operators that are real linear combinations of local spins. Their Gram matrix defines an exchange magnet in operator space, where conserved local tensor ranks fix the spin lengths and a connected Marshall sign structure orders the sector edges above the sublattice-imbalance threshold. Every admissible graph admits a completely positive bond-jump realization, with spatially correlated magnetic noise providing a physical implementation. Separable two-spin preparations read out the hierarchy through local correlators, while spin-$1/2$ chains support Haldane-structured decay multiplets whose boundary order can reverse under frustration. Coherent-mixing bounds and collective depolarization quantify the stability and control of this ordering. Higher-spin, SU(4), and Hubbard examples connect these results to multipolar relaxation, Young-diagram sectors, and spin-resolved lifetimes. More broadly, by mapping microscopic noise correlations onto an operator-space exchange magnet, this work establishes a symmetry-based design principle for engineering and controlling long-lived decay channels in open many-body quantum systems.",
+  "title": "A Lieb--Mattis theorem for Liouvillian decay spectra of isotropic spin jumps"
+ },
+ "2611.41362": {
+  "announce": "cross",
+  "authors": [
+   "Hiroshi Iritani"
+  ],
+  "cats": [
+   "math.AG",
+   "math.SG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2611.41362",
+  "link": "https://arxiv.org/abs/2611.41362",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "We prove that the equivariant genus-g descendant Gromov-Witten potential of a smooth projective variety X is a convergent power series in infinitely many variables for each g, provided that X is equipped with a torus action with only isolated fixed points and isolated 1-dimensional orbits.",
+  "title": "Convergence of Gromov-Witten potentials by localization"
+ },
+ "2611.41424": {
+  "announce": "new",
+  "authors": [
+   "Nima Arkani-Hamed",
+   "Carolina Figueiredo",
+   "Ross Glew",
+   "Francisco Vaz\\~ao"
+  ],
+  "cats": [
+   "hep-th",
+   "gr-qc"
+  ],
+  "feeds": {
+   "amplituhedron": [
+    "Nima Arkani-Hamed"
+   ]
+  },
+  "id": "2611.41424",
+  "link": "https://arxiv.org/abs/2611.41424",
+  "matched": [
+   "Nima Arkani-Hamed"
+  ],
+  "seen": "2026-12-02T01:20:06.346135+00:00",
+  "summary": "The late-time cosmological wavefunction is usually computed perturbatively via explicit time evolution, with the contribution from any graph given in terms of time integrals over the bulk vertex interactions. A radically different picture for the wavefunction of simple toy scalar models is given by the canonical form of a positive geometry - the \"cosmological polytope\". But how can the conventional picture of time evolution be seen to emerge from the positive geometry? In this letter we show that \"time integrals\" arise in the most direct possible way, from the simplest representation of the canonical form as a dual volume. This is conveniently computed by the Laplace-transform over the dual cone of the cosmological polytope, expressing the wavefunction as an integral over both edge- and vertex-variables of the graph. Integrating over the edge variables precisely recovers the usual bulk time integral representation. Dually, integrating out the vertex variables gives rise to a new representation with a different notion of \"time\" associated with edges, connecting to the formulation of wavefunctions in terms of graph associahedra.",
+  "title": "Cosmological Polytopes and the Emergence of Time(s)"
  }
 }

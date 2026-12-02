@@ -4,7 +4,15 @@
     <title>arXiv – Amplituhedron</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:28:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:20:31 +0000</lastBuildDate>
+    <item>
+      <title>Cosmological Polytopes and the Emergence of Time(s)</title>
+      <link>https://arxiv.org/abs/2611.41424</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.41424</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Nima Arkani-Hamed, Carolina Figueiredo, Ross Glew, Francisco Vaz\~ao</author>
+      <description>&lt;p&gt;&lt;b&gt;Nima Arkani-Hamed, Carolina Figueiredo, Ross Glew, Francisco Vaz\~ao&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Nima Arkani-Hamed · hep-th, gr-qc · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;The late-time cosmological wavefunction is usually computed perturbatively via explicit time evolution, with the contribution from any graph given in terms of time integrals over the bulk vertex interactions. A radically different picture for the wavefunction of simple toy scalar models is given by the canonical form of a positive geometry - the &amp;quot;cosmological polytope&amp;quot;. But how can the conventional picture of time evolution be seen to emerge from the positive geometry? In this letter we show that &amp;quot;time integrals&amp;quot; arise in the most direct possible way, from the simplest representation of the canonical form as a dual volume. This is conveniently computed by the Laplace-transform over the dual cone of the cosmological polytope, expressing the wavefunction as an integral over both edge- and vertex-variables of the graph. Integrating over the edge variables precisely recovers the usual bulk time integral representation. Dually, integrating out the vertex variables gives rise to a new representation with a different notion of &amp;quot;time&amp;quot; associated with edges, connecting to the formulation of wavefunctions in terms of graph associahedra.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.41424"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Measurements of $C\!P$ asymmetries in $D^+_{(s)} \to \eta h^+(h=\pi,K)$ and branching fractions of $D^+_{(s)}\to \eta K^+$ at Belle II</title>
       <link>https://arxiv.org/abs/2611.35500</link>
