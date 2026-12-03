@@ -1,30 +1,21 @@
-Last run: 2026-12-02 01:20 UTC
-Announcements downloaded: 621 (0 category feeds failed)
-New papers stored this run: 19
+Last run: 2026-12-03 06:20 UTC
+Announcements downloaded: 299 (0 category feeds failed)
+New papers stored this run: 10
 
-ag             |   50 items |   5 new this run
-amplituhedron  |    5 items |   1 new this run
-broad          |   95 items |   6 new this run
+ag             |   54 items |   4 new this run
+amplituhedron  |    6 items |   1 new this run
+broad          |   98 items |   4 new this run
 mathphys       |   31 items |   0 new this run
-topics         |  157 items |   9 new this run
+topics         |  159 items |   3 new this run
 
 Matched this run:
-  Kefeng Liu                               | Exotic complex structure on $\mathbb{CP}^{6}$
-  Kefeng Liu                               | Kahler-Einstein metrics on quartic hypersurfaces
-  Fenglong You, Gromov-Witten              | Gromov--Witten Theory of Smooth Pairs via Projective Bundles
-  Kefeng Liu                               | Good minimal models and termination with scaling for compact K\"ahler 
-  Gromov-Witten                            | Convergence of Gromov-Witten potentials by localization
-  star product                             | Causal set QFT from deformation quantisation
-  KdV, Korteweg-de Vries                   | Long-time asymptotic behavior of the defocusing mKdV equation with a f
-  KdV, Korteweg-de Vries, r-KdV            | Non-Linear Schr\"odinger and Korteweg-de Vries from 4d Chern-Simons Th
-  r-spin                                   | Number-theoretic obstructions for commuting square subfactors
-  r-spin                                   | Instanton self-localization and conformality loss of 5d non-Lorentzian
-  r-spin                                   | Flux tube and crossing
-  Nima Arkani-Hamed                        | Cosmological Polytopes and the Emergence of Time(s)
-  r-spin                                   | Dark matter affecting binary evolution: formalism for generic orbits
-  r-spin                                   | The window that survives: detectability of gravitational-wave echoes a
-  Korteweg-de Vries                        | Remarks on the complete integrability of the $A_\pm$ equation
-  r-spin                                   | A Lieb--Mattis theorem for Liouvillian decay spectra of isotropic spin
-  KdV, Korteweg-de Vries                   | Hamiltonian Legendrian Curve Flows in Sasakian 3-Space Forms: mKdV equ
-  Kefeng Liu                               | One-fibre determination and maximal domains for projectively flat Fins
-  r-spin                                   | Spin structures on cohomogeneity one manifolds
+  Gromov-Witten                            | Semisimple orbifold quantum cohomology and blow-ups at smooth points
+  Kefeng Liu                               | Families of compact complex manifolds with a K\"ahler fibre
+  Gromov-Witten                            | Degree-two Gopakumar--Vafa invariants of local curves in arbitrary gen
+  resurgence                               | Stable Harbourne conjecture and expected resurgence
+  Kefeng Liu                               | Compact Lie group actions on Calabi--Yau and canonically polarized man
+  r-spin                                   | Temperley-Lieb and Fusion
+  KdV, Korteweg-de Vries                   | Long-time computations of KdV and mKdV soliton gases
+  Thomas Lam                               | The amplituhedron is a ball
+  Kefeng Liu                               | The Angular Berwald Quartic and Volume Growth on Landsberg Manifolds
+  Kefeng Liu                               | Right Primitive Cohomology and Deformation of Affine Manifolds

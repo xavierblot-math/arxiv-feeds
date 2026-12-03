@@ -7769,5 +7769,252 @@
   "seen": "2026-12-02T01:20:06.346135+00:00",
   "summary": "The late-time cosmological wavefunction is usually computed perturbatively via explicit time evolution, with the contribution from any graph given in terms of time integrals over the bulk vertex interactions. A radically different picture for the wavefunction of simple toy scalar models is given by the canonical form of a positive geometry - the \"cosmological polytope\". But how can the conventional picture of time evolution be seen to emerge from the positive geometry? In this letter we show that \"time integrals\" arise in the most direct possible way, from the simplest representation of the canonical form as a dual volume. This is conveniently computed by the Laplace-transform over the dual cone of the cosmological polytope, expressing the wavefunction as an integral over both edge- and vertex-variables of the graph. Integrating over the edge variables precisely recovers the usual bulk time integral representation. Dually, integrating out the vertex variables gives rise to a new representation with a different notion of \"time\" associated with edges, connecting to the formulation of wavefunctions in terms of graph associahedra.",
   "title": "Cosmological Polytopes and the Emergence of Time(s)"
+ },
+ "2612.02611": {
+  "announce": "new",
+  "authors": [
+   "Marius de Leeuw",
+   "Tommaso Franzini",
+   "Adolfo Holguin",
+   "Vera Posch"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.02611",
+  "link": "https://arxiv.org/abs/2612.02611",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "In this paper we study the fusion properties of integrable models related to Temperley-Lieb algebras. These models are closely related to the XXZ model, although they do not necessarily admit a local description in terms of spins. Temperley-Lieb models arise under very general assumptions from anyonic spin chains based on fusion categories. We review the fusion procedure of R-matrices from a diagrammatic perspective and apply it to R-matrices built from fusion categories. This allows us to generate families of integrable anyonic spin chains analogous to higher spin XXZ chains.",
+  "title": "Temperley-Lieb and Fusion"
+ },
+ "2612.02662": {
+  "announce": "new",
+  "authors": [
+   "Alex Junior Gomez Saltachin"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.02662",
+  "link": "https://arxiv.org/abs/2612.02662",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "We prove that generic semisimplicity of the $(p,p)$-part of orbifold quantum cohomology is preserved under blow-ups at smooth points of normal projective surfaces with quotient singularities, extending a theorem of Bayer. The proof uses degeneration to the normal cone to compare Gromov-Witten invariants, including those with twisted insertions. As an application, we establish generic semisimplicity for smooth-point blow-ups of projective toric surfaces with quotient singularities. This includes three cascades of log del Pezzo surfaces with $\\frac13(1,1)$ singularities, among them the degree-ten hypersurfaces $X_{10}\\subset\\mathbb{P}(1,2,3,5)$.",
+  "title": "Semisimple orbifold quantum cohomology and blow-ups at smooth points"
+ },
+ "2612.02725": {
+  "announce": "new",
+  "authors": [
+   "Cade Ballew",
+   "Deniz Bilman",
+   "Thomas Trogdon"
+  ],
+  "cats": [
+   "nlin.SI",
+   "cs.NA",
+   "math-ph",
+   "math.MP",
+   "math.NA",
+   "nlin.PS"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.02725",
+  "link": "https://arxiv.org/abs/2612.02725",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "We develop a numerical method for computing the long-time evolution of soliton gas solutions of the Korteweg--de Vries and focusing modified Korteweg--de Vries equations, including gases superimposed with additional solitons. Such solutions are characterized by Riemann--Hilbert problems on a number of disjoint intervals for which the appropriate steepest descent deformations depend on a parameter $\\xi=\\frac{x}{4t}$. The key ingredients to the method are the numerical construction of a $g$-function whose jump contour varies with $\\xi$ and a two-stage solution procedure that first eliminates jump conditions amenable to specialized bases and frames, then treats the remainder. For the Korteweg--de Vries equation, a residue condition at the origin must additionally be imposed. The method does not require extended-precision arithmetic or time-stepping, and we demonstrate accuracy through $t=10^6$.",
+  "title": "Long-time computations of KdV and mKdV soliton gases"
+ },
+ "2612.02969": {
+  "announce": "new",
+  "authors": [
+   "Ming Li",
+   "Kefeng Liu"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.02969",
+  "link": "https://arxiv.org/abs/2612.02969",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "Let \\(F\\) be a forward complete regular Landsberg metric of dimension \\(n\\ge3\\). We prove that \\(F\\) is Berwald if, along some sequence of radii tending to infinity, the Holmes--Thompson volume of a forward ball about a fixed centre grows sublinearly in its radius. This gives rigidity for finite total volume and, in particular, for closed manifolds. If \\(F\\) is non-Berwald, we find an end such that, in every neighbourhood of that end, the volume inside a forward ball grows at least linearly with its radius. We also obtain a lower bound for the volume of every sufficiently distant shell in terms of its thickness. For each \\(p>0\\), the contact integral of \\(|c|^p\\) over the unit vectors based in such a shell of radii \\(r<R\\) is bounded below by a positive multiple of \\(R^{p+1}-r^{p+1}\\), where \\(c\\) is the trace of the vertical Hessian of \\(\\log\\det(g_{ij})\\) with respect to the fundamental tensor. The proof uses the linearity of the curvature fields and a scalar identity along geodesics. In dimensions \\(n\\ge4\\) the linearity argument uses our earlier rank analysis of the angular Berwald quartic. We also give criteria involving geodesic recurrence and, for \\(n\\ge4\\), curvature symmetry and analyticity of a single tangent norm. For \\(n\\ge3\\), the Berwald tensor vanishes at each point where the tangent norm is Euclidean.",
+  "title": "The Angular Berwald Quartic and Volume Growth on Landsberg Manifolds"
+ },
+ "2612.03005": {
+  "announce": "new",
+  "authors": [
+   "Ming Li",
+   "Kefeng Liu",
+   "Cong Xu"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.03005",
+  "link": "https://arxiv.org/abs/2612.03005",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "We construct an elliptic differential graded Lie algebra of right primitive forms for deformations of flat torsion-free connections. Smooth families on a closed affine manifold admit local Kuranishi representatives depending smoothly on the parameters. At a compact Euclidean affine structure the obstruction map is exactly quadratic, and its real zero set gives the local marked deformation space. At such a structure, all sufficiently small deformations are geodesically complete precisely when the first Betti number vanishes. In dimension three we compute the equations for all eight real holonomy representations.",
+  "title": "Right Primitive Cohomology and Deformation of Affine Manifolds"
+ },
+ "2612.03012": {
+  "announce": "cross",
+  "authors": [
+   "Sankhaneel Bisui",
+   "Tai Huy Ha",
+   "Dipendranath Mahato"
+  ],
+  "cats": [
+   "math.AC",
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.03012",
+  "link": "https://arxiv.org/abs/2612.03012",
+  "matched": [
+   "resurgence"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "We establish the stable Harbourne conjecture for radical ideals in arbitrary Noetherian regular rings. In fact, we show that the resurgence of every proper radical ideal of big height at least two in a regular ring is strictly less than its big height. We also prove a strengthened uniform containment for homogeneous radical ideals in characteristic zero, establishing, in particular, the Harbourne--Huneke containment in big height two.",
+  "title": "Stable Harbourne conjecture and expected resurgence"
+ },
+ "2612.03214": {
+  "announce": "new",
+  "authors": [
+   "Fei Han",
+   "Ping Li",
+   "Kefeng Liu",
+   "Yang Shen"
+  ],
+  "cats": [
+   "math.DG",
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.03214",
+  "link": "https://arxiv.org/abs/2612.03214",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "We construct semifree circle actions on two simply connected projective threefolds $X$ and $X_-$, one with trivial canonical bundle and holonomy $\\SU(3)$, the other with ample canonical bundle. Among simply connected projective $n$-folds with trivial canonical bundle, examples with a nontrivial smooth circle action exist precisely for $n=3$ and for $n\\ge5$. When the canonical bundle is ample, the corresponding range is $n\\ge3$. On a compact Ricci-flat K\\\"ahler manifold whose simply connected factor has nonzero $\\Ahat$-genus, the largest effective torus has dimension $b_1$. On a projective $n$-fold of maximal Albanese dimension and Kodaira dimension $\\kappa$, an effective torus has dimension at most $2(n-\\kappa)$. Finally, we exclude effective $\\SU(2)$ actions on Calabi--Yau manifolds of complex dimension at most five and on threefolds with ample canonical bundle under one of three sufficient conditions. On every product $X^a\\times X_-^b$ with $a+b>0$, every compact connected Lie group acting smoothly and effectively is a torus.",
+  "title": "Compact Lie group actions on Calabi--Yau and canonically polarized manifolds"
+ },
+ "2612.03350": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Yang Shen"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.03350",
+  "link": "https://arxiv.org/abs/2612.03350",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "For a proper holomorphic submersion with connected base and fibres, we prove that if one fibre is K\\\"ahler with vanishing real first Chern class, then every fibre belongs to Fujiki's class $\\mathcal{C}$. For any Beauville--Bogomolov cover of the K\\\"ahler fibre, every other fibre admits a finite \\'etale cover of the same degree with a corresponding product decomposition. The torus factor remains a torus, the strict Calabi--Yau factors are Moishezon with trivial canonical bundle, and the symplectic factors are bimeromorphic to irreducible holomorphic symplectic manifolds of the original deformation types. We also prove that, when all fibres belong to $\\mathcal{C}$ and one is K\\\"ahler, the K\\\"ahler locus is dense. Outside a countable union of complex submanifolds of positive codimension in open subsets of the base, all fibres are K\\\"ahler and $(1,1)$-projected Gauss--Manin transport identifies their K\\\"ahler cones. If some K\\\"ahler fibre has $h^{2,0}=0$, every fibre is Moishezon and the non-K\\\"ahler locus is closed analytic. On the full component of the space of complex structures modulo isotopy containing a given irreducible hyperk\\\"ahler structure, the period map identifies the Hausdorff quotient with the period domain.",
+  "title": "Families of compact complex manifolds with a K\\\"ahler fibre"
+ },
+ "2612.03537": {
+  "announce": "new",
+  "authors": [
+   "Yexu Xing"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.03537",
+  "link": "https://arxiv.org/abs/2612.03537",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "Building on the work of Davison and Koseki, we compute the full degree-two Gopakumar-Vafa polynomial in the sense of Maulik and Toda for the total space of a general rank-two bundle with canonical determinant over any smooth projective complex curve of genus at least two. The formula agrees with the local Gromov-Witten prediction of Bryan and Pandharipande. We also exhibit a special extension for which the coefficient indexed by the base genus changes sign.",
+  "title": "Degree-two Gopakumar--Vafa invariants of local curves in arbitrary genus"
+ },
+ "2612.04015": {
+  "announce": "cross",
+  "authors": [
+   "Thomas Lam"
+  ],
+  "cats": [
+   "math.CO",
+   "hep-th",
+   "math.GT"
+  ],
+  "feeds": {
+   "amplituhedron": [
+    "Thomas Lam"
+   ]
+  },
+  "id": "2612.04015",
+  "link": "https://arxiv.org/abs/2612.04015",
+  "matched": [
+   "Thomas Lam"
+  ],
+  "seen": "2026-12-03T06:20:12.547488+00:00",
+  "summary": "We show that the tree amplituhedron for the physical case m = 4 is a closed ball.",
+  "title": "The amplituhedron is a ball"
  }
 }

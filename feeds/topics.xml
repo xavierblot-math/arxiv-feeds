@@ -4,7 +4,23 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 02 Dec 2026 01:20:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:20:38 +0000</lastBuildDate>
+    <item>
+      <title>Stable Harbourne conjecture and expected resurgence</title>
+      <link>https://arxiv.org/abs/2612.03012</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03012</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
+      <author>Sankhaneel Bisui, Tai Huy Ha, Dipendranath Mahato</author>
+      <description>&lt;p&gt;&lt;b&gt;Sankhaneel Bisui, Tai Huy Ha, Dipendranath Mahato&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: resurgence · math.AC, math.AG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We establish the stable Harbourne conjecture for radical ideals in arbitrary Noetherian regular rings. In fact, we show that the resurgence of every proper radical ideal of big height at least two in a regular ring is strictly less than its big height. We also prove a strengthened uniform containment for homogeneous radical ideals in characteristic zero, establishing, in particular, the Harbourne--Huneke containment in big height two.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03012"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Temperley-Lieb and Fusion</title>
+      <link>https://arxiv.org/abs/2612.02611</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02611</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
+      <author>Marius de Leeuw, Tommaso Franzini, Adolfo Holguin, Vera Posch</author>
+      <description>&lt;p&gt;&lt;b&gt;Marius de Leeuw, Tommaso Franzini, Adolfo Holguin, Vera Posch&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper we study the fusion properties of integrable models related to Temperley-Lieb algebras. These models are closely related to the XXZ model, although they do not necessarily admit a local description in terms of spins. Temperley-Lieb models arise under very general assumptions from anyonic spin chains based on fusion categories. We review the fusion procedure of R-matrices from a diagrammatic perspective and apply it to R-matrices built from fusion categories. This allows us to generate families of integrable anyonic spin chains analogous to higher spin XXZ chains.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.02611"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Causal set QFT from deformation quantisation</title>
       <link>https://arxiv.org/abs/2611.38386</link>
@@ -12,6 +28,14 @@
       <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
       <author>Eli Hawkins, Kasia Rejzner, Stav Zalel</author>
       <description>&lt;p&gt;&lt;b&gt;Eli Hawkins, Kasia Rejzner, Stav Zalel&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: star product · math-ph, hep-th, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We explicitly show the equivalence between three approaches to constructing QFT expectation values on a causal set: the operator approach, the path-integral approach and the algebraic approach (using deformation quantisation). In the algebraic approach, observables are modelled as polynomial functionals of off-shell field configurations, and quantisation maps translate star products of functionals into products of field operators; in-in correlators are computed using M{\o}ller operators, while in-out correlators and matrix elements between particle states use the time-ordering operator applied to the formal $S$-matrix. Evaluating M{\o}ller operators on a causal set is tractable, and we give examples of how it can be done in practice. We compare diagrammatic computations of M{\o}ller operators and expectation values of field operators, emphasizing the equivalence of the approaches. We give a double path integral expression for the vacuum expectation value of a M{\o}ller operator and, more generally, for in-in correlators of anti-causally and causally ordered products of interacting fields. Unlike in the continuum, both sides of these identities are independently well defined.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.38386"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flux tube and crossing</title>
+      <link>https://arxiv.org/abs/2611.39128</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.39128</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>A. V. Belitsky</author>
+      <description>&lt;p&gt;&lt;b&gt;A. V. Belitsky&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop a formalism for studying four-point correlation functions of weight-$k$ half-BPS operators in the null limit, i.e., when all nearest-neighbor distances become light-like. We use crossing relations to constrain the form of these correlators. This currently restricts our analysis to cases involving at least one dimension-two operator. The restriction ensures that only one R-symmetry representation propagates in each of the two partial-wave channels of the OPE. Despite this single internal-symmetry representation, the sum receives contributions from a plethora of higher-spin towers that are degenerate at the level of bare dimensions. Interactions lift their degeneracy. In the planar limit, the null frame of the correlator sources a stable gauge-field flux. To tackle the resulting sums, we recast them as averages over the GKP vacuum. Although the spectrum of excitations on the GKP background is well known, we calculate perturbative expansions for the measures and form factors governing the creation and absorption of flux-tube excitations by operator sources. Once these ingredients are fixed, we calculate all remaining correlators through three loops and predict the four-loop contribution for one particular infinite family.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.39128"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Non-Linear Schr\"odinger and Korteweg-de Vries from 4d Chern-Simons Theory</title>
@@ -38,20 +62,20 @@
       <description>&lt;p&gt;&lt;b&gt;Abhishek Chowdhury&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, math-ph, math.DG, math.MP, math.SP, quant-ph · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study a spin-$s$ Wilson line with scalar coupling $\zeta$ in the one-instanton sector of five-dimensional non-Lorentzian $SU(2)$ gauge theory. At zero discrete theta angle this sector carries one unit of null momentum in the proposed light-cone description of the six-dimensional $A_1$ $(2,0)$ theory. Spatial self-duality reduces the classical dynamics of an isolated instanton exactly to motion of its centre, size and gauge orientation (moduli). The line is conformal when its Hamiltonian admits a scale-invariant self-adjoint realization bounded below. With bosonic moduli alone, instanton recoil protects every line with $s\le4$. For each $s\ge9/2$ a range of $\zeta$ gives fall to the centre at one discrete theta angle and a unique self-adjoint Hamiltonian at the other. Fermion zero modes change this conclusion. At the half-BPS endpoints $\zeta=\pm1$, reduction along the quaternionic Hopf fibration fixes the lowest angular eigenvalue at $-8$ for every nonzero spin, one unit above the Hardy threshold for collapse. The corresponding twistor-spinor states carry the same representations as the lowest Landau levels in the four-dimensional quantum Hall problem on $S^4$. At either theta angle, every line with $s\ge1$ loses conformality in a range containing $\zeta=0$, while the fundamental line has a unique self-adjoint, scale-invariant Hamiltonian throughout $|\zeta|\le1$. The curvature of the non-Abelian Berry connection acts as a magnetic field on the instanton centre. At large spin the Pauli energy of the centre fermion zero modes cancels the leading Landau zero-point energy, localizing the centre within a distance of order $\rho/\sqrt{s}$ of the line for an instanton of size $\rho$. The critical attraction $E_c=4s(s+1)(1-\zeta_c^2)$ obeys $E_c\ge1+3/(2s)-3/(4s^2)$ for $s\ge1$ and has the large-spin expansion $E_c=1+3/(2s)-9/(56s^2)+O(s^{-3})$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.40549"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Flux tube and crossing</title>
-      <link>https://arxiv.org/abs/2611.39128</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.39128</guid>
-      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
-      <author>A. V. Belitsky</author>
-      <description>&lt;p&gt;&lt;b&gt;A. V. Belitsky&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop a formalism for studying four-point correlation functions of weight-$k$ half-BPS operators in the null limit, i.e., when all nearest-neighbor distances become light-like. We use crossing relations to constrain the form of these correlators. This currently restricts our analysis to cases involving at least one dimension-two operator. The restriction ensures that only one R-symmetry representation propagates in each of the two partial-wave channels of the OPE. Despite this single internal-symmetry representation, the sum receives contributions from a plethora of higher-spin towers that are degenerate at the level of bare dimensions. Interactions lift their degeneracy. In the planar limit, the null frame of the correlator sources a stable gauge-field flux. To tackle the resulting sums, we recast them as averages over the GKP vacuum. Although the spectrum of excitations on the GKP background is well known, we calculate perturbative expansions for the measures and form factors governing the creation and absorption of flux-tube excitations by operator sources. Once these ingredients are fixed, we calculate all remaining correlators through three loops and predict the four-loop contribution for one particular infinite family.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.39128"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Dark matter affecting binary evolution: formalism for generic orbits</title>
       <link>https://arxiv.org/abs/2611.40746</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2611.40746</guid>
       <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
       <author>Shrijaya Maity, Sajal Mukherjee, Ranjan Laha</author>
       <description>&lt;p&gt;&lt;b&gt;Shrijaya Maity, Sajal Mukherjee, Ranjan Laha&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · gr-qc, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In the present paper, we investigate the evolution of a compact object orbiting a slowly rotating massive body surrounded by an anisotropic dark matter distribution. The dynamical friction arising from the surrounding dark matter dissipates the orbital energy, momentum, and Carter constant, modifying the evolution of generic eccentric and inclined orbits.Within the linear-spin approximation of the central object, we derive the evolution of these orbits under the combined effects of gravitational radiation and dark matter dissipation. We find that the inclination evolves because of the spin of the central object, and that the angular anisotropy of the dark matter profile changes the cumulative dephasing of the emitted waveform. In addition, we compare the waveform and dephasing with and without the anisotropy. We believe that the present framework can be particularly useful to incorporate anisotropic environmental effects, which are relevant for modeling of generic orbits in long-lived inspiral -- typically occurring in extreme and intermediate-mass-ratio systems.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.40746"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Spin structures on cohomogeneity one manifolds</title>
+      <link>https://arxiv.org/abs/2611.41019</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.41019</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Jordi Daura Serrano, Marie-Am\'elie Lawm</author>
+      <description>&lt;p&gt;&lt;b&gt;Jordi Daura Serrano, Marie-Am\&amp;#x27;elie Lawm&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the existence of spin and invariant spin structures on cohomogeneity one manifolds, obtaining explicit criteria in terms of their isotropy data and fundamental groups. We treat all four types of cohomogeneity one actions without exceptional orbits, under suitable connectedness assumptions. We illustrate our results on several families of manifolds, notably showing that the natural cohomogeneity one actions on certain Brieskorn homotopy spheres, including exotic spheres, do not lift to their spin structures.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.41019"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The window that survives: detectability of gravitational-wave echoes after horizon backreaction</title>
@@ -68,14 +92,6 @@
       <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
       <author>Daoguang Li, Kaixiang Lu, Mingdi Xu, Xiang-Ping Jiang, Lei Pan</author>
       <description>&lt;p&gt;&lt;b&gt;Daoguang Li, Kaixiang Lu, Mingdi Xu, Xiang-Ping Jiang, Lei Pan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · quant-ph, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We establish a Lieb--Mattis ordering theorem for Liouvillian decay rates generated by isotropic triplets of Hermitian jump operators that are real linear combinations of local spins. Their Gram matrix defines an exchange magnet in operator space, where conserved local tensor ranks fix the spin lengths and a connected Marshall sign structure orders the sector edges above the sublattice-imbalance threshold. Every admissible graph admits a completely positive bond-jump realization, with spatially correlated magnetic noise providing a physical implementation. Separable two-spin preparations read out the hierarchy through local correlators, while spin-$1/2$ chains support Haldane-structured decay multiplets whose boundary order can reverse under frustration. Coherent-mixing bounds and collective depolarization quantify the stability and control of this ordering. Higher-spin, SU(4), and Hubbard examples connect these results to multipolar relaxation, Young-diagram sectors, and spin-resolved lifetimes. More broadly, by mapping microscopic noise correlations onto an operator-space exchange magnet, this work establishes a symmetry-based design principle for engineering and controlling long-lived decay channels in open many-body quantum systems.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.41172"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Spin structures on cohomogeneity one manifolds</title>
-      <link>https://arxiv.org/abs/2611.41019</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.41019</guid>
-      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
-      <author>Jordi Daura Serrano, Marie-Am\'elie Lawm</author>
-      <description>&lt;p&gt;&lt;b&gt;Jordi Daura Serrano, Marie-Am\&amp;#x27;elie Lawm&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the existence of spin and invariant spin structures on cohomogeneity one manifolds, obtaining explicit criteria in terms of their isotropy data and fundamental groups. We treat all four types of cohomogeneity one actions without exceptional orbits, under suitable connectedness assumptions. We illustrate our results on several families of manifolds, notably showing that the natural cohomogeneity one actions on certain Brieskorn homotopy spheres, including exotic spheres, do not lift to their spin structures.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.41019"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>All-genus equivalence between $\mathbb{P}^1$ and resolved conifold with diagonal and anti-diagonal actions via topological recursion</title>

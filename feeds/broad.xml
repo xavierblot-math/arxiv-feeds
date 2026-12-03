@@ -4,22 +4,30 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 02 Dec 2026 01:20:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:20:38 +0000</lastBuildDate>
     <item>
-      <title>Gromov--Witten Theory of Smooth Pairs via Projective Bundles</title>
-      <link>https://arxiv.org/abs/2611.40305</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.40305</guid>
-      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
-      <author>Yu Wang, Fenglong You</author>
-      <description>&lt;p&gt;&lt;b&gt;Yu Wang, Fenglong You&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \(P=\mathbb P_X(\mathcal O_X(-D)\oplus\mathcal O_X)\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \cite{WY} without a nefness assumption on $D$. As a corollary, we also have a log--orbifold correspondence for these invariants of the projective bundle \(P\) when $D$ is nef.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.40305"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Semisimple orbifold quantum cohomology and blow-ups at smooth points</title>
+      <link>https://arxiv.org/abs/2612.02662</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02662</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
+      <author>Alex Junior Gomez Saltachin</author>
+      <description>&lt;p&gt;&lt;b&gt;Alex Junior Gomez Saltachin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that generic semisimplicity of the $(p,p)$-part of orbifold quantum cohomology is preserved under blow-ups at smooth points of normal projective surfaces with quotient singularities, extending a theorem of Bayer. The proof uses degeneration to the normal cone to compare Gromov-Witten invariants, including those with twisted insertions. As an application, we establish generic semisimplicity for smooth-point blow-ups of projective toric surfaces with quotient singularities. This includes three cascades of log del Pezzo surfaces with $\frac13(1,1)$ singularities, among them the degree-ten hypersurfaces $X_{10}\subset\mathbb{P}(1,2,3,5)$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.02662"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Convergence of Gromov-Witten potentials by localization</title>
-      <link>https://arxiv.org/abs/2611.41362</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.41362</guid>
-      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
-      <author>Hiroshi Iritani</author>
-      <description>&lt;p&gt;&lt;b&gt;Hiroshi Iritani&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math.SG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the equivariant genus-g descendant Gromov-Witten potential of a smooth projective variety X is a convergent power series in infinitely many variables for each g, provided that X is equipped with a torus action with only isolated fixed points and isolated 1-dimensional orbits.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.41362"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Degree-two Gopakumar--Vafa invariants of local curves in arbitrary genus</title>
+      <link>https://arxiv.org/abs/2612.03537</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03537</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
+      <author>Yexu Xing</author>
+      <description>&lt;p&gt;&lt;b&gt;Yexu Xing&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Building on the work of Davison and Koseki, we compute the full degree-two Gopakumar-Vafa polynomial in the sense of Maulik and Toda for the total space of a general rank-two bundle with canonical determinant over any smooth projective complex curve of genus at least two. The formula agrees with the local Gromov-Witten prediction of Bryan and Pandharipande. We also exhibit a special extension for which the coefficient indexed by the base genus changes sign.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03537"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Long-time computations of KdV and mKdV soliton gases</title>
+      <link>https://arxiv.org/abs/2612.02725</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02725</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
+      <author>Cade Ballew, Deniz Bilman, Thomas Trogdon</author>
+      <description>&lt;p&gt;&lt;b&gt;Cade Ballew, Deniz Bilman, Thomas Trogdon&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · nlin.SI, cs.NA, math-ph, math.MP, math.NA, nlin.PS · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop a numerical method for computing the long-time evolution of soliton gas solutions of the Korteweg--de Vries and focusing modified Korteweg--de Vries equations, including gases superimposed with additional solitons. Such solutions are characterized by Riemann--Hilbert problems on a number of disjoint intervals for which the appropriate steepest descent deformations depend on a parameter $\xi=\frac{x}{4t}$. The key ingredients to the method are the numerical construction of a $g$-function whose jump contour varies with $\xi$ and a two-stage solution procedure that first eliminates jump conditions amenable to specialized bases and frames, then treats the remainder. For the Korteweg--de Vries equation, a residue condition at the origin must additionally be imposed. The method does not require extended-precision arithmetic or time-stepping, and we demonstrate accuracy through $t=10^6$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.02725"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Long-time asymptotic behavior of the defocusing mKdV equation with a finite-genus algebro-geometric background</title>
@@ -38,6 +46,14 @@
       <description>&lt;p&gt;&lt;b&gt;Roland Bittleston&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · hep-th, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We realise the non-linear Schr\&amp;quot;odinger and Korteweg-de Vries equations as reductions of four-dimensional Chern-Simons theory with gauge group $\mathrm{SL}_2(\mathbb{C})$, spectral curve $\mathbb{CP}^1$ and meromorphic one-form $\mathrm{d}z$. The construction uses singular boundary conditions at the double pole at infinity, together with compensating source terms that give a well-defined variational problem. We derive the Lax connections and two-dimensional actions of both models and identify compatible real structures. We then introduce a broader family of singular boundary conditions determined by a rank-one nilpotent endomorphism of $T^*\Sigma$. Under suitable reality and non-degeneracy assumptions, we show that these variational problems are locally equivalent to the NLS or KdV constructions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.39230"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Hamiltonian Legendrian Curve Flows in Sasakian 3-Space Forms: mKdV equations and pseudo-Hermitian Geometry</title>
+      <link>https://arxiv.org/abs/2611.39360</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.39360</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Shimpei Kobayashi</author>
+      <description>&lt;p&gt;&lt;b&gt;Shimpei Kobayashi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Hamiltonian flow of horizontal length on closed Legendrian curves in three-dimensional Sasakian space forms. In the Heisenberg group, the contact volume induces a symplectic form for the classical planar filament flow on curves of zero signed area. Throughout the Sasakian family, the Tanaka--Webster curvature satisfies the focusing modified Korteweg--de Vries equation up to a translation in arclength. We characterize the periodic curvature profiles that give closed curves moving by ambient isometries in the Heisenberg group, and construct two families in the universal cover of the real special linear group of degree two. In both spaces the projected curve must close, and its horizontal lift then closes precisely when the signed area vanishes. In the Heisenberg group the zero-area locus is a single real-analytic graph joining the translating figure-eight to the small-amplitude limit. Every rational rotation number strictly between zero and one occurs as the turn per curvature period of a closed rotating curve. In the hyperbolic model we obtain a real-analytic family of closed curves moved by boosts and, for each such rational turn, closed rotating curves at all sufficiently large curvature scales. In both models, for every rational turn sufficiently close to a full turn from below, a lifted rotation sweeps out an embedded torus, at sufficiently large curvature scales in the hyperbolic model.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.39360"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Remarks on the complete integrability of the $A_\pm$ equation</title>
       <link>https://arxiv.org/abs/2611.40070</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2611.40070</guid>
@@ -46,12 +62,20 @@
       <description>&lt;p&gt;&lt;b&gt;Yarema Prykarpatskyy&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Korteweg-de Vries · nlin.SI · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the integrability properties of Alexeyev&amp;#x27;s $A_\pm$ equation by means of the gradient-holonomic approach. The Lax--Noether equation is investigated, and the first coefficients of its asymptotic solution are explicitly calculated. For the $A_+$ equation, two compatible formal Hamiltonian operators are constructed directly by the gradient-holonomic scheme using the conservation laws, and the corresponding recursion operator is obtained. A logarithmic point transformation identifies the equation on the nonvanishing branch with the Calogero--Degasperis--Fokas family. A differential substitution into the Korteweg--de Vries equation provides an independent construction of infinitely many local conservation laws, with functional independence of arbitrary finite initial subfamilies on suitable open sets. A combined Lax representation is established on the positive periodic branch. The distinction between the formal bi-Hamiltonian representation and its periodic realization is discussed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.40070"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Hamiltonian Legendrian Curve Flows in Sasakian 3-Space Forms: mKdV equations and pseudo-Hermitian Geometry</title>
-      <link>https://arxiv.org/abs/2611.39360</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.39360</guid>
+      <title>Gromov--Witten Theory of Smooth Pairs via Projective Bundles</title>
+      <link>https://arxiv.org/abs/2611.40305</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.40305</guid>
       <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
-      <author>Shimpei Kobayashi</author>
-      <description>&lt;p&gt;&lt;b&gt;Shimpei Kobayashi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Hamiltonian flow of horizontal length on closed Legendrian curves in three-dimensional Sasakian space forms. In the Heisenberg group, the contact volume induces a symplectic form for the classical planar filament flow on curves of zero signed area. Throughout the Sasakian family, the Tanaka--Webster curvature satisfies the focusing modified Korteweg--de Vries equation up to a translation in arclength. We characterize the periodic curvature profiles that give closed curves moving by ambient isometries in the Heisenberg group, and construct two families in the universal cover of the real special linear group of degree two. In both spaces the projected curve must close, and its horizontal lift then closes precisely when the signed area vanishes. In the Heisenberg group the zero-area locus is a single real-analytic graph joining the translating figure-eight to the small-amplitude limit. Every rational rotation number strictly between zero and one occurs as the turn per curvature period of a closed rotating curve. In the hyperbolic model we obtain a real-analytic family of closed curves moved by boosts and, for each such rational turn, closed rotating curves at all sufficiently large curvature scales. In both models, for every rational turn sufficiently close to a full turn from below, a lifted rotation sweeps out an embedded torus, at sufficiently large curvature scales in the hyperbolic model.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.39360"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <author>Yu Wang, Fenglong You</author>
+      <description>&lt;p&gt;&lt;b&gt;Yu Wang, Fenglong You&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \(P=\mathbb P_X(\mathcal O_X(-D)\oplus\mathcal O_X)\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \cite{WY} without a nefness assumption on $D$. As a corollary, we also have a log--orbifold correspondence for these invariants of the projective bundle \(P\) when $D$ is nef.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.40305"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Convergence of Gromov-Witten potentials by localization</title>
+      <link>https://arxiv.org/abs/2611.41362</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.41362</guid>
+      <pubDate>Wed, 02 Dec 2026 01:20:06 +0000</pubDate>
+      <author>Hiroshi Iritani</author>
+      <description>&lt;p&gt;&lt;b&gt;Hiroshi Iritani&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math.SG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the equivariant genus-g descendant Gromov-Witten potential of a smooth projective variety X is a convergent power series in infinitely many variables for each g, provided that X is equipped with a torus action with only isolated fixed points and isolated 1-dimensional orbits.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.41362"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>All-genus equivalence between $\mathbb{P}^1$ and resolved conifold with diagonal and anti-diagonal actions via topological recursion</title>
