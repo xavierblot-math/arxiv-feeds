@@ -4,22 +4,14 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 03 Dec 2026 06:20:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:30:35 +0000</lastBuildDate>
     <item>
-      <title>Families of compact complex manifolds with a K\"ahler fibre</title>
-      <link>https://arxiv.org/abs/2612.03350</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.03350</guid>
-      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
-      <author>Kefeng Liu, Yang Shen</author>
-      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Yang Shen&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For a proper holomorphic submersion with connected base and fibres, we prove that if one fibre is K\&amp;quot;ahler with vanishing real first Chern class, then every fibre belongs to Fujiki&amp;#x27;s class $\mathcal{C}$. For any Beauville--Bogomolov cover of the K\&amp;quot;ahler fibre, every other fibre admits a finite \&amp;#x27;etale cover of the same degree with a corresponding product decomposition. The torus factor remains a torus, the strict Calabi--Yau factors are Moishezon with trivial canonical bundle, and the symplectic factors are bimeromorphic to irreducible holomorphic symplectic manifolds of the original deformation types. We also prove that, when all fibres belong to $\mathcal{C}$ and one is K\&amp;quot;ahler, the K\&amp;quot;ahler locus is dense. Outside a countable union of complex submanifolds of positive codimension in open subsets of the base, all fibres are K\&amp;quot;ahler and $(1,1)$-projected Gauss--Manin transport identifies their K\&amp;quot;ahler cones. If some K\&amp;quot;ahler fibre has $h^{2,0}=0$, every fibre is Moishezon and the non-K\&amp;quot;ahler locus is closed analytic. On the full component of the space of complex structures modulo isotopy containing a given irreducible hyperk\&amp;quot;ahler structure, the period map identifies the Hausdorff quotient with the period domain.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03350"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Compact Lie group actions on Calabi--Yau and canonically polarized manifolds</title>
-      <link>https://arxiv.org/abs/2612.03214</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.03214</guid>
-      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
-      <author>Fei Han, Ping Li, Kefeng Liu, Yang Shen</author>
-      <description>&lt;p&gt;&lt;b&gt;Fei Han, Ping Li, Kefeng Liu, Yang Shen&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG, math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct semifree circle actions on two simply connected projective threefolds $X$ and $X_-$, one with trivial canonical bundle and holonomy $\SU(3)$, the other with ample canonical bundle. Among simply connected projective $n$-folds with trivial canonical bundle, examples with a nontrivial smooth circle action exist precisely for $n=3$ and for $n\ge5$. When the canonical bundle is ample, the corresponding range is $n\ge3$. On a compact Ricci-flat K\&amp;quot;ahler manifold whose simply connected factor has nonzero $\Ahat$-genus, the largest effective torus has dimension $b_1$. On a projective $n$-fold of maximal Albanese dimension and Kodaira dimension $\kappa$, an effective torus has dimension at most $2(n-\kappa)$. Finally, we exclude effective $\SU(2)$ actions on Calabi--Yau manifolds of complex dimension at most five and on threefolds with ample canonical bundle under one of three sufficient conditions. On every product $X^a\times X_-^b$ with $a+b&amp;gt;0$, every compact connected Lie group acting smoothly and effectively is a torus.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03214"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <title>The $\Gamma_{00}$ conjecture and hyperelliptic Jacobians</title>
+      <link>https://arxiv.org/abs/2612.06158</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06158</guid>
+      <pubDate>Fri, 04 Dec 2026 09:30:11 +0000</pubDate>
+      <author>Samuel Grushevsky, Anatoli Shatsila</author>
+      <description>&lt;p&gt;&lt;b&gt;Samuel Grushevsky, Anatoli Shatsila&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Samuel Grushevsky · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We present two proofs of the $\Gamma_{00}$ conjecture of van Geemen and van der Geer and an application to a question of Smith and Varley on the geometry of the Gauss map.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.06158"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Angular Berwald Quartic and Volume Growth on Landsberg Manifolds</title>
@@ -36,6 +28,22 @@
       <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
       <author>Ming Li, Kefeng Liu, Cong Xu</author>
       <description>&lt;p&gt;&lt;b&gt;Ming Li, Kefeng Liu, Cong Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct an elliptic differential graded Lie algebra of right primitive forms for deformations of flat torsion-free connections. Smooth families on a closed affine manifold admit local Kuranishi representatives depending smoothly on the parameters. At a compact Euclidean affine structure the obstruction map is exactly quadratic, and its real zero set gives the local marked deformation space. At such a structure, all sufficiently small deformations are geodesically complete precisely when the first Betti number vanishes. In dimension three we compute the equations for all eight real holonomy representations.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03005"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Compact Lie group actions on Calabi--Yau and canonically polarized manifolds</title>
+      <link>https://arxiv.org/abs/2612.03214</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03214</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
+      <author>Fei Han, Ping Li, Kefeng Liu, Yang Shen</author>
+      <description>&lt;p&gt;&lt;b&gt;Fei Han, Ping Li, Kefeng Liu, Yang Shen&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG, math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct semifree circle actions on two simply connected projective threefolds $X$ and $X_-$, one with trivial canonical bundle and holonomy $\SU(3)$, the other with ample canonical bundle. Among simply connected projective $n$-folds with trivial canonical bundle, examples with a nontrivial smooth circle action exist precisely for $n=3$ and for $n\ge5$. When the canonical bundle is ample, the corresponding range is $n\ge3$. On a compact Ricci-flat K\&amp;quot;ahler manifold whose simply connected factor has nonzero $\Ahat$-genus, the largest effective torus has dimension $b_1$. On a projective $n$-fold of maximal Albanese dimension and Kodaira dimension $\kappa$, an effective torus has dimension at most $2(n-\kappa)$. Finally, we exclude effective $\SU(2)$ actions on Calabi--Yau manifolds of complex dimension at most five and on threefolds with ample canonical bundle under one of three sufficient conditions. On every product $X^a\times X_-^b$ with $a+b&amp;gt;0$, every compact connected Lie group acting smoothly and effectively is a torus.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03214"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Families of compact complex manifolds with a K\"ahler fibre</title>
+      <link>https://arxiv.org/abs/2612.03350</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03350</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
+      <author>Kefeng Liu, Yang Shen</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Yang Shen&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For a proper holomorphic submersion with connected base and fibres, we prove that if one fibre is K\&amp;quot;ahler with vanishing real first Chern class, then every fibre belongs to Fujiki&amp;#x27;s class $\mathcal{C}$. For any Beauville--Bogomolov cover of the K\&amp;quot;ahler fibre, every other fibre admits a finite \&amp;#x27;etale cover of the same degree with a corresponding product decomposition. The torus factor remains a torus, the strict Calabi--Yau factors are Moishezon with trivial canonical bundle, and the symplectic factors are bimeromorphic to irreducible holomorphic symplectic manifolds of the original deformation types. We also prove that, when all fibres belong to $\mathcal{C}$ and one is K\&amp;quot;ahler, the K\&amp;quot;ahler locus is dense. Outside a countable union of complex submanifolds of positive codimension in open subsets of the base, all fibres are K\&amp;quot;ahler and $(1,1)$-projected Gauss--Manin transport identifies their K\&amp;quot;ahler cones. If some K\&amp;quot;ahler fibre has $h^{2,0}=0$, every fibre is Moishezon and the non-K\&amp;quot;ahler locus is closed analytic. On the full component of the space of complex structures modulo isotopy containing a given irreducible hyperk\&amp;quot;ahler structure, the period map identifies the Hausdorff quotient with the period domain.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03350"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Exotic complex structure on $\mathbb{CP}^{6}$</title>

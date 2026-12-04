@@ -8016,5 +8016,208 @@
   "seen": "2026-12-03T06:20:12.547488+00:00",
   "summary": "We show that the tree amplituhedron for the physical case m = 4 is a closed ball.",
   "title": "The amplituhedron is a ball"
+ },
+ "2612.05436": {
+  "announce": "new",
+  "authors": [
+   "Yuki Kinoshita",
+   "Linyu Peng"
+  ],
+  "cats": [
+   "nlin.SI",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.05436",
+  "link": "https://arxiv.org/abs/2612.05436",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-04T09:30:11.083575+00:00",
+  "summary": "Conditional symmetries generalize classical symmetry methods and provide a means of constructing reductions of nonlinear equations that may not be obtainable through classical symmetries. However, their systematic formulation for fully discrete equations remains relatively underdeveloped. In this paper, we address this issue for quad-graph equations, which are partial difference equations relating the values of a dependent variable at the four vertices of an elementary quadrilateral. We develop a framework for conditional symmetries of quad-graph equations based on an invariant surface condition (ISC) and the requirement that the linearized symmetry condition (LSC) hold on the solution space of the augmented system consisting of the original equation and the ISC. We show that, under suitable assumptions, the conditional LSC is equivalent to a consistency condition requiring two recursive constructions to yield the same value of the dependent variable at a given lattice point. This equivalence is established for generalized conditional symmetries whose characteristics depend on the values of the dependent variable at $2k+1$ lattice points, where $k$ is an arbitrary positive integer. As an application, we derive several families of conditional symmetries for the lattice potential Korteweg--de Vries equation and investigate the corresponding symmetry reductions. These include twisted reductions of a type studied previously. Furthermore, certain reductions yield a hierarchy of integrable discrete maps, for which we construct Lax pairs. We also obtain explicit solutions for some of the reduced systems and show that, for $k=3$, a particular reduction leads to the McMillan map.",
+  "title": "Conditional symmetries of quad-graph partial difference equations with an application to the lpKdV equation"
+ },
+ "2612.05487": {
+  "announce": "new",
+  "authors": [
+   "Colin Rogers",
+   "Sandra Carillo"
+  ],
+  "cats": [
+   "nlin.SI",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV"
+   ]
+  },
+  "id": "2612.05487",
+  "link": "https://arxiv.org/abs/2612.05487",
+  "matched": [
+   "KdV"
+  ],
+  "seen": "2026-12-04T09:30:11.083575+00:00",
+  "summary": "A novel extension of a canonical solitonic KdV eigenfunction equation is shown to admit hybrid Ermakov-Painleve' II symmetry reduction. The latter allows the exact solution of a class of nonlinear moving boundary problems of Stefan-type.",
+  "title": "An extended KdV eigenfunction equation with Temporal Modulation: Nonlinear Moving Boundary Problems Solvable via Ermakov-Painleve' II Symmetry Reduction"
+ },
+ "2612.05797": {
+  "announce": "new",
+  "authors": [
+   "Tokiro Numasawa",
+   "Keita Tsuji",
+   "Masataka Watanabe"
+  ],
+  "cats": [
+   "hep-th",
+   "cond-mat.str-el",
+   "hep-lat"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.05797",
+  "link": "https://arxiv.org/abs/2612.05797",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-04T09:30:11.083575+00:00",
+  "summary": "Motivated by the fermion-monopole scattering problem, we study how a fermion wavepacket reflects from the Maldacena-Ludwig boundary in an exactly solvable lattice model. Using four copies of the fermionic modified Villain model, we gauge the chiral fermion parity and construct a non-invertible lattice operator that implements chiral triality. We derive its action on a pair of left-moving fermions: their product maps to two spinor twist operators joined by a chiral fermion parity string. Applying triality to the $SO(8)$ Gross-Neveu interaction gives a fermionic modified Villain realization of the Fidkowski-Kitaev interaction. Taking its strong-coupling limit on a half-line yields the Maldacena-Ludwig boundary and its residual Gauss law constraint. We verify the boundary condition from the finite-size spectrum and follow the scattering in real time. When a left-moving wavepacket carrying unit charge in one flavor reflects from the boundary, the outgoing right-moving wavepacket carries a mean charge of $1/2$ in each of the four flavors. We construct a microscopic operator with these spinor charges at the endpoint of a $(-1)^{F_R}$ string extending to the boundary and confirm that the fermion is scattered into the twisted sector spinor particle.",
+  "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model"
+ },
+ "2612.05813": {
+  "announce": "new",
+  "authors": [
+   "Cheng Shang",
+   "Donghoon Kim",
+   "Tomotaka Kuwahara"
+  ],
+  "cats": [
+   "math-ph",
+   "cond-mat.stat-mech",
+   "math.MP",
+   "quant-ph"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.05813",
+  "link": "https://arxiv.org/abs/2612.05813",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-04T09:30:11.083575+00:00",
+  "summary": "A static linear potential can suppress particle transport, yet particle confinement alone does not imply information localization. In this Letter, we establish rigorous dynamical bounds for spinless-fermion Stark chains by distinguishing dipole-changing from dipole-preserving processes. We first prove that, in a monotone power-law potential, every single-particle eigenstate has exponentially decaying spatial tails outside its resonant region. For finitely many interacting fermions on a half-line, we then establish one-sided confinement at all times for states initially supported in a finite region. In the standard nearest-neighbor Stark chain with density-density interactions, we further establish a doubly projected logarithmic commutator bound for initially well-separated particles at fixed particle number, valid below the initial separation scale. By contrast, in a model with local pair hopping that conserves the total dipole, we prove an algebraic commutator lower bound at times proportional to distance, ruling out Lieb-Robinson-type bounds with a logarithmic light cone even at arbitrarily strong fields. Our results rigorously demonstrate that particle confinement can coexist with information propagation under dipole constraints. Whether information remains localized also depends on the detailed structure of the couplings that permit local particle rearrangements.",
+  "title": "Dipole Constraints on Dynamical Locality in Stark Fermion Chains"
+ },
+ "2612.05987": {
+  "announce": "cross",
+  "authors": [
+   "Shintarou Yanagida"
+  ],
+  "cats": [
+   "math-ph",
+   "math.MP",
+   "math.QA",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV"
+   ],
+   "topics": [
+    "KdV hierarchy"
+   ]
+  },
+  "id": "2612.05987",
+  "link": "https://arxiv.org/abs/2612.05987",
+  "matched": [
+   "KdV",
+   "KdV hierarchy"
+  ],
+  "seen": "2026-12-04T09:30:11.083575+00:00",
+  "summary": "Motivated by Feigin and Frenkel's cohomological construction of quantum integrals of motion, we study the horizontal cohomology of the KdV hierarchy. Using the quantum Hamiltonian densities and their derivatives with respect to the background charge, we construct a closed $2$-form with coefficients in a Heisenberg vertex algebra. After rescaling, its classical limit agrees, up to an exact form, with the Lagrangian multiform for the potential mKdV hierarchy restricted to solutions. We determine the ambiguity of the quantum corrections under normalization. For subfamilies containing the flow associated with $I_3$, the quotient of the second horizontal cohomology in weight zero by the Hamiltonian classes is free of rank one, generated by the Lagrangian multiform. In this weight, specialization of quantum cohomology over the formal power series ring recovers classical cohomology. For subfamilies containing the flows associated with $I_3$ and $I_5$, we establish an analogous comparison in odd horizontal weights at least three, where the cohomology is of rank one.",
+  "title": "Cohomology and quantization of Lagrangian multiforms for the KdV hierarchy"
+ },
+ "2612.06115": {
+  "announce": "cross",
+  "authors": [
+   "Sergey Mozgovoy"
+  ],
+  "cats": [
+   "math.AG",
+   "math.CO"
+  ],
+  "feeds": {
+   "topics": [
+    "Hurwitz number"
+   ]
+  },
+  "id": "2612.06115",
+  "link": "https://arxiv.org/abs/2612.06115",
+  "matched": [
+   "Hurwitz number"
+  ],
+  "seen": "2026-12-04T09:30:11.083575+00:00",
+  "summary": "We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures. We also realize weighted $b$-Hurwitz numbers as matrix coefficients of tautological cup-product operators.",
+  "title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes"
+ },
+ "2612.06158": {
+  "announce": "new",
+  "authors": [
+   "Samuel Grushevsky",
+   "Anatoli Shatsila"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Samuel Grushevsky"
+   ]
+  },
+  "id": "2612.06158",
+  "link": "https://arxiv.org/abs/2612.06158",
+  "matched": [
+   "Samuel Grushevsky"
+  ],
+  "seen": "2026-12-04T09:30:11.083575+00:00",
+  "summary": "We present two proofs of the $\\Gamma_{00}$ conjecture of van Geemen and van der Geer and an application to a question of Smith and Varley on the geometry of the Gauss map.",
+  "title": "The $\\Gamma_{00}$ conjecture and hyperelliptic Jacobians"
+ },
+ "2612.06187": {
+  "announce": "new",
+  "authors": [
+   "Rajae Sammani",
+   "Abdellah Sebbar"
+  ],
+  "cats": [
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.06187",
+  "link": "https://arxiv.org/abs/2612.06187",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-04T09:30:11.083575+00:00",
+  "summary": "We study fermionic conformal field theories obtained by gluing $A_3$ blocks with odd self-dual $\\mathbb Z_4$ codes. The code determines the Ramond shift and gives finite sums for the four spin-structure partition functions. Each odd code determines two even neighbours related by a $\\mathbb Z_2$ gauging. For two blocks the construction yields nine inequivalent spin theories at $c=\\bar c=6$. At the standard positive form, a given chirality admits an $N=1$ supercurrent for its full stress tensor precisely when the supports of its weight-$3/2$ fields form a perfect matching of the blocks. A perfect matching gives a chiral $N=2$ structure, and matchings in both chiralities give $N=(2,2)$. Exactly two of the nine theories have $N=(2,2)$ supersymmetry. One is the Gaberdiel-Taormina-Volpato-Wendland (GTVW) K3 model. We give a split-$\\mathbb Z_4$ realization of this model and an explicit local Clifford rotation taking the Harvey-Moore hexacode state to its supercurrent state, up to phase. The other theory is its orbifold by a specified hexacode involution. From the action on the integral Ramond charge lattice we identify the orbifold, in the four-plane description of K3 sigma models, with a rational point of the Enriques sigma model obtained from $Km(E_i\\times\\mathsf E_i)$, where $E_i=\\mathbb C/(\\mathbb Z+i\\mathbb Z)$.",
+  "title": "An Enriques Orbifold of the GTVW K3 Model from odd $\\mathbb Z_4$ codes"
  }
 }

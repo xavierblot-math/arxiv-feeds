@@ -4,14 +4,46 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 03 Dec 2026 06:20:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:30:35 +0000</lastBuildDate>
     <item>
-      <title>Stable Harbourne conjecture and expected resurgence</title>
-      <link>https://arxiv.org/abs/2612.03012</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.03012</guid>
-      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
-      <author>Sankhaneel Bisui, Tai Huy Ha, Dipendranath Mahato</author>
-      <description>&lt;p&gt;&lt;b&gt;Sankhaneel Bisui, Tai Huy Ha, Dipendranath Mahato&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: resurgence · math.AC, math.AG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We establish the stable Harbourne conjecture for radical ideals in arbitrary Noetherian regular rings. In fact, we show that the resurgence of every proper radical ideal of big height at least two in a regular ring is strictly less than its big height. We also prove a strengthened uniform containment for homogeneous radical ideals in characteristic zero, establishing, in particular, the Harbourne--Huneke containment in big height two.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03012"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Refined $b$-conjecture, Hurwitz theory and Hilbert schemes</title>
+      <link>https://arxiv.org/abs/2612.06115</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06115</guid>
+      <pubDate>Fri, 04 Dec 2026 09:30:11 +0000</pubDate>
+      <author>Sergey Mozgovoy</author>
+      <description>&lt;p&gt;&lt;b&gt;Sergey Mozgovoy&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Hurwitz number · math.AG, math.CO · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures. We also realize weighted $b$-Hurwitz numbers as matrix coefficients of tautological cup-product operators.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.06115"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dipole Constraints on Dynamical Locality in Stark Fermion Chains</title>
+      <link>https://arxiv.org/abs/2612.05813</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05813</guid>
+      <pubDate>Fri, 04 Dec 2026 09:30:11 +0000</pubDate>
+      <author>Cheng Shang, Donghoon Kim, Tomotaka Kuwahara</author>
+      <description>&lt;p&gt;&lt;b&gt;Cheng Shang, Donghoon Kim, Tomotaka Kuwahara&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · math-ph, cond-mat.stat-mech, math.MP, quant-ph · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A static linear potential can suppress particle transport, yet particle confinement alone does not imply information localization. In this Letter, we establish rigorous dynamical bounds for spinless-fermion Stark chains by distinguishing dipole-changing from dipole-preserving processes. We first prove that, in a monotone power-law potential, every single-particle eigenstate has exponentially decaying spatial tails outside its resonant region. For finitely many interacting fermions on a half-line, we then establish one-sided confinement at all times for states initially supported in a finite region. In the standard nearest-neighbor Stark chain with density-density interactions, we further establish a doubly projected logarithmic commutator bound for initially well-separated particles at fixed particle number, valid below the initial separation scale. By contrast, in a model with local pair hopping that conserves the total dipole, we prove an algebraic commutator lower bound at times proportional to distance, ruling out Lieb-Robinson-type bounds with a logarithmic light cone even at arbitrarily strong fields. Our results rigorously demonstrate that particle confinement can coexist with information propagation under dipole constraints. Whether information remains localized also depends on the detailed structure of the couplings that permit local particle rearrangements.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.05813"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cohomology and quantization of Lagrangian multiforms for the KdV hierarchy</title>
+      <link>https://arxiv.org/abs/2612.05987</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05987</guid>
+      <pubDate>Fri, 04 Dec 2026 09:30:11 +0000</pubDate>
+      <author>Shintarou Yanagida</author>
+      <description>&lt;p&gt;&lt;b&gt;Shintarou Yanagida&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV hierarchy · math-ph, math.MP, math.QA, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Motivated by Feigin and Frenkel&amp;#x27;s cohomological construction of quantum integrals of motion, we study the horizontal cohomology of the KdV hierarchy. Using the quantum Hamiltonian densities and their derivatives with respect to the background charge, we construct a closed $2$-form with coefficients in a Heisenberg vertex algebra. After rescaling, its classical limit agrees, up to an exact form, with the Lagrangian multiform for the potential mKdV hierarchy restricted to solutions. We determine the ambiguity of the quantum corrections under normalization. For subfamilies containing the flow associated with $I_3$, the quotient of the second horizontal cohomology in weight zero by the Hamiltonian classes is free of rank one, generated by the Lagrangian multiform. In this weight, specialization of quantum cohomology over the formal power series ring recovers classical cohomology. For subfamilies containing the flows associated with $I_3$ and $I_5$, we establish an analogous comparison in odd horizontal weights at least three, where the cohomology is of rank one.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.05987"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model</title>
+      <link>https://arxiv.org/abs/2612.05797</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05797</guid>
+      <pubDate>Fri, 04 Dec 2026 09:30:11 +0000</pubDate>
+      <author>Tokiro Numasawa, Keita Tsuji, Masataka Watanabe</author>
+      <description>&lt;p&gt;&lt;b&gt;Tokiro Numasawa, Keita Tsuji, Masataka Watanabe&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, cond-mat.str-el, hep-lat · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Motivated by the fermion-monopole scattering problem, we study how a fermion wavepacket reflects from the Maldacena-Ludwig boundary in an exactly solvable lattice model. Using four copies of the fermionic modified Villain model, we gauge the chiral fermion parity and construct a non-invertible lattice operator that implements chiral triality. We derive its action on a pair of left-moving fermions: their product maps to two spinor twist operators joined by a chiral fermion parity string. Applying triality to the $SO(8)$ Gross-Neveu interaction gives a fermionic modified Villain realization of the Fidkowski-Kitaev interaction. Taking its strong-coupling limit on a half-line yields the Maldacena-Ludwig boundary and its residual Gauss law constraint. We verify the boundary condition from the finite-size spectrum and follow the scattering in real time. When a left-moving wavepacket carrying unit charge in one flavor reflects from the boundary, the outgoing right-moving wavepacket carries a mean charge of $1/2$ in each of the four flavors. We construct a microscopic operator with these spinor charges at the endpoint of a $(-1)^{F_R}$ string extending to the boundary and confirm that the fermion is scattered into the twisted sector spinor particle.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.05797"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An Enriques Orbifold of the GTVW K3 Model from odd $\mathbb Z_4$ codes</title>
+      <link>https://arxiv.org/abs/2612.06187</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06187</guid>
+      <pubDate>Fri, 04 Dec 2026 09:30:11 +0000</pubDate>
+      <author>Rajae Sammani, Abdellah Sebbar</author>
+      <description>&lt;p&gt;&lt;b&gt;Rajae Sammani, Abdellah Sebbar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study fermionic conformal field theories obtained by gluing $A_3$ blocks with odd self-dual $\mathbb Z_4$ codes. The code determines the Ramond shift and gives finite sums for the four spin-structure partition functions. Each odd code determines two even neighbours related by a $\mathbb Z_2$ gauging. For two blocks the construction yields nine inequivalent spin theories at $c=\bar c=6$. At the standard positive form, a given chirality admits an $N=1$ supercurrent for its full stress tensor precisely when the supports of its weight-$3/2$ fields form a perfect matching of the blocks. A perfect matching gives a chiral $N=2$ structure, and matchings in both chiralities give $N=(2,2)$. Exactly two of the nine theories have $N=(2,2)$ supersymmetry. One is the Gaberdiel-Taormina-Volpato-Wendland (GTVW) K3 model. We give a split-$\mathbb Z_4$ realization of this model and an explicit local Clifford rotation taking the Harvey-Moore hexacode state to its supercurrent state, up to phase. The other theory is its orbifold by a specified hexacode involution. From the action on the integral Ramond charge lattice we identify the orbifold, in the four-plane description of K3 sigma models, with a rational point of the Enriques sigma model obtained from $Km(E_i\times\mathsf E_i)$, where $E_i=\mathbb C/(\mathbb Z+i\mathbb Z)$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.06187"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Temperley-Lieb and Fusion</title>
@@ -20,6 +52,14 @@
       <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
       <author>Marius de Leeuw, Tommaso Franzini, Adolfo Holguin, Vera Posch</author>
       <description>&lt;p&gt;&lt;b&gt;Marius de Leeuw, Tommaso Franzini, Adolfo Holguin, Vera Posch&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper we study the fusion properties of integrable models related to Temperley-Lieb algebras. These models are closely related to the XXZ model, although they do not necessarily admit a local description in terms of spins. Temperley-Lieb models arise under very general assumptions from anyonic spin chains based on fusion categories. We review the fusion procedure of R-matrices from a diagrammatic perspective and apply it to R-matrices built from fusion categories. This allows us to generate families of integrable anyonic spin chains analogous to higher spin XXZ chains.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.02611"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Stable Harbourne conjecture and expected resurgence</title>
+      <link>https://arxiv.org/abs/2612.03012</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03012</guid>
+      <pubDate>Thu, 03 Dec 2026 06:20:12 +0000</pubDate>
+      <author>Sankhaneel Bisui, Tai Huy Ha, Dipendranath Mahato</author>
+      <description>&lt;p&gt;&lt;b&gt;Sankhaneel Bisui, Tai Huy Ha, Dipendranath Mahato&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: resurgence · math.AC, math.AG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We establish the stable Harbourne conjecture for radical ideals in arbitrary Noetherian regular rings. In fact, we show that the resurgence of every proper radical ideal of big height at least two in a regular ring is strictly less than its big height. We also prove a strengthened uniform containment for homogeneous radical ideals in characteristic zero, establishing, in particular, the Harbourne--Huneke containment in big height two.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.03012"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Causal set QFT from deformation quantisation</title>

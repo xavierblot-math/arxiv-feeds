@@ -1,21 +1,19 @@
-Last run: 2026-12-03 06:20 UTC
-Announcements downloaded: 299 (0 category feeds failed)
-New papers stored this run: 10
+Last run: 2026-12-04 09:30 UTC
+Announcements downloaded: 246 (0 category feeds failed)
+New papers stored this run: 8
 
-ag             |   54 items |   4 new this run
-amplituhedron  |    6 items |   1 new this run
-broad          |   98 items |   4 new this run
+ag             |   55 items |   1 new this run
+amplituhedron  |    6 items |   0 new this run
+broad          |  101 items |   3 new this run
 mathphys       |   31 items |   0 new this run
-topics         |  159 items |   3 new this run
+topics         |  164 items |   5 new this run
 
 Matched this run:
-  Gromov-Witten                            | Semisimple orbifold quantum cohomology and blow-ups at smooth points
-  Kefeng Liu                               | Families of compact complex manifolds with a K\"ahler fibre
-  Gromov-Witten                            | Degree-two Gopakumar--Vafa invariants of local curves in arbitrary gen
-  resurgence                               | Stable Harbourne conjecture and expected resurgence
-  Kefeng Liu                               | Compact Lie group actions on Calabi--Yau and canonically polarized man
-  r-spin                                   | Temperley-Lieb and Fusion
-  KdV, Korteweg-de Vries                   | Long-time computations of KdV and mKdV soliton gases
-  Thomas Lam                               | The amplituhedron is a ball
-  Kefeng Liu                               | The Angular Berwald Quartic and Volume Growth on Landsberg Manifolds
-  Kefeng Liu                               | Right Primitive Cohomology and Deformation of Affine Manifolds
+  Hurwitz number                           | Refined $b$-conjecture, Hurwitz theory and Hilbert schemes
+  Samuel Grushevsky                        | The $\Gamma_{00}$ conjecture and hyperelliptic Jacobians
+  r-spin                                   | Dipole Constraints on Dynamical Locality in Stark Fermion Chains
+  KdV, KdV hierarchy                       | Cohomology and quantization of Lagrangian multiforms for the KdV hiera
+  KdV, Korteweg-de Vries                   | Conditional symmetries of quad-graph partial difference equations with
+  KdV                                      | An extended KdV eigenfunction equation with Temporal Modulation: Nonli
+  r-spin                                   | Lattice chiral triality and the Maldacena-Ludwig boundary condition in
+  r-spin                                   | An Enriques Orbifold of the GTVW K3 Model from odd $\mathbb Z_4$ codes
