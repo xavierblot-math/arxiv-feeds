@@ -1,19 +1,9 @@
-Last run: 2026-12-04 09:30 UTC
+Last run: 2026-12-05 00:39 UTC
 Announcements downloaded: 246 (0 category feeds failed)
-New papers stored this run: 8
+New papers stored this run: 0
 
 ag             |   55 items |   1 new this run
 amplituhedron  |    6 items |   0 new this run
 broad          |  101 items |   3 new this run
 mathphys       |   31 items |   0 new this run
 topics         |  164 items |   5 new this run
-
-Matched this run:
-  Hurwitz number                           | Refined $b$-conjecture, Hurwitz theory and Hilbert schemes
-  Samuel Grushevsky                        | The $\Gamma_{00}$ conjecture and hyperelliptic Jacobians
-  r-spin                                   | Dipole Constraints on Dynamical Locality in Stark Fermion Chains
-  KdV, KdV hierarchy                       | Cohomology and quantization of Lagrangian multiforms for the KdV hiera
-  KdV, Korteweg-de Vries                   | Conditional symmetries of quad-graph partial difference equations with
-  KdV                                      | An extended KdV eigenfunction equation with Temporal Modulation: Nonli
-  r-spin                                   | Lattice chiral triality and the Maldacena-Ludwig boundary condition in
-  r-spin                                   | An Enriques Orbifold of the GTVW K3 Model from odd $\mathbb Z_4$ codes
