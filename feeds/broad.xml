@@ -4,7 +4,15 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:57:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:34:00 +0000</lastBuildDate>
+    <item>
+      <title>Vertex operators for Schur and Schur's Q-functions via exactly solvable lattice models</title>
+      <link>https://arxiv.org/abs/2612.07760</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.07760</guid>
+      <pubDate>Mon, 07 Dec 2026 18:33:35 +0000</pubDate>
+      <author>Ben Brubaker, Andrew Hardt, Christian Korff, Simon Wood</author>
+      <description>&lt;p&gt;&lt;b&gt;Ben Brubaker, Andrew Hardt, Christian Korff, Simon Wood&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: integrable hierarch · math.CO, math-ph, math.MP, math.RT, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Vertex operators for symmetric functions play an important role in representation theory and integrable hierarchies of PDEs such as the Kadomtsev-Petiashvili hierarchies of type A and $B$. In this article we give a novel construction of the vertex operators for Schur and Schur&amp;#x27;s Q-functions over the integers. Previously known expressions for these vertex operators are given in terms of Dirac (charged) or Majorana (neutral) fermions. Here we realise them in terms of transfer matrices of an exactly solvable lattice model from statistical mechanics, the asymmetric six-vertex model. This allows us to work over the integers and directly relate our construction to the Grothendieck rings for linear and projective representations of the symmetric groups. We also use our approach to give a new combinatorial description of the product structure on both rings.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.07760"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Conditional symmetries of quad-graph partial difference equations with an application to the lpKdV equation</title>
       <link>https://arxiv.org/abs/2612.05436</link>

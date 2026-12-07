@@ -1,9 +1,14 @@
-Last run: 2026-12-06 23:57 UTC
-Announcements downloaded: 0 (0 category feeds failed)
-New papers stored this run: 0
+Last run: 2026-12-07 18:33 UTC
+Announcements downloaded: 227 (0 category feeds failed)
+New papers stored this run: 3
 
 ag             |   55 items |   0 new this run
 amplituhedron  |    6 items |   0 new this run
-broad          |  101 items |   0 new this run
+broad          |  102 items |   1 new this run
 mathphys       |   31 items |   0 new this run
-topics         |  164 items |   0 new this run
+topics         |  166 items |   2 new this run
+
+Matched this run:
+  integrable hierarch                      | Vertex operators for Schur and Schur's Q-functions via exactly solvabl
+  r-spin                                   | Towards a Cosmological ParkeTaylor Formula I
+  r-spin                                   | Analytic constraints on elastic scattering amplitudes with helicity
