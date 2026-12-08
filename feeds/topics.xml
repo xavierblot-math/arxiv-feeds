@@ -4,7 +4,55 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Mon, 07 Dec 2026 18:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:43:26 +0000</lastBuildDate>
+    <item>
+      <title>The conifold gap from the x-y swap: local recursion, the formal quintic, and toric mirrors</title>
+      <link>https://arxiv.org/abs/2612.09808</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.09808</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>Juping Chen, Linji Chen, Bohan Fang, Zhengyu Zong</author>
+      <description>&lt;p&gt;&lt;b&gt;Juping Chen, Linji Chen, Bohan Fang, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Givental, topological recursion, x-y swap · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A conifold gap fixes the entire polar part of a higher-genus free energy in the vanishing period. We derive a local gap theorem for topological recursion from a selection rule for polynomial moments of a rational reference curve. In the relative graph expansion, each nonzero moment on the degenerating block requires a minimum weight, while the order of a deformation bounds the weight it can supply. Their comparison removes all subleading poles, including those arising from interactions with regular recursion points. A separate residue calculation determines the leading coefficient. For the root-specialized formal quintic we construct local formal spectral data that realize the Givental potential in a specified conifold period frame. The construction identifies its full calibration, unit translation, bidifferential and vacuum, with physical scale given by the exact geometric period. Local stationary phase bounds the pole at each loop order and gives a holomorphic remainder at each fixed genus. For a one-node toric mirror curve, the plumbing and polarization results of Chen, Chen, Fang and Zong put the geometric free energy in the setting of the local theorem. A stronger selection rule for its Gaussian neck identifies the boundary value of the remainder with the limiting regular vacuum.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.09808"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An elliptic beta integral on $L(r,-1)\times S^1$ and its applications</title>
+      <link>https://arxiv.org/abs/2612.10671</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10671</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>\c{S}ahin \c{C}etin, Ilmar Gahramanov, Do\u{g}a Sa\u{g}lam</author>
+      <description>&lt;p&gt;&lt;b&gt;\c{S}ahin \c{C}etin, Ilmar Gahramanov, Do\u{g}a Sa\u{g}lam&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the elliptic lift of the sum-residue lens block, which describes a chiral multiplet on $L(r,-1)\times S^1$. We prove the corresponding elliptic beta integral, in which the R-symmetry twist fixes the sum of the holonomy labels. From it we derive a $W(E_7)$ transformation and a lens version of the $W(F_4)$ symmetry of van de Bult, interpreted as S-duality of the $SU(2)$ theory with four flavors. Limits of the integral include a lens hyperbolic beta integral, the one-loop determinants of the topologically twisted index on $S^2\times S^1$ and lens basic hypergeometric integrals. Via the gauge/YBE correspondence we obtain a master solution of the star-triangle relation, whose quasi-classical limit couples Q4 to a $\mathbb{Z}_r$ spin model. Finally, we propose a determinant formula for hypergeometric $\tau$-functions of the elliptic Painlev\&amp;#x27;e equation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.10671"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A pre-geometric route to JT gravity, Schwarzian quantum mechanics and SYK</title>
+      <link>https://arxiv.org/abs/2612.10962</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10962</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>A Addazi</author>
+      <description>&lt;p&gt;&lt;b&gt;A Addazi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the two-dimensional version of pre-geometric gravity based on the Anti-de Sitter gauge algebra \(\mathfrak{so}(1,2)\simeq\mathfrak{sl}(2,\mathbb{R})\). The fundamental fields are a gauge connection and an adjoint scalar, and the only available invariants are built with the densitized spacetime symbol and the internal epsilon tensor. We establish a fundamental dichotomy in the emergent theory. First, without assuming any spontaneous symmetry breaking (SSB), the lower-dimensional MacDowell--Mansouri term becomes the full Jackiw--Teitelboim (JT) action, including the dilaton field and the cosmological constant, while preserving the full \(SL(2,\mathbb{R})\) gauge group. Second, to demonstrate the emergence of a metric tensor, SSB is necessary: the scalar must acquire a vacuum expectation value to break the symmetry and generate the emergent zweibein, metric, inverse metric, and volume element. We can use this SSB dictionary to construct pre-geometric kinetic terms for scalar, spinor, and Yang--Mills matter fields that reduce to their standard covariant forms in the broken phase. Finally, the BF defect potential is introduced as a pre-geometric scalar potential, establishing a bridge to the boundary Schwarzian/SYK correspondence. We show that while the MacDowell--Mansouri term yields a vanishing boundary contribution under Dirichlet conditions, the scalar potential provides a non-trivial boundary term in the presence of a string-like defect, serving as the origin of the Schwarzian coupling.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.10962"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cut-and-join equations for $G(m,p,n)$</title>
+      <link>https://arxiv.org/abs/2612.09822</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.09822</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>Rapha\"el Fesler, Denis Gorodkov</author>
+      <description>&lt;p&gt;&lt;b&gt;Rapha\&amp;quot;el Fesler, Denis Gorodkov&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Hurwitz number · math.CO · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study Hurwitz numbers of the complex reflection groups $G(m,p,n)$, which count factorizations into reflections of prescribed types. Unlike for the wreath products $G(m,1,n)$, conjugacy classes split in $G(m,p,n)$. We decompose the centre of the group algebra of $G(m,p,n)$ into eigenspaces of the cyclic symmetry permuting split classes, and identify each eigenspace with part of the centre of a smaller wreath product, on which multiplication by reflections acts by rescaled cut-and-join operators. We deduce cut-and-join equations for the generating function of the Hurwitz numbers. For $G(m,m,n)$ we also give a model in terms of ribbon decompositions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.09822"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Complex saddles and near-extremal limits of Kerr--Newman--AdS$_4$ black holes</title>
+      <link>https://arxiv.org/abs/2612.10214</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10214</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>Bum-Hoon Lee, Hocheol Lee, Somyadip Thakur</author>
+      <description>&lt;p&gt;&lt;b&gt;Bum-Hoon Lee, Hocheol Lee, Somyadip Thakur&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, gr-qc · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We investigate whether the large four-dimensional Kerr--Newman--AdS black hole still contributes to the canonical entropy integral as a complex saddle below the lower spinodal. We determine its coefficient in the contour decomposition using a flat entropy measure at fixed angular momentum and electric charge. Along a cooling path at complex inverse temperature, the small saddle overtakes the large one in exponential weight above the spinodal. Both still contribute below it until a descending flow connects them at a Stokes wall and the large saddle leaves the contour decomposition. Near coexistence, cancellation between the two saddle contributions gives Fisher zeros, and the latent heat fixes their leading imaginary spacing. Near extremality the minisuperspace action matches the static Jackiw--Teitelboim action off shell, fixing the local steepest-descent directions at the surviving small saddle. The extremal endpoint excludes zeros at sufficiently low temperature in each closed angular sector where the inverse temperature has positive real part. On this cooling path the near-extremal small black hole contributes even though its metric violates the Kontsevich--Segal--Witten bound at the AdS boundary. At slower rotation both exterior metrics remain allowable across a Stokes wall.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.10214"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Polar quasinormal modes and quasibound states of black holes in quadratic gravity</title>
+      <link>https://arxiv.org/abs/2612.10236</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10236</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>Qi Lai, Yun-Song Piao, Jun Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Qi Lai, Yun-Song Piao, Jun Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · gr-qc, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We derive coupled second-order master equations for polar spin-2 perturbations of Schwarzschild and non-Schwarzschild black holes in quadratic gravity and compute their quasinormal modes (QNMs) and quasibound states (QBSs) for $\ell=1$ and $\ell=2$. On the non-Schwarzschild branch, the Tensor and massless-led QNMs exhibit an avoided crossing near the bifurcation. On this branch, the ADM mass and the complex frequencies of both QNMs and QBSs approach finite, nonzero values as the horizon radius tends to zero at fixed spin-2 mass. Although the six fundamental QNM families considered remain damped for $0.005\leq p\lesssim1.127$, where $p=\mu r_h$ is the dimensionless horizon radius, we find growing quadrupolar QBSs on both sides of the bifurcation. In particular, we find a quadrupolar instability for $p&amp;gt;p_c$, where non-Schwarzschild black holes are stable against monopole perturbations.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.10236"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Towards a Cosmological ParkeTaylor Formula I</title>
       <link>https://arxiv.org/abs/2612.06424</link>

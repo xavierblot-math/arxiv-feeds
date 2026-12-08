@@ -8295,5 +8295,467 @@
   "seen": "2026-12-07T18:33:35.757396+00:00",
   "summary": "We derive bounds on the masses and spins exchanged in four-dimensional photon and graviton scattering from analyticity, crossing symmetry, spectral positivity, and polynomial Regge boundedness. We work in a weak-coupling regime in which the amplitudes are meromorphic below a cutoff, with finitely many isolated massive levels and finite spin support at each level; a continuum is allowed above the cutoff. In the opposite-helicity channel, the maximum spin at each mass level obeys a sequential bound determined by lower-mass spins, Regge growth, and massless exchange. Crossing further requires sufficiently high-spin equal-helicity states to be accompanied by opposite-helicity states of at least the same spin at an equal or lower mass. We define the spin-$J$ threshold mass as the first mass supporting spin at least $J$. Starting at a spin fixed by Regge growth and massless exchange, the even-spin threshold masses in the opposite-helicity channel form a concave sequence, while each intervening odd-spin threshold mass is at least the average of its neighboring even-spin threshold masses. For weakly-coupled gravity satisfying two subtractions, the opposite-helicity spin-six threshold mass is at most twice the spin-four threshold mass. Under the same assumptions, the spin-four threshold mass in each elastic photon--graviton helicity channel is at least the arithmetic mean of the opposite-helicity photon-pair and graviton-pair spin-four threshold masses. We compare our bounds with two-photon data, assuming observed resonances define the relevant thresholds. Finally, we show that the leading Regge trajectory of the opposite-helicity states can grow asymptotically at most like $m_J^2=\\mathcal{O}(J^\\nu)$ with $\\nu\\approx 1.25$.",
   "title": "Analytic constraints on elastic scattering amplitudes with helicity"
+ },
+ "2612.08319": {
+  "announce": "new",
+  "authors": [
+   "Olivia Dumitrescu",
+   "Yuqian Zhang"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Olivia Dumitrescu"
+   ]
+  },
+  "id": "2612.08319",
+  "link": "https://arxiv.org/abs/2612.08319",
+  "matched": [
+   "Olivia Dumitrescu"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "In this paper we study divisors on blow-ups of homogeneous products of projective spaces in general points. We introduce $(i)$ Weyl divisors and divisorial $(i)$ classes for $i\\in \\{-1,0,1\\}$ using the theory of Dolgachev and Mukai of root systems and intersection pairing of divisors on such spaces. We generalize Noether's inequality, and following Nagata's original approach, we prove that the two concepts we introduce are equivalent for $i\\in\\{-1,0\\}$. Moreover, we prove that the irreducibility condition from the definition of divisorial $(-1)$ classes can be replaced by the numerical condition of having non-negative intersection with all divisorial $(-1)$ classes of smaller degree via the Dolgachev-Mukai pairing.",
+  "title": "On Weyl divisors on blow-ups of products of projective spaces"
+ },
+ "2612.08615": {
+  "announce": "cross",
+  "authors": [
+   "Assaf Zimand",
+   "Shai Dekel"
+  ],
+  "cats": [
+   "math.NA",
+   "cs.NA",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.08615",
+  "link": "https://arxiv.org/abs/2612.08615",
+  "matched": [
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "Physics-Informed Neural Networks (PINNs) provide a flexible framework for solving partial differential equations (PDEs). However, standard PINNs typically employ a fixed network architecture chosen a priori and optimize only the corresponding network weights. Such architectures may be inefficient when the complexity of the target solution varies substantially across the spatiotemporal domain. In this work, we introduce a method that adapts the network architecture during PINN training. Inspired by adaptive domain-decomposition methods and grounded in nonlinear approximation theory, our approach allocates network capacity according to the local complexity of the solution. Experiments on the Burgers, nonlinear Schr\\\"odinger, Allen-Cahn, Korteweg-de Vries and Kuramoto-Sivashinsky equations demonstrate that the method produces more parameter-efficient models while achieving accuracy comparable to or better than that of standard fixed-architecture PINNs.",
+  "title": "Adaptive Physics-Informed Neural Networks"
+ },
+ "2612.09364": {
+  "announce": "cross",
+  "authors": [
+   "Anton Dzhamay",
+   "Alexander Stokes",
+   "Ralph Willox"
+  ],
+  "cats": [
+   "math.AG",
+   "math-ph",
+   "math.MP",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.09364",
+  "link": "https://arxiv.org/abs/2612.09364",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We study a birational self-map of $(\\mathbb{P}^1)^{\\times (s+1)}$ obtained from the discrete Korteweg-de Vries equation through the $(1,s)$-staircase reduction, for arbitrarily large $s\\geq 2$. We show that this map admits a modification to a pseudo-automorphism of a complex rational variety $X$ obtained by a sequence of blowups along smooth centres of codimensions 2 and 3 for all $s\\geq2$. Using this, we give a proof that the degree growth of the map is quadratic. In addition, we show that the $s=2$ case is related to a particular instance of the three-dimensional generalisation of QRT mappings, proposed by Alonso, Suris and Wei, and we also relate the cases of arbitrary $s\\geq2$ to instances of the analogues of QRT maps defined in arbitrarily high dimension by Tsuda.",
+  "title": "Staircase reductions of the discrete KdV equation as pseudo-automorphisms in arbitrarily high dimension"
+ },
+ "2612.09416": {
+  "announce": "new",
+  "authors": [
+   "Shigeki Matsutani"
+  ],
+  "cats": [
+   "nlin.SI",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.09416",
+  "link": "https://arxiv.org/abs/2612.09416",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "The real hyperelliptic solutions of the focusing gauged modified Korteweg-de Vries (FGMKdV) equation describe plane curves whose curvature obeys the focusing MKdV equation, and they are related to the shapes of supercoiled DNA. In our previous paper [Commun.\\ Nonlinear Sci.\\ Numer.\\ Simul.\\ 138 (2024) 108259], the hyperelliptic solutions were evaluated by integrating the Weierstrass-Baker-Dubrovin (WBD) equation for the coordinates $x$ of the points on the Riemann sphere; there the points have to turn back at the branch points by a rule outside the differential equation, which prevents the use of high-order schemes such as the Runge-Kutta method. In this paper, we regard the orbit not as that of $x$ but as that of the points $(x,y)$ of the hyperelliptic curve, and, in the angle expression $(\\varphi,K)$ of the curve, we obtain the coupled WBD equation, a system of ordinary differential equations in which the square root and its sign do not appear and the turning at the branch points occurs automatically. We show that its solution gives the global real solutions of the FGMKdV equation of genus three and five, and that the Runge-Kutta method gives the closed curves with much higher accuracy than the Euler-type quadrature. When two points meet on the same arc, the orbit is continued as a complex conjugate pair, and the solution stays real as a revision of the treatment of the meeting points in the previous work [Math.\\ Phys.\\ Anal.\\ Geom.\\ 27 (2024) 19]. We demonstrate closed curves of genus three and five, including those with meeting points, and compare them with the shapes of DNA.",
+  "title": "A numerical evaluation of real hyperelliptic solutions of the focusing gauged modified KdV equation"
+ },
+ "2612.09603": {
+  "announce": "new",
+  "authors": [
+   "Folkert M\\\"uller-Hoissen",
+   "Rusuo Ye"
+  ],
+  "cats": [
+   "nlin.SI",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "integrable hierarch"
+   ]
+  },
+  "id": "2612.09603",
+  "link": "https://arxiv.org/abs/2612.09603",
+  "matched": [
+   "integrable hierarch"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "The first member of the \"negative\" AKNS hierarchy, often denoted as AKNS(-1) and also known as the \"generalized coupled (integrable) dispersionless\" (generalized CID or CD) system, is a well-studied integrable system. The present work explores \"noncommutative\" generalizations and hierarchies, and derives corresponding vectorial binary Darboux transformations. As a concrete application of the latter and guiding example, we present a comprehensive exploration of exact solutions, generated from trivial seed and also from a plane wave solution, for a complex conjugation reduction of AKNS(-1), extending earlier results for the focusing version of this system and now also treating the defocusing case. From the \"noncommutative\" AKNS(-1) (ncAKNS(-1)) system, in particular 2-component vector versions of the generalized CID system and its reductions are obtained by use of quaternions. Furthermore, a Miura transformation from the \"noncommutative\" generalization of the first negative flow of the Kaup-Newell (KN) hierarchy to the ncAKNS(-1) system is presented. A substantial part of this work is devoted to an exploration of a generalization and extension of the AKNS hierarchy, which has been obtained previously using bidifferential calculus. This consists of two integrable hierarchies of compatible flows and an infinite family of \"mixed flows\", relating them and forming a \"conditional hierarchy\" in the sense that there are necessary compatibility conditions, which are satisfied if the dependent variable is a solution of the two integrable hierarchies. From one branch of the family of mixed flows we recover the negative AKNS hierarchy in the usual commutative algebra setting. But the mixed flows comprise much more. A vectorial binary Darboux transformation is presented for the whole extended generalized AKNS hierarchy, and also for its Miura-dual, which is a generalization of the ncKN hierarchy.",
+  "title": "From the first negative flow to a generalization of the ncAKNS hierarchy: Vectorial Darboux transformations"
+ },
+ "2612.09614": {
+  "announce": "new",
+  "authors": [
+   "Kamyar Amini",
+   "You-Cheng Chou",
+   "Leo Herr",
+   "Y. -P. Lee"
+  ],
+  "cats": [
+   "math.AG",
+   "math.KT"
+  ],
+  "feeds": {
+   "ag": [
+    "Leo Herr"
+   ]
+  },
+  "id": "2612.09614",
+  "link": "https://arxiv.org/abs/2612.09614",
+  "matched": [
+   "Leo Herr"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We prove a completely permutation-equivariant version of the string and dilaton equations in quantum $K$-theory for all genera.",
+  "title": "Permutation-equivariant String and Dilaton equations in quantum K-theory"
+ },
+ "2612.09770": {
+  "announce": "new",
+  "authors": [
+   "Daniel Corey",
+   "Sam Payne"
+  ],
+  "cats": [
+   "math.CO",
+   "math.AC",
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Sam Payne"
+   ]
+  },
+  "id": "2612.09770",
+  "link": "https://arxiv.org/abs/2612.09770",
+  "matched": [
+   "Sam Payne"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We prove that every smooth reflexive lattice polytope of dimension at most nine admits a regular unimodular flag triangulation. Hence each such polytope has the integer decomposition property, and its associated toric ideal has a squarefree quadratic initial ideal. The proof builds on geometric constructions and projection methods of Haase, Paffenholz, Piechnik, and Santos. In the remaining cases, we search for height functions whose initial ideals have no minimal cubic generators. For each quadratic triangulation we construct, we give an exact certificate that can be checked without repeating the search.",
+  "title": "Quadratic triangulations of smooth reflexive polytopes"
+ },
+ "2612.09808": {
+  "announce": "cross",
+  "authors": [
+   "Juping Chen",
+   "Linji Chen",
+   "Bohan Fang",
+   "Zhengyu Zong"
+  ],
+  "cats": [
+   "math.AG",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "Givental",
+    "topological recursion",
+    "x-y swap"
+   ]
+  },
+  "id": "2612.09808",
+  "link": "https://arxiv.org/abs/2612.09808",
+  "matched": [
+   "Givental",
+   "topological recursion",
+   "x-y swap"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "A conifold gap fixes the entire polar part of a higher-genus free energy in the vanishing period. We derive a local gap theorem for topological recursion from a selection rule for polynomial moments of a rational reference curve. In the relative graph expansion, each nonzero moment on the degenerating block requires a minimum weight, while the order of a deformation bounds the weight it can supply. Their comparison removes all subleading poles, including those arising from interactions with regular recursion points. A separate residue calculation determines the leading coefficient. For the root-specialized formal quintic we construct local formal spectral data that realize the Givental potential in a specified conifold period frame. The construction identifies its full calibration, unit translation, bidifferential and vacuum, with physical scale given by the exact geometric period. Local stationary phase bounds the pole at each loop order and gives a holomorphic remainder at each fixed genus. For a one-node toric mirror curve, the plumbing and polarization results of Chen, Chen, Fang and Zong put the geometric free energy in the setting of the local theorem. A stronger selection rule for its Gaussian neck identifies the boundary value of the remainder with the limiting regular vacuum.",
+  "title": "The conifold gap from the x-y swap: local recursion, the formal quintic, and toric mirrors"
+ },
+ "2612.09822": {
+  "announce": "new",
+  "authors": [
+   "Rapha\\\"el Fesler",
+   "Denis Gorodkov"
+  ],
+  "cats": [
+   "math.CO"
+  ],
+  "feeds": {
+   "topics": [
+    "Hurwitz number"
+   ]
+  },
+  "id": "2612.09822",
+  "link": "https://arxiv.org/abs/2612.09822",
+  "matched": [
+   "Hurwitz number"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We study Hurwitz numbers of the complex reflection groups $G(m,p,n)$, which count factorizations into reflections of prescribed types. Unlike for the wreath products $G(m,1,n)$, conjugacy classes split in $G(m,p,n)$. We decompose the centre of the group algebra of $G(m,p,n)$ into eigenspaces of the cyclic symmetry permuting split classes, and identify each eigenspace with part of the centre of a smaller wreath product, on which multiplication by reflections acts by rescaled cut-and-join operators. We deduce cut-and-join equations for the generating function of the Hurwitz numbers. For $G(m,m,n)$ we also give a model in terms of ribbon decompositions.",
+  "title": "Cut-and-join equations for $G(m,p,n)$"
+ },
+ "2612.09860": {
+  "announce": "new",
+  "authors": [
+   "Ming Li",
+   "Kefeng Liu"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.09860",
+  "link": "https://arxiv.org/abs/2612.09860",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We give finite differentiability conditions under which a strongly convex Landsberg energy is Berwald. Write \\(\\rc^{a,r}\\) for continuous derivatives through total order \\(r\\), with at most \\(a\\) base derivatives. On an arbitrary \\(n\\)-manifold, \\(n\\ge4\\), the class \\(\\rc^{3,5}\\cap\\rc^{1,n+1}\\) suffices. In dimension four this is \\(\\rc^{3,5}\\), which also suffices in higher dimensions if the horizontal curvature vanishes over every base point with nonquadratic spray. On a closed base, \\(\\rc^{2,4}\\) suffices in dimension three and, in dimension four, for reversible metrics or nontransitive indicatrices. A weak geodesic transport identity also allows measure-valued second base derivatives. For transitive indicatrices on any base, a volume-product bound (\\(n\\ge3\\)) or a quadratic hyperplane restriction (\\(n\\ge4\\)) on a dense set of fibres suffices at order \\(\\rc^{1,4}\\). At this order in dimension \\(n\\ge4\\), analyticity on a dense set of fibres suffices. On a connected base one nonquadratic analytic fibre suffices.",
+  "title": "The Landsberg--Berwald problem at finite regularity"
+ },
+ "2612.10214": {
+  "announce": "new",
+  "authors": [
+   "Bum-Hoon Lee",
+   "Hocheol Lee",
+   "Somyadip Thakur"
+  ],
+  "cats": [
+   "hep-th",
+   "gr-qc"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.10214",
+  "link": "https://arxiv.org/abs/2612.10214",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We investigate whether the large four-dimensional Kerr--Newman--AdS black hole still contributes to the canonical entropy integral as a complex saddle below the lower spinodal. We determine its coefficient in the contour decomposition using a flat entropy measure at fixed angular momentum and electric charge. Along a cooling path at complex inverse temperature, the small saddle overtakes the large one in exponential weight above the spinodal. Both still contribute below it until a descending flow connects them at a Stokes wall and the large saddle leaves the contour decomposition. Near coexistence, cancellation between the two saddle contributions gives Fisher zeros, and the latent heat fixes their leading imaginary spacing. Near extremality the minisuperspace action matches the static Jackiw--Teitelboim action off shell, fixing the local steepest-descent directions at the surviving small saddle. The extremal endpoint excludes zeros at sufficiently low temperature in each closed angular sector where the inverse temperature has positive real part. On this cooling path the near-extremal small black hole contributes even though its metric violates the Kontsevich--Segal--Witten bound at the AdS boundary. At slower rotation both exterior metrics remain allowable across a Stokes wall.",
+  "title": "Complex saddles and near-extremal limits of Kerr--Newman--AdS$_4$ black holes"
+ },
+ "2612.10236": {
+  "announce": "cross",
+  "authors": [
+   "Qi Lai",
+   "Yun-Song Piao",
+   "Jun Zhang"
+  ],
+  "cats": [
+   "gr-qc",
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.10236",
+  "link": "https://arxiv.org/abs/2612.10236",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We derive coupled second-order master equations for polar spin-2 perturbations of Schwarzschild and non-Schwarzschild black holes in quadratic gravity and compute their quasinormal modes (QNMs) and quasibound states (QBSs) for $\\ell=1$ and $\\ell=2$. On the non-Schwarzschild branch, the Tensor and massless-led QNMs exhibit an avoided crossing near the bifurcation. On this branch, the ADM mass and the complex frequencies of both QNMs and QBSs approach finite, nonzero values as the horizon radius tends to zero at fixed spin-2 mass. Although the six fundamental QNM families considered remain damped for $0.005\\leq p\\lesssim1.127$, where $p=\\mu r_h$ is the dimensionless horizon radius, we find growing quadrupolar QBSs on both sides of the bifurcation. In particular, we find a quadrupolar instability for $p>p_c$, where non-Schwarzschild black holes are stable against monopole perturbations.",
+  "title": "Polar quasinormal modes and quasibound states of black holes in quadratic gravity"
+ },
+ "2612.10307": {
+  "announce": "cross",
+  "authors": [
+   "Andreas Chatziafratis",
+   "Spyridon Kamvissis",
+   "Georgia Karali",
+   "Alexandra Stavrianidi"
+  ],
+  "cats": [
+   "math.PR",
+   "math-ph",
+   "math.AP",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.10307",
+  "link": "https://arxiv.org/abs/2612.10307",
+  "matched": [
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We consider the linearized non-homogeneous Korteweg--de Vries equation on the half-line with Brownian Dirichlet data. The solution of this problem admits an explicit integral formula. When the initial data and forcing vanish, the solution is a stochastic integral against an Airy boundary kernel. This kernel gives the exact variance of $u_{xx}(x,t)$, which diverges as $\\sqrt3/(\\pi x)$ as $x\\downarrow0$ at each $t>0$. For each fixed $x>0$, $u_{xx}(x,t)$ converges in distribution to $N(0,\\sqrt3/(\\pi x))$ as $t\\to\\infty$. After renormalizing, the integral $\\int_0^t u_{xx}(x,s)^2\\,\\mathrm{d}s$ converges as $x\\downarrow0$ in $L^2(\\Omega;C([0,T]))$ for every finite $T$. At each positive time, the limit is the sum of a deterministic term and a nonzero element of the second Wiener chaos, so it is non-Gaussian. We also prove an expansion for the covariance of $u_{xx}$ and give a formula for the covariance of the limit. A concluding remark places this result in a broader setting by comparing how the centered time-integrated squared flux behaves for evolution equations of different spatial orders with Brownian boundary data.",
+  "title": "Boundary singularity and renormalization for linear evolution PDEs with Brownian boundary data"
+ },
+ "2612.10671": {
+  "announce": "new",
+  "authors": [
+   "\\c{S}ahin \\c{C}etin",
+   "Ilmar Gahramanov",
+   "Do\\u{g}a Sa\\u{g}lam"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "tau function"
+   ],
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.10671",
+  "link": "https://arxiv.org/abs/2612.10671",
+  "matched": [
+   "r-spin",
+   "tau function"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We study the elliptic lift of the sum-residue lens block, which describes a chiral multiplet on $L(r,-1)\\times S^1$. We prove the corresponding elliptic beta integral, in which the R-symmetry twist fixes the sum of the holonomy labels. From it we derive a $W(E_7)$ transformation and a lens version of the $W(F_4)$ symmetry of van de Bult, interpreted as S-duality of the $SU(2)$ theory with four flavors. Limits of the integral include a lens hyperbolic beta integral, the one-loop determinants of the topologically twisted index on $S^2\\times S^1$ and lens basic hypergeometric integrals. Via the gauge/YBE correspondence we obtain a master solution of the star-triangle relation, whose quasi-classical limit couples Q4 to a $\\mathbb{Z}_r$ spin model. Finally, we propose a determinant formula for hypergeometric $\\tau$-functions of the elliptic Painlev\\'e equation.",
+  "title": "An elliptic beta integral on $L(r,-1)\\times S^1$ and its applications"
+ },
+ "2612.10908": {
+  "announce": "cross",
+  "authors": [
+   "Yi Yang"
+  ],
+  "cats": [
+   "math-ph",
+   "math.MP",
+   "math.RT",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "tau function"
+   ]
+  },
+  "id": "2612.10908",
+  "link": "https://arxiv.org/abs/2612.10908",
+  "matched": [
+   "KdV",
+   "tau function"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "In this paper, we construct affine and toroidal bosonic hierarchies from level $-1$ charged-boson representations of affine Lie algebra $\\widehat{\\mathfrak{sl}}_n$ and toroidal Lie algebra $\\mathfrak{sl}^{\\mathrm{tor}}_n$. For each partition $[n_1,\\ldots,n_N]$, relabelling the charged-boson modes yields their multicomponent forms. Applying multicomponent Friedan--Martinec--Shenker bosonization, we derive explicit Hirota bilinear equations. For affine orbit vectors $\\tau_j$ with $|j|\\leq n$, we establish a reduction of the time variables in the associated scalar tau functions. Under stated time assumptions, we derive low-order nonautonomous equations, including the cylindrical KdV and Painlev\\'e XXXIV equations. We also construct explicit affine and toroidal tau-function solutions from group orbits.",
+  "title": "Multicomponent bosonic hierarchies associated with affine and toroidal Lie algebras of type $A$"
+ },
+ "2612.10962": {
+  "announce": "new",
+  "authors": [
+   "A Addazi"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.10962",
+  "link": "https://arxiv.org/abs/2612.10962",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We study the two-dimensional version of pre-geometric gravity based on the Anti-de Sitter gauge algebra \\(\\mathfrak{so}(1,2)\\simeq\\mathfrak{sl}(2,\\mathbb{R})\\). The fundamental fields are a gauge connection and an adjoint scalar, and the only available invariants are built with the densitized spacetime symbol and the internal epsilon tensor. We establish a fundamental dichotomy in the emergent theory. First, without assuming any spontaneous symmetry breaking (SSB), the lower-dimensional MacDowell--Mansouri term becomes the full Jackiw--Teitelboim (JT) action, including the dilaton field and the cosmological constant, while preserving the full \\(SL(2,\\mathbb{R})\\) gauge group. Second, to demonstrate the emergence of a metric tensor, SSB is necessary: the scalar must acquire a vacuum expectation value to break the symmetry and generate the emergent zweibein, metric, inverse metric, and volume element. We can use this SSB dictionary to construct pre-geometric kinetic terms for scalar, spinor, and Yang--Mills matter fields that reduce to their standard covariant forms in the broken phase. Finally, the BF defect potential is introduced as a pre-geometric scalar potential, establishing a bridge to the boundary Schwarzian/SYK correspondence. We show that while the MacDowell--Mansouri term yields a vanishing boundary contribution under Dirichlet conditions, the scalar potential provides a non-trivial boundary term in the presence of a string-like defect, serving as the origin of the Schwarzian coupling.",
+  "title": "A pre-geometric route to JT gravity, Schwarzian quantum mechanics and SYK"
+ },
+ "2612.11047": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Yang Shen",
+   "Liangdi Zhang"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.11047",
+  "link": "https://arxiv.org/abs/2612.11047",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "We construct finite-time Chern-Ricci flows showing that collapsing complex subvarieties need not detect curvature singularities. On every smooth Fano manifold of complex dimension at least two, the singular set can be nonanalytic while every positive-dimensional subvariety has positive limiting volume. On a fixed projective threefold, we construct a family of flows with prescribed collapsing rational fibers, the same singular set, and the same volume form at each time. We determine which initial metrics in this family are Gauduchon and which fibers collapse under their flows.",
+  "title": "Singular sets and collapsing subvarieties in the Chern-Ricci flow"
+ },
+ "2612.11623": {
+  "announce": "new",
+  "authors": [
+   "Gavril Farkas"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Gavril Farkas"
+   ]
+  },
+  "id": "2612.11623",
+  "link": "https://arxiv.org/abs/2612.11623",
+  "matched": [
+   "Gavril Farkas"
+  ],
+  "seen": "2026-12-08T17:43:01.526649+00:00",
+  "summary": "Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive. We prove a quantitative strengthening of this result and show that the minimal genus of a curve passing through a general point of M_g tends asymptotically to g. Viewed in terms of variations of Hodge structures, our result is complementary to the results of Landesman and Litt on geometric local systems on very general curves.",
+  "title": "The covering genus of the moduli space of curves"
  }
 }
