@@ -4,7 +4,15 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 09 Dec 2026 03:17:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:00:47 +0000</lastBuildDate>
+    <item>
+      <title>Infinitely many components of moduli spaces of positively curved metrics on homotopy spheres</title>
+      <link>https://arxiv.org/abs/2612.12971</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12971</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:22 +0000</pubDate>
+      <author>Fuquan Fang, Kefeng Liu, Liangdi Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Fuquan Fang, Kefeng Liu, Liangdi Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.GT, math.DG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Every homotopy $7$-sphere, half of the $992$ oriented homotopy $11$-spheres, and every one-sided quaternionic homotopy sphere in dimension $4b+3$, $b\geq 3$, admit strongly positively curved metrics in infinitely many path-connected components of the positive scalar curvature moduli space. Their conformal classes lie in infinitely many noncompact components of the moduli space of conformal classes with nonnegative Yamabe constant. On each of these seven- and eleven-dimensional spheres, the $s$-invariant of Kreck and Stolz has the same range on our metrics as on all positive scalar curvature metrics. In dimension twenty-three the construction covers at least $45\,263\,264$ oriented smooth types.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.12971"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>On Weyl divisors on blow-ups of products of projective spaces</title>
       <link>https://arxiv.org/abs/2612.08319</link>

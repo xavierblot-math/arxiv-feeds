@@ -1,9 +1,18 @@
-Last run: 2026-12-09 03:17 UTC
-Announcements downloaded: 480 (0 category feeds failed)
-New papers stored this run: 0
+Last run: 2026-12-09 20:00 UTC
+Announcements downloaded: 279 (0 category feeds failed)
+New papers stored this run: 7
 
-ag             |   61 items |   6 new this run
+ag             |   62 items |   1 new this run
 amplituhedron  |    6 items |   0 new this run
-broad          |  109 items |   7 new this run
+broad          |  112 items |   3 new this run
 mathphys       |   31 items |   0 new this run
-topics         |  172 items |   6 new this run
+topics         |  175 items |   3 new this run
+
+Matched this run:
+  KdV, Korteweg-de Vries                   | Affine reduction of quadratic Li\'enard equations to Painlev\'e~I and 
+  tau function                             | Integrable full discretization of the Camassa-Holm equation
+  KdV                                      | Elliptic seed and soliton solutions of the discrete and continuous ell
+  r-spin                                   | (Non)-minimal gauge and gravitational cubic interactions of massive hi
+  r-spin                                   | Charge Completeness from Gravity and an Empty Higher-Spin Mass Window
+  Frobenius manifold                       | Torsion points of spectral curves, marked two-valued groups and ellipt
+  Kefeng Liu                               | Infinitely many components of moduli spaces of positively curved metri

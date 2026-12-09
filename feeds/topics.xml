@@ -4,7 +4,31 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 09 Dec 2026 03:17:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:00:47 +0000</lastBuildDate>
+    <item>
+      <title>(Non)-minimal gauge and gravitational cubic interactions of massive higher-spin fields</title>
+      <link>https://arxiv.org/abs/2612.12885</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12885</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:22 +0000</pubDate>
+      <author>William Delplanque</author>
+      <description>&lt;p&gt;&lt;b&gt;William Delplanque&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We consider gauge and gravitational interactions of massive arbitrary-spin fields within the chiral approach at the cubic order. All nontrivial, both minimal and non-minimal, cubic interactions are constructed, including the cases of unequal masses and spins. We derive constraints on the non-minimal interactions that lead to parity-invariant amplitudes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.12885"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Charge Completeness from Gravity and an Empty Higher-Spin Mass Window</title>
+      <link>https://arxiv.org/abs/2612.13057</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13057</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:22 +0000</pubDate>
+      <author>Laurentiu Rodina</author>
+      <description>&lt;p&gt;&lt;b&gt;Laurentiu Rodina&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, gr-qc · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We show that standard S-matrix assumptions and gravity strongly constrain the allowed spectrum of charged particles, and derive simple spectral conditions that imply the Completeness Hypothesis. For SU$(2)$, we show a missing isospin requires isospin-one particles of every odd spin in precise mass windows. If even one window is empty the spectrum must contain every isospin, proving completeness. We extend the mass test to other compact connected groups, exhibit the required mass ordering in a heterotic string spectrum, and show how it can follow from supersymmetry. Completeness holds, for example, whenever a neutral particle of spin $\ell&amp;gt;2$ is among the lightest existing states.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.13057"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Torsion points of spectral curves, marked two-valued groups and elliptic $R$-matrices</title>
+      <link>https://arxiv.org/abs/2612.13638</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13638</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:22 +0000</pubDate>
+      <author>Victor M. Buchstaber</author>
+      <description>&lt;p&gt;&lt;b&gt;Victor M. Buchstaber&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Frobenius manifold · nlin.SI · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A three-dimensional Frobenius manifold carries a family of spectral two-valued groups $E_p/\{\pm1\}$, where $E_p\colon w^2=\det(\lambda-L_{e_2})$ is the spectral curve. For Dubrovin&amp;#x27;s polynomial potentials of types $B_3$ and $H_3$ this two-valued group has a distinguished element of order two, respectively three, whose spectral coordinate is a polynomial in the flat coordinates; for $A_3$ there is no such element, even a rational one. In suitable coordinates the three spectral curves are the classical normal forms of elliptic curves with no marked point, with a marked point of order two and of order three, so the flat coordinates generate the rings of modular forms for $SL_2(\mathbb{Z})$, $\Gamma_0(2)$ and $\Gamma_1(3)$. The maps forgetting the marked point are coverings of degrees $3$ and $8$ with monodromy groups $SL_2(\mathbb{F}_2)$ and $SL_2(\mathbb{F}_3)$, and the components of the discriminant correspond to the cusps. The cyclic isogenies defined by the marked points act on the flat coordinates by polynomial automorphisms inducing the Atkin--Lehner involutions $w_2$ and $w_3$. The marked spectral two-valued groups embed into the two-valued groups of Kummer surfaces associated with double covers of the spectral curves by curves of genus two; for $H_3$ the image lies in a four-element subgroup containing both two-element laws of $B_3$ and $H_3$. For the $N$-dimensional Baxter--Belavin $R$-matrix on the spectral curve, a normalised trace of the unitarity relation is a coordinate on $E_p/\{\pm1\}$ in which the two-valued group law is algebraic; in the trigonometric limit it becomes the Cayley cubic $X^2+Y^2+Z^2-XYZ=4$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.13638"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The conifold gap from the x-y swap: local recursion, the formal quintic, and toric mirrors</title>
       <link>https://arxiv.org/abs/2612.09808</link>

@@ -4,7 +4,31 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 09 Dec 2026 03:17:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:00:47 +0000</lastBuildDate>
+    <item>
+      <title>Affine reduction of quadratic Li\'enard equations to Painlev\'e~I and elliptic normal forms: an autonomous obstruction and a KdV--Burgers corollary</title>
+      <link>https://arxiv.org/abs/2612.11809</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.11809</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:22 +0000</pubDate>
+      <author>S. C. Mancas</author>
+      <description>&lt;p&gt;&lt;b&gt;S. C. Mancas&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · math-ph, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We consider the polynomial Lienard family u_{\zeta\zeta}=(a_1u+a_0)u_\zeta+b_3u^3+b_2u^2+b_1u+b_0 under invertible fiber-preserving affine maps u=\lambda(\zeta)W+\mu(\zeta), Z=\phi(\zeta). A dominant-balance (Painleve-test) analysis of the resulting normal form W_{ZZ}=(AW+B)W_Z+CW^3+DW^2+EW+F yields the admissible leading pairs (A,C) with residues and Fuchs resonances. Within this polynomial class the only genuine Painleve transcendents are (A,C)=(0,0) (Painleve I) and (0,2) (Painleve II); the remaining balances, where they pass the test, are reducible. For the quadratic subfamily b_3=0 we prove a normal-form and autonomous-obstruction theorem: conditions for reduction to W_{ZZ}=6W^2+S(Z), an invariant criterion on S&amp;#x27; and S&amp;#x27;&amp;#x27; separating Painleve I from elliptic forcing, and the impossibility of genuine Painleve I under constant coefficients. As a corollary, the Korteweg-de Vries-Burgers traveling wave reaches elliptic degeneracy on a single parameter relation, recovering meromorphic Weierstrass/rational profiles of Jeffrey-Xu and Feng. The Painleve-I balance gives an accelerating-KdV profile and a bounded KdV cnoidal wave; the Painleve-II balance is illustrated by the mKdV similarity wave and the KdV Miura reduction. For reducible balances we give the Riccati reduction of the (-2,0) branch with exponentially varying damping, its Airy solution when the quadratic term is absent, and the third-order linearization of the (-3,-1) branch for nonautonomous coefficients. We extend the deSpautz-Lerman equivalence from u&amp;#x27;&amp;#x27;=au+bu^3 to the general elliptic base u&amp;#x27;&amp;#x27;=2\alpha u^3+6\beta u^2+6\gamma u+2\delta, characterizing equations solved by y=F(u) via four linear first-order relations and one compatibility condition, with solutions built from rational functions of the Weierstrass function.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.11809"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Integrable full discretization of the Camassa-Holm equation</title>
+      <link>https://arxiv.org/abs/2612.12174</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12174</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:22 +0000</pubDate>
+      <author>Yuta Tanaka, Ken-ichi Maruno, Yasuhiro Ohta</author>
+      <description>&lt;p&gt;&lt;b&gt;Yuta Tanaka, Ken-ichi Maruno, Yasuhiro Ohta&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · nlin.SI, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct an integrable fully discrete Camassa-Holm (CH) system with a self-adaptive moving mesh for nonzero linear dispersion. The system is obtained by reduction from the fully discrete two-dimensional Toda lattice hierarchy, with time evolution given by composing a Miwa shift with the inverse of the Miwa shift with the opposite parameter. Its Casorati determinant tau functions give explicit \(N\)-soliton solutions, and the bilinear equations follow from a Pl\&amp;quot;ucker relation and Laplace expansion. A discrete reciprocal (hodograph) transformation gives equations for the mesh intervals and the dependent variable. For generic parameter values, these equations are locally equivalent to the quotient form of the bilinear system when supplemented by a finite nonzero common root of two quadratic equations and a compatibility condition on neighbouring cells. The time-continuum limit yields the self-adaptive semi-discrete CH system, and the subsequent spatial limit recovers the CH equation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.12174"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Elliptic seed and soliton solutions of the discrete and continuous elliptic KdV systems</title>
+      <link>https://arxiv.org/abs/2612.12792</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12792</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:22 +0000</pubDate>
+      <author>Frank Nijhoff, Ying-ying Sun, Da-jun Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Frank Nijhoff, Ying-ying Sun, Da-jun Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV · nlin.SI, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We present elliptic seed and soliton solutions for the continuous and discrete elliptic KdV system, introduced in 2003. The latter is a coupled partial difference system on the quad lattice in terms of three fields $u,s,w$, which is integrable in the sense of multidimensional consistency, Lax pair, and multi-soliton solutions. However it is not in the ABS list of scalar multi-affine quad equations, as it essentially involves more than one component of the dependent variables. We also present the seed solutions for the corresponding continuous and semi-discrete equations, and derive the associated one-soliton solutions. We discuss possible relations with the Q4 (Adler&amp;#x27;s) equation in the ABS list.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.12792"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Adaptive Physics-Informed Neural Networks</title>
       <link>https://arxiv.org/abs/2612.08615</link>
