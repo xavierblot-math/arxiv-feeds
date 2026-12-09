@@ -1,29 +1,9 @@
-Last run: 2026-12-08 17:43 UTC
+Last run: 2026-12-09 03:17 UTC
 Announcements downloaded: 480 (0 category feeds failed)
-New papers stored this run: 18
+New papers stored this run: 0
 
 ag             |   61 items |   6 new this run
 amplituhedron  |    6 items |   0 new this run
 broad          |  109 items |   7 new this run
 mathphys       |   31 items |   0 new this run
 topics         |  172 items |   6 new this run
-
-Matched this run:
-  Olivia Dumitrescu                        | On Weyl divisors on blow-ups of products of projective spaces
-  KdV, Korteweg-de Vries                   | Staircase reductions of the discrete KdV equation as pseudo-automorphi
-  Leo Herr                                 | Permutation-equivariant String and Dilaton equations in quantum K-theo
-  Givental, topological recursion, x-y swap | The conifold gap from the x-y swap: local recursion, the formal quinti
-  Gavril Farkas                            | The covering genus of the moduli space of curves
-  Sam Payne                                | Quadratic triangulations of smooth reflexive polytopes
-  KdV, tau function                        | Multicomponent bosonic hierarchies associated with affine and toroidal
-  Korteweg-de Vries                        | Adaptive Physics-Informed Neural Networks
-  KdV, Korteweg-de Vries                   | A numerical evaluation of real hyperelliptic solutions of the focusing
-  integrable hierarch                      | From the first negative flow to a generalization of the ncAKNS hierarc
-  Korteweg-de Vries                        | Boundary singularity and renormalization for linear evolution PDEs wit
-  r-spin, tau function                     | An elliptic beta integral on $L(r,-1)\times S^1$ and its applications
-  r-spin                                   | A pre-geometric route to JT gravity, Schwarzian quantum mechanics and 
-  Hurwitz number                           | Cut-and-join equations for $G(m,p,n)$
-  r-spin                                   | Complex saddles and near-extremal limits of Kerr--Newman--AdS$_4$ blac
-  r-spin                                   | Polar quasinormal modes and quasibound states of black holes in quadra
-  Kefeng Liu                               | The Landsberg--Berwald problem at finite regularity
-  Kefeng Liu                               | Singular sets and collapsing subvarieties in the Chern-Ricci flow

@@ -4,7 +4,7 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 08 Dec 2026 17:43:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:17:29 +0000</lastBuildDate>
     <item>
       <title>On Weyl divisors on blow-ups of products of projective spaces</title>
       <link>https://arxiv.org/abs/2612.08319</link>
@@ -20,14 +20,6 @@
       <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
       <author>Kamyar Amini, You-Cheng Chou, Leo Herr, Y. -P. Lee</author>
       <description>&lt;p&gt;&lt;b&gt;Kamyar Amini, You-Cheng Chou, Leo Herr, Y. -P. Lee&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Leo Herr · math.AG, math.KT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove a completely permutation-equivariant version of the string and dilaton equations in quantum $K$-theory for all genera.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.09614"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The covering genus of the moduli space of curves</title>
-      <link>https://arxiv.org/abs/2612.11623</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.11623</guid>
-      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
-      <author>Gavril Farkas</author>
-      <description>&lt;p&gt;&lt;b&gt;Gavril Farkas&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gavril Farkas · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive. We prove a quantitative strengthening of this result and show that the minimal genus of a curve passing through a general point of M_g tends asymptotically to g. Viewed in terms of variations of Hodge structures, our result is complementary to the results of Landesman and Litt on geometric local systems on very general curves.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.11623"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Quadratic triangulations of smooth reflexive polytopes</title>
@@ -52,6 +44,14 @@
       <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
       <author>Kefeng Liu, Yang Shen, Liangdi Zhang</author>
       <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Yang Shen, Liangdi Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct finite-time Chern-Ricci flows showing that collapsing complex subvarieties need not detect curvature singularities. On every smooth Fano manifold of complex dimension at least two, the singular set can be nonanalytic while every positive-dimensional subvariety has positive limiting volume. On a fixed projective threefold, we construct a family of flows with prescribed collapsing rational fibers, the same singular set, and the same volume form at each time. We determine which initial metrics in this family are Gauduchon and which fibers collapse under their flows.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.11047"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The covering genus of the moduli space of curves</title>
+      <link>https://arxiv.org/abs/2612.11623</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.11623</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>Gavril Farkas</author>
+      <description>&lt;p&gt;&lt;b&gt;Gavril Farkas&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gavril Farkas · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Harris and Mumford famously showed that the moduli space M_g of curves of large genus g is a variety of general type. In particular, there is no rational curve passing through a general point of the moduli space, that is, the covering genus of M_g is positive. We prove a quantitative strengthening of this result and show that the minimal genus of a curve passing through a general point of M_g tends asymptotically to g. Viewed in terms of variations of Hodge structures, our result is complementary to the results of Landesman and Litt on geometric local systems on very general curves.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.11623"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The $\Gamma_{00}$ conjecture and hyperelliptic Jacobians</title>

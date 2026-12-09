@@ -4,23 +4,7 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 08 Dec 2026 17:43:26 +0000</lastBuildDate>
-    <item>
-      <title>Staircase reductions of the discrete KdV equation as pseudo-automorphisms in arbitrarily high dimension</title>
-      <link>https://arxiv.org/abs/2612.09364</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.09364</guid>
-      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
-      <author>Anton Dzhamay, Alexander Stokes, Ralph Willox</author>
-      <description>&lt;p&gt;&lt;b&gt;Anton Dzhamay, Alexander Stokes, Ralph Willox&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · math.AG, math-ph, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study a birational self-map of $(\mathbb{P}^1)^{\times (s+1)}$ obtained from the discrete Korteweg-de Vries equation through the $(1,s)$-staircase reduction, for arbitrarily large $s\geq 2$. We show that this map admits a modification to a pseudo-automorphism of a complex rational variety $X$ obtained by a sequence of blowups along smooth centres of codimensions 2 and 3 for all $s\geq2$. Using this, we give a proof that the degree growth of the map is quadratic. In addition, we show that the $s=2$ case is related to a particular instance of the three-dimensional generalisation of QRT mappings, proposed by Alonso, Suris and Wei, and we also relate the cases of arbitrary $s\geq2$ to instances of the analogues of QRT maps defined in arbitrarily high dimension by Tsuda.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.09364"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Multicomponent bosonic hierarchies associated with affine and toroidal Lie algebras of type $A$</title>
-      <link>https://arxiv.org/abs/2612.10908</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10908</guid>
-      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
-      <author>Yi Yang</author>
-      <description>&lt;p&gt;&lt;b&gt;Yi Yang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, tau function · math-ph, math.MP, math.RT, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper, we construct affine and toroidal bosonic hierarchies from level $-1$ charged-boson representations of affine Lie algebra $\widehat{\mathfrak{sl}}_n$ and toroidal Lie algebra $\mathfrak{sl}^{\mathrm{tor}}_n$. For each partition $[n_1,\ldots,n_N]$, relabelling the charged-boson modes yields their multicomponent forms. Applying multicomponent Friedan--Martinec--Shenker bosonization, we derive explicit Hirota bilinear equations. For affine orbit vectors $\tau_j$ with $|j|\leq n$, we establish a reduction of the time variables in the associated scalar tau functions. Under stated time assumptions, we derive low-order nonautonomous equations, including the cylindrical KdV and Painlev\&amp;#x27;e XXXIV equations. We also construct explicit affine and toroidal tau-function solutions from group orbits.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.10908"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 03:17:29 +0000</lastBuildDate>
     <item>
       <title>Adaptive Physics-Informed Neural Networks</title>
       <link>https://arxiv.org/abs/2612.08615</link>
@@ -28,6 +12,14 @@
       <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
       <author>Assaf Zimand, Shai Dekel</author>
       <description>&lt;p&gt;&lt;b&gt;Assaf Zimand, Shai Dekel&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Korteweg-de Vries · math.NA, cs.NA, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Physics-Informed Neural Networks (PINNs) provide a flexible framework for solving partial differential equations (PDEs). However, standard PINNs typically employ a fixed network architecture chosen a priori and optimize only the corresponding network weights. Such architectures may be inefficient when the complexity of the target solution varies substantially across the spatiotemporal domain. In this work, we introduce a method that adapts the network architecture during PINN training. Inspired by adaptive domain-decomposition methods and grounded in nonlinear approximation theory, our approach allocates network capacity according to the local complexity of the solution. Experiments on the Burgers, nonlinear Schr\&amp;quot;odinger, Allen-Cahn, Korteweg-de Vries and Kuramoto-Sivashinsky equations demonstrate that the method produces more parameter-efficient models while achieving accuracy comparable to or better than that of standard fixed-architecture PINNs.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.08615"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Staircase reductions of the discrete KdV equation as pseudo-automorphisms in arbitrarily high dimension</title>
+      <link>https://arxiv.org/abs/2612.09364</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.09364</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>Anton Dzhamay, Alexander Stokes, Ralph Willox</author>
+      <description>&lt;p&gt;&lt;b&gt;Anton Dzhamay, Alexander Stokes, Ralph Willox&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · math.AG, math-ph, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study a birational self-map of $(\mathbb{P}^1)^{\times (s+1)}$ obtained from the discrete Korteweg-de Vries equation through the $(1,s)$-staircase reduction, for arbitrarily large $s\geq 2$. We show that this map admits a modification to a pseudo-automorphism of a complex rational variety $X$ obtained by a sequence of blowups along smooth centres of codimensions 2 and 3 for all $s\geq2$. Using this, we give a proof that the degree growth of the map is quadratic. In addition, we show that the $s=2$ case is related to a particular instance of the three-dimensional generalisation of QRT mappings, proposed by Alonso, Suris and Wei, and we also relate the cases of arbitrary $s\geq2$ to instances of the analogues of QRT maps defined in arbitrarily high dimension by Tsuda.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.09364"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>A numerical evaluation of real hyperelliptic solutions of the focusing gauged modified KdV equation</title>
@@ -60,6 +52,14 @@
       <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
       <author>\c{S}ahin \c{C}etin, Ilmar Gahramanov, Do\u{g}a Sa\u{g}lam</author>
       <description>&lt;p&gt;&lt;b&gt;\c{S}ahin \c{C}etin, Ilmar Gahramanov, Do\u{g}a Sa\u{g}lam&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · hep-th, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the elliptic lift of the sum-residue lens block, which describes a chiral multiplet on $L(r,-1)\times S^1$. We prove the corresponding elliptic beta integral, in which the R-symmetry twist fixes the sum of the holonomy labels. From it we derive a $W(E_7)$ transformation and a lens version of the $W(F_4)$ symmetry of van de Bult, interpreted as S-duality of the $SU(2)$ theory with four flavors. Limits of the integral include a lens hyperbolic beta integral, the one-loop determinants of the topologically twisted index on $S^2\times S^1$ and lens basic hypergeometric integrals. Via the gauge/YBE correspondence we obtain a master solution of the star-triangle relation, whose quasi-classical limit couples Q4 to a $\mathbb{Z}_r$ spin model. Finally, we propose a determinant formula for hypergeometric $\tau$-functions of the elliptic Painlev\&amp;#x27;e equation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.10671"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Multicomponent bosonic hierarchies associated with affine and toroidal Lie algebras of type $A$</title>
+      <link>https://arxiv.org/abs/2612.10908</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10908</guid>
+      <pubDate>Tue, 08 Dec 2026 17:43:01 +0000</pubDate>
+      <author>Yi Yang</author>
+      <description>&lt;p&gt;&lt;b&gt;Yi Yang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, tau function · math-ph, math.MP, math.RT, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper, we construct affine and toroidal bosonic hierarchies from level $-1$ charged-boson representations of affine Lie algebra $\widehat{\mathfrak{sl}}_n$ and toroidal Lie algebra $\mathfrak{sl}^{\mathrm{tor}}_n$. For each partition $[n_1,\ldots,n_N]$, relabelling the charged-boson modes yields their multicomponent forms. Applying multicomponent Friedan--Martinec--Shenker bosonization, we derive explicit Hirota bilinear equations. For affine orbit vectors $\tau_j$ with $|j|\leq n$, we establish a reduction of the time variables in the associated scalar tau functions. Under stated time assumptions, we derive low-order nonautonomous equations, including the cylindrical KdV and Painlev\&amp;#x27;e XXXIV equations. We also construct explicit affine and toroidal tau-function solutions from group orbits.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.10908"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Vertex operators for Schur and Schur's Q-functions via exactly solvable lattice models</title>
