@@ -4,7 +4,23 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 09 Dec 2026 20:00:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:59:48 +0000</lastBuildDate>
+    <item>
+      <title>Rigidity for Schwarz lemmas on K\"ahler manifolds</title>
+      <link>https://arxiv.org/abs/2612.14664</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.14664</guid>
+      <pubDate>Thu, 10 Dec 2026 21:59:24 +0000</pubDate>
+      <author>Haojie Chen, Kefeng Liu, Xiaolan Nie</author>
+      <description>&lt;p&gt;&lt;b&gt;Haojie Chen, Kefeng Liu, Xiaolan Nie&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG, math.CV · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study equality at a point in the Schwarz lemmas of Yau, Royden, and Ni for holomorphic maps between K\&amp;quot;ahler manifolds. In the trace estimates we determine the rank and the induced metric on the local image. In Ni&amp;#x27;s metric estimate, when the source curvature bound is negative, equality of the two Hermitian forms at one point forces a totally geodesic homothetic immersion. We give a uniform trace gap on a fixed compact source and describe the directions of equality on a complex hyperbolic ball. Examples show the role of the K\&amp;quot;ahler hypothesis. Finally, we integrate the Schwarz calculation to give an intersection inequality with a correction from the divisorial zeros of the maximal minors of the differential.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.14664"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flat Hessian metrics of Minkowski norms at finite regularity</title>
+      <link>https://arxiv.org/abs/2612.14765</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.14765</guid>
+      <pubDate>Thu, 10 Dec 2026 21:59:24 +0000</pubDate>
+      <author>Ming Li, Kefeng Liu</author>
+      <description>&lt;p&gt;&lt;b&gt;Ming Li, Kefeng Liu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let \(g=D^2E\) be the positive definite, flat Hessian metric of a Minkowski energy in dimension \(n\ge3\). We prove that \(E\) is quadratic if \(E\in C^3\cap W^{4,2}_{\loc}\) for \(n=3\), or if \(E\in C^4\cap W^{5,p}_{\loc}\) for \(n\ge4\) and some \(p&amp;gt;3/2\). The higher-dimensional proof uses fifth weak derivatives only near the corank-three part of the boundary of the angular cubic&amp;#x27;s high-rank set. If this part has \(\sigma\)-finite \((n-2)\)-dimensional Hausdorff measure, \(C^4\) suffices.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.14765"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Infinitely many components of moduli spaces of positively curved metrics on homotopy spheres</title>
       <link>https://arxiv.org/abs/2612.12971</link>

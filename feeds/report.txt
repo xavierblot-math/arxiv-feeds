@@ -1,18 +1,21 @@
-Last run: 2026-12-09 20:00 UTC
-Announcements downloaded: 279 (0 category feeds failed)
-New papers stored this run: 7
+Last run: 2026-12-10 21:59 UTC
+Announcements downloaded: 230 (0 category feeds failed)
+New papers stored this run: 10
 
-ag             |   62 items |   1 new this run
+ag             |   64 items |   2 new this run
 amplituhedron  |    6 items |   0 new this run
-broad          |  112 items |   3 new this run
-mathphys       |   31 items |   0 new this run
-topics         |  175 items |   3 new this run
+broad          |  114 items |   2 new this run
+mathphys       |   32 items |   1 new this run
+topics         |  180 items |   5 new this run
 
 Matched this run:
-  KdV, Korteweg-de Vries                   | Affine reduction of quadratic Li\'enard equations to Painlev\'e~I and 
-  tau function                             | Integrable full discretization of the Camassa-Holm equation
-  KdV                                      | Elliptic seed and soliton solutions of the discrete and continuous ell
-  r-spin                                   | (Non)-minimal gauge and gravitational cubic interactions of massive hi
-  r-spin                                   | Charge Completeness from Gravity and an Empty Higher-Spin Mass Window
-  Frobenius manifold                       | Torsion points of spectral curves, marked two-valued groups and ellipt
-  Kefeng Liu                               | Infinitely many components of moduli spaces of positively curved metri
+  topological recursion                    | The Hitchin fibration for twisted Higgs bundles over the projective li
+  Maxim Kontsevich                         | 9$\frac{1}{2}$ Lectures in Atom Theory
+  Gromov-Witten                            | An Open-string Quantum Lefschetz Formula: monotone case
+  r-spin                                   | Critical fermionic Hardy inequalities
+  r-spin                                   | One Motion--Staticity Sphere: Proper Time as a Conditional Mass Respon
+  tau function                             | Degenerate Prym theta functions and the regularity of BKP solitons
+  r-spin                                   | Quasilocal mass and rigidity for spin initial data sets
+  r-spin                                   | Resonances of nonminimally coupled matter fields in scalar thick brane
+  Kefeng Liu                               | Rigidity for Schwarz lemmas on K\"ahler manifolds
+  Kefeng Liu                               | Flat Hessian metrics of Minkowski norms at finite regularity

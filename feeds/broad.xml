@@ -4,7 +4,23 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 09 Dec 2026 20:00:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:59:48 +0000</lastBuildDate>
+    <item>
+      <title>An Open-string Quantum Lefschetz Formula: monotone case</title>
+      <link>https://arxiv.org/abs/2612.15246</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15246</guid>
+      <pubDate>Thu, 10 Dec 2026 21:59:24 +0000</pubDate>
+      <author>Lu\'is Diogo, Dmitry Tonkonog, Renato Vianna, Weiwei Wu</author>
+      <description>&lt;p&gt;&lt;b&gt;Lu\&amp;#x27;is Diogo, Dmitry Tonkonog, Renato Vianna, Weiwei Wu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.SG, math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove an open-string quantum Lefschetz formula for Biran lifts of monotone Lagrangians in hypersurfaces of monotone symplectic manifolds. The formula computes the superpotential of the lift in terms of the superpotential of the original Lagrangian and a correction term given by relative Gromov--Witten invariants. The correction vanishes when the minimal Chern number of the hypersurface is greater than one. Under an additional divisor hypothesis we describe the correction in terms of descendant Gromov--Witten invariants. We give several examples, applications to inequivalent Lagrangian tori, and a new proof of a formula relating the quantum periods series of a symplectic manifold and of suitable symplectic submanifolds.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.15246"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Degenerate Prym theta functions and the regularity of BKP solitons</title>
+      <link>https://arxiv.org/abs/2612.14975</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.14975</guid>
+      <pubDate>Thu, 10 Dec 2026 21:59:24 +0000</pubDate>
+      <author>Shilong Huang, Guangfu Han, Chuanzhong Li</author>
+      <description>&lt;p&gt;&lt;b&gt;Shilong Huang, Guangfu Han, Chuanzhong Li&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · nlin.SI, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Real soliton solutions of the KP equation are regular if and only if they arise from the totally nonnegative Grassmannian. Kodama expressed the $\tau$-functions of these regular solitons in terms of Riemann theta functions on singular curves and noted that Prym theta functions on double coverings of such curves give Hirota-type BKP solitons with disjoint spectral pairs. More generally, for real spectral parameters with $q_1^2&amp;gt;\cdots&amp;gt;q_M^2&amp;gt;0$, a BKP soliton $\tau$-function has an expansion in terms of the principal Pfaffians of a real skew-symmetric matrix, and nonnegativity of these Pfaffians ensures regularity. In this paper, we show that this condition is also necessary for $\tau$ to be positive for all values of the first $M$ odd time variables. For the BKP equation with $(t_1,t_3,t_5)\in\mathbb{R}^3$, however, necessity already fails at $M=4$ for an open set of positive spectral parameters. We also recover the general Pfaffian expansion by further degenerating Prym theta functions so that distinct spectral pairs may share a parameter. In addition, we give a vertex operator representation of the same $\tau$-functions and a non-crossing criterion for products of these operators to preserve Pfaffian nonnegativity. Finally, under this nonnegativity condition, we use Wick relations to construct weighted layered polygons that recover all principal Pfaffians and identify the nonzero terms in the expansion.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.14975"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Affine reduction of quadratic Li\'enard equations to Painlev\'e~I and elliptic normal forms: an autonomous obstruction and a KdV--Burgers corollary</title>
       <link>https://arxiv.org/abs/2612.11809</link>
