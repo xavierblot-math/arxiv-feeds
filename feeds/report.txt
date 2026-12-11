@@ -1,21 +1,19 @@
-Last run: 2026-12-10 21:59 UTC
-Announcements downloaded: 230 (0 category feeds failed)
-New papers stored this run: 10
+Last run: 2026-12-11 22:55 UTC
+Announcements downloaded: 271 (0 category feeds failed)
+New papers stored this run: 8
 
-ag             |   64 items |   2 new this run
+ag             |   66 items |   2 new this run
 amplituhedron  |    6 items |   0 new this run
-broad          |  114 items |   2 new this run
-mathphys       |   32 items |   1 new this run
-topics         |  180 items |   5 new this run
+broad          |  115 items |   1 new this run
+mathphys       |   33 items |   1 new this run
+topics         |  184 items |   4 new this run
 
 Matched this run:
-  topological recursion                    | The Hitchin fibration for twisted Higgs bundles over the projective li
-  Maxim Kontsevich                         | 9$\frac{1}{2}$ Lectures in Atom Theory
-  Gromov-Witten                            | An Open-string Quantum Lefschetz Formula: monotone case
-  r-spin                                   | Critical fermionic Hardy inequalities
-  r-spin                                   | One Motion--Staticity Sphere: Proper Time as a Conditional Mass Respon
-  tau function                             | Degenerate Prym theta functions and the regularity of BKP solitons
-  r-spin                                   | Quasilocal mass and rigidity for spin initial data sets
-  r-spin                                   | Resonances of nonminimally coupled matter fields in scalar thick brane
-  Kefeng Liu                               | Rigidity for Schwarz lemmas on K\"ahler manifolds
-  Kefeng Liu                               | Flat Hessian metrics of Minkowski norms at finite regularity
+  Jian Zhou                                | Hilbert schemes, Chern characters of tangent bundles, and quasimodular
+  Dragos Oprea                             | On the cohomology of the Quot schemes of zero-dimensional quotients on
+  Dawei Chen                               | Nonvarying and varying strata of Abelian differentials
+  Gromov-Witten                            | Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer t
+  r-spin                                   | Chiral higher-spin holography in flat space: representations beyond th
+  r-spin                                   | All-Multiplicity Single-Minus Compton Amplitudes for Spinning Matter
+  r-spin                                   | Spatial quantum kinetic equations for pair production by static electr
+  r-spin                                   | Priming black hole perturbations for the strong field

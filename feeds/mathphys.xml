@@ -4,7 +4,15 @@
     <title>arXiv – Mathematical Physics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 10 Dec 2026 21:59:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:55:52 +0000</lastBuildDate>
+    <item>
+      <title>Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms</title>
+      <link>https://arxiv.org/abs/2612.16413</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.16413</guid>
+      <pubDate>Fri, 11 Dec 2026 22:55:27 +0000</pubDate>
+      <author>Zhi-Lan Wang, Jian Zhou</author>
+      <description>&lt;p&gt;&lt;b&gt;Zhi-Lan Wang, Jian Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Jian Zhou · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study partition functions involving intersection numbers of a multiplicative class $\Theta$ and Chern characters of the tautological bundles and the tangent bundle on Hilbert schemes of points on surfaces. On $\mathbb{C}^2$, the complete partition function and its even and odd specializations determine one another by explicit invertible changes of variables involving Bernoulli and Genocchi numbers. For $\Theta=1$, the free energy of the odd partition function is an explicit quadratic form. For $\Theta=c$ or $c_x$, we propose a generalization of Okounkov&amp;#x27;s conjecture, predicting that correlators involving both tautological and tangent Chern characters are multiple $q$-zeta values. We prove this conjecture for surfaces with numerically trivial canonical divisor and thereby prove Qin&amp;#x27;s conjecture. For arbitrary surfaces, we prove that the connected correlators are quasimodular when exactly one or two of the tangent Chern characters are odd, while they vanish when three or more are odd.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.16413"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>9$\frac{1}{2}$ Lectures in Atom Theory</title>
       <link>https://arxiv.org/abs/2612.15096</link>
