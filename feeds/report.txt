@@ -1,19 +1,9 @@
-Last run: 2026-12-11 22:55 UTC
-Announcements downloaded: 271 (0 category feeds failed)
-New papers stored this run: 8
+Last run: 2026-12-12 21:37 UTC
+Announcements downloaded: 0 (0 category feeds failed)
+New papers stored this run: 0
 
-ag             |   66 items |   2 new this run
+ag             |   66 items |   0 new this run
 amplituhedron  |    6 items |   0 new this run
-broad          |  115 items |   1 new this run
-mathphys       |   33 items |   1 new this run
-topics         |  184 items |   4 new this run
-
-Matched this run:
-  Jian Zhou                                | Hilbert schemes, Chern characters of tangent bundles, and quasimodular
-  Dragos Oprea                             | On the cohomology of the Quot schemes of zero-dimensional quotients on
-  Dawei Chen                               | Nonvarying and varying strata of Abelian differentials
-  Gromov-Witten                            | Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer t
-  r-spin                                   | Chiral higher-spin holography in flat space: representations beyond th
-  r-spin                                   | All-Multiplicity Single-Minus Compton Amplitudes for Spinning Matter
-  r-spin                                   | Spatial quantum kinetic equations for pair production by static electr
-  r-spin                                   | Priming black hole perturbations for the strong field
+broad          |  115 items |   0 new this run
+mathphys       |   33 items |   0 new this run
+topics         |  184 items |   0 new this run

@@ -4,7 +4,15 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Fri, 11 Dec 2026 22:55:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:38:18 +0000</lastBuildDate>
+    <item>
+      <title>Spatial quantum kinetic equations for pair production by static electric potential steps</title>
+      <link>https://arxiv.org/abs/2612.15827</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15827</guid>
+      <pubDate>Fri, 11 Dec 2026 22:55:27 +0000</pubDate>
+      <author>I. A. Aleksandrov, A. Kudlis</author>
+      <description>&lt;p&gt;&lt;b&gt;I. A. Aleksandrov, A. Kudlis&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-ph, cond-mat.mes-hall, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We derive a system of spatial quantum kinetic equations describing electron-positron pair production by static electric potential steps. Two complementary reductions of the Dirac equation make the spin degeneracy explicit and connect scalar in and out modes to a fixed two-component representation. We show that three real mode bilinears obey a closed first-order system. Unit-flux initial data and an asymptotic overlap determine the mean pair number per spin and channel, from which we obtain the outgoing particle fluxes and densities in the asymptotic regions. We analyze complementary approximation schemes, including exponential midpoint and Magnus methods for coherent propagation, the locally constant field approximation, semiclassical estimates, and the first field-gradient correction to the leading tunneling action. Numerical solutions of the kinetic equations reproduce the exact spatial Sauter spectrum. For this profile, the locally constant field approximation overestimates the integrated rate near the production threshold even when the integration is restricted to the Klein zone. Finally, we discuss the extension of the framework to stationary junctions in gapped two-dimensional Dirac materials.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.15827"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Chiral higher-spin holography in flat space: representations beyond the singleton</title>
       <link>https://arxiv.org/abs/2612.16845</link>
@@ -20,14 +28,6 @@
       <pubDate>Fri, 11 Dec 2026 22:55:27 +0000</pubDate>
       <author>Raikhik Das</author>
       <description>&lt;p&gt;&lt;b&gt;Raikhik Das&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;An $(n+2)$-point Compton amplitude has $n$ massless (gluon/photon/graviton) external legs and two massive external legs with the same mass. The structure of all-plus Yang--Mills Compton amplitudes is known at tree level. We present a general form of tree-level all-multiplicity single-minus spin-exponentiated Compton amplitudes without any unphysical spurious poles in the spinor-helicity formalism. This result is valid for massive spin $s \leq 1$ in gauge theory and $s \leq 2$ in gravity. We use massless-massless BCFW shifts to calculate the Compton amplitudes in Yang--Mills theory. Then we perform a sum over permutations of the gluon legs of the Yang--Mills Compton amplitudes to get the QED Compton amplitudes. We also use the KLT double copy formalism to get the Compton amplitudes in gravity from the Yang--Mills Compton amplitudes. We further derive the Compton amplitudes in the aforementioned helicity sectors with exponentiated soft factors that encode the information about the massive spin in gauge theory and gravity. This exponentiated soft factor encodes the infinite-spin limit in gauge theory, whereas we constrain the calculation in the gravity case to finite-multipole projection.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.16933"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Spatial quantum kinetic equations for pair production by static electric potential steps</title>
-      <link>https://arxiv.org/abs/2612.15827</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15827</guid>
-      <pubDate>Fri, 11 Dec 2026 22:55:27 +0000</pubDate>
-      <author>I. A. Aleksandrov, A. Kudlis</author>
-      <description>&lt;p&gt;&lt;b&gt;I. A. Aleksandrov, A. Kudlis&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-ph, cond-mat.mes-hall, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We derive a system of spatial quantum kinetic equations describing electron-positron pair production by static electric potential steps. Two complementary reductions of the Dirac equation make the spin degeneracy explicit and connect scalar in and out modes to a fixed two-component representation. We show that three real mode bilinears obey a closed first-order system. Unit-flux initial data and an asymptotic overlap determine the mean pair number per spin and channel, from which we obtain the outgoing particle fluxes and densities in the asymptotic regions. We analyze complementary approximation schemes, including exponential midpoint and Magnus methods for coherent propagation, the locally constant field approximation, semiclassical estimates, and the first field-gradient correction to the leading tunneling action. Numerical solutions of the kinetic equations reproduce the exact spatial Sauter spectrum. For this profile, the locally constant field approximation overestimates the integrated rate near the production threshold even when the integration is restricted to the Klein zone. Finally, we discuss the extension of the framework to stationary junctions in gapped two-dimensional Dirac materials.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.15827"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Priming black hole perturbations for the strong field</title>
