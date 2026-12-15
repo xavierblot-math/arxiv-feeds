@@ -4,7 +4,23 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 13 Dec 2026 20:57:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:40:21 +0000</lastBuildDate>
+    <item>
+      <title>Spin-dependent critical behavior of Lyapunov exponents in Reissner--Nordstr\"om--AdS black holes</title>
+      <link>https://arxiv.org/abs/2612.17849</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.17849</guid>
+      <pubDate>Tue, 15 Dec 2026 00:39:56 +0000</pubDate>
+      <author>Ranjie Luo, Chuang Yang, Deyou Chen</author>
+      <description>&lt;p&gt;&lt;b&gt;Ranjie Luo, Chuang Yang, Deyou Chen&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th, gr-qc · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this work, we investigate the small-large black hole phase transition of four-dimensional Reissner-Nordstr\&amp;quot;om-AdS black holes using the radial Lyapunov exponent of unstable circular orbits of spinning test particles. The radial instability rates in the two coexisting phases respond differently to the particle spin, giving rise to a spin-dependent difference while leaving the thermodynamic coexistence conditions unchanged. As the critical point is approached along the coexistence line, this difference inherits the square-root scaling of the horizon radius separation for all spins considered, but with a spin-dependent critical amplitude. We show analytically that this amplitude is determined by the derivative of the dimensionless Lyapunov exponent with respect to the dimensionless horizon radius at the critical point, while the spin derivative of this amplitude at zero spin determines the leading critical behaviour of the difference between the linear spin responses. The same horizon radius derivative also determines the finite, spin-dependent critical limit of the ratio between the instability-rate difference and the reduced latent heat. These results highlight the role of particle spin in shaping the dynamical critical amplitudes of black hole phase transitions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.17849"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Stringy Reggeons and High Energy Scattering</title>
+      <link>https://arxiv.org/abs/2612.19011</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19011</guid>
+      <pubDate>Tue, 15 Dec 2026 00:39:56 +0000</pubDate>
+      <author>Chiara Cantoni, Shota Komatsu, Ji Hoon Lee</author>
+      <description>&lt;p&gt;&lt;b&gt;Chiara Cantoni, Shota Komatsu, Ji Hoon Lee&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We revisit high-energy scattering of strings and branes from the worldsheet perspective. We first analyze the closed-string exchange between two relatively boosted D-branes. Combining worldsheet methods with Regge theory and adapting techniques developed in the analysis of polar states in AdS$_3$/CFT$_2$, we derive a novel representation of the amplitude as an infinite sum over on-shell closed strings with non-integer spin. The resulting expression resembles the extended Regge formula proposed by Mandelstam. We then identify the physical origin of each term in this expansion and construct the corresponding vertex operators explicitly. These stringy Reggeon vertex operators provide a systematic generalization of the familiar Pomeron vertex operator to subleading Regge trajectories. We further develop a semiclassical description of these stringy Reggeons by constructing the associated classical solutions. Applying the same framework to string--brane and multi-string scattering, we use the Riemann-Hurwitz formula to argue that, although only the Pomeron contributes to tree-level low-multiplicity amplitudes, subleading stringy Reggeons can also contribute at higher genus or multiplicity. Finally, we relate our findings to ``higher sister trajectories&amp;#x27;&amp;#x27; previously identified in multi-Regge kinematics.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19011"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Spatial quantum kinetic equations for pair production by static electric potential steps</title>
       <link>https://arxiv.org/abs/2612.15827</link>

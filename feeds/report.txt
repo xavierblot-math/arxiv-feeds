@@ -1,9 +1,15 @@
-Last run: 2026-12-13 20:57 UTC
-Announcements downloaded: 0 (0 category feeds failed)
-New papers stored this run: 0
+Last run: 2026-12-15 00:39 UTC
+Announcements downloaded: 215 (0 category feeds failed)
+New papers stored this run: 4
 
 ag             |   66 items |   0 new this run
 amplituhedron  |    6 items |   0 new this run
-broad          |  115 items |   0 new this run
+broad          |  117 items |   2 new this run
 mathphys       |   33 items |   0 new this run
-topics         |  184 items |   0 new this run
+topics         |  186 items |   2 new this run
+
+Matched this run:
+  tau function                             | Tau functions in the dimer model
+  Korteweg-de Vries                        | Integration of a two-component system for dispersive shock waves in th
+  r-spin                                   | Spin-dependent critical behavior of Lyapunov exponents in Reissner--No
+  r-spin                                   | Stringy Reggeons and High Energy Scattering

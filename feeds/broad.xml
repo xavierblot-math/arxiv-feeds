@@ -4,7 +4,23 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 13 Dec 2026 20:57:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:40:21 +0000</lastBuildDate>
+    <item>
+      <title>Tau functions in the dimer model</title>
+      <link>https://arxiv.org/abs/2612.18992</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18992</guid>
+      <pubDate>Tue, 15 Dec 2026 00:39:56 +0000</pubDate>
+      <author>Tomas Berggren, Alexei Borodin, Terrence George</author>
+      <description>&lt;p&gt;&lt;b&gt;Tomas Berggren, Alexei Borodin, Terrence George&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · math.CO, math-ph, math.AG, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For a periodic bipartite planar dimer model, the toric Kasteleyn matrix and a choice of boundary conditions determine a line bundle on the spectral curve. We define the associated $\tau$-function as the canonical element of its determinant of cohomology. We identify this $\tau$-function with the multiweb partition function on a corresponding finite subgraph and with a theta function on the Jacobian of the spectral curve. Its bilinear identity generalizes Kuo&amp;#x27;s graphical condensation in the first representation and is Fay&amp;#x27;s trisecant identity in the second. The multiweb formula gives a combinatorial interpretation for the cluster variables obtained by applying spider moves in general periodic bipartite graphs, extending Speyer&amp;#x27;s perfect matching formula for the octahedron recurrence.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.18992"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Integration of a two-component system for dispersive shock waves in the Korteweg--de Vries equation</title>
+      <link>https://arxiv.org/abs/2612.18999</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18999</guid>
+      <pubDate>Tue, 15 Dec 2026 00:39:56 +0000</pubDate>
+      <author>R. N. Garifullin</author>
+      <description>&lt;p&gt;&lt;b&gt;R. N. Garifullin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Korteweg-de Vries · nlin.SI, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study a two-component system of ordinary differential equations for the slowly varying parameters of an elliptic wave profile. The system arises in the asymptotic description of dispersive shock waves in the Korteweg--de Vries equation. We use the roots of the cubic polynomial that defines the profile and an Abelian integral of the second kind to reduce the system to a linear hypergeometric equation. We construct the general local solution with two essential constants and find two functionally independent first integrals. We also study invariant surfaces and degenerate solution curves. On one of these surfaces, the system reduces to a scalar equation that is locally equivalent to the Kudashev equation by an explicit algebraic change of variables.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.18999"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories</title>
       <link>https://arxiv.org/abs/2612.16486</link>

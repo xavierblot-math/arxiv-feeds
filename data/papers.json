@@ -9361,5 +9361,105 @@
   "seen": "2026-12-11T22:55:27.537423+00:00",
   "summary": "We compute the multipolar waveform of a test mass on an equatorial circular orbit around a Kerr black hole to 500th post-Newtonian (PN) order, leveraging properties of the recent factorization of Cipriani et al. with finite-field arithmetic and rational reconstruction. We find that the PN series has a finite domain of convergence, limited by a branch point of the renormalized angular momentum. For the quadrupole, the PN series ceases to converge before the orbit reaches the innermost stable circular orbit (ISCO) for spins above about $0.77$. This branch point is not a true singularity of the waveform. By constructing quantities that are single-valued around it, we are able to extend the domain of convergence of the PN expansion and reproduce the numerical Teukolsky waveform within numerical precision through the Schwarzschild light ring, and to 11 digits through the ISCO of a Kerr black hole of spin $0.9$. Our methods pave the way toward high-precision analytical predictions of extreme-mass-ratio inspirals in the strong-field regime.",
   "title": "Priming black hole perturbations for the strong field"
+ },
+ "2612.17849": {
+  "announce": "new",
+  "authors": [
+   "Ranjie Luo",
+   "Chuang Yang",
+   "Deyou Chen"
+  ],
+  "cats": [
+   "hep-th",
+   "gr-qc"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.17849",
+  "link": "https://arxiv.org/abs/2612.17849",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-15T00:39:56.537569+00:00",
+  "summary": "In this work, we investigate the small-large black hole phase transition of four-dimensional Reissner-Nordstr\\\"om-AdS black holes using the radial Lyapunov exponent of unstable circular orbits of spinning test particles. The radial instability rates in the two coexisting phases respond differently to the particle spin, giving rise to a spin-dependent difference while leaving the thermodynamic coexistence conditions unchanged. As the critical point is approached along the coexistence line, this difference inherits the square-root scaling of the horizon radius separation for all spins considered, but with a spin-dependent critical amplitude. We show analytically that this amplitude is determined by the derivative of the dimensionless Lyapunov exponent with respect to the dimensionless horizon radius at the critical point, while the spin derivative of this amplitude at zero spin determines the leading critical behaviour of the difference between the linear spin responses. The same horizon radius derivative also determines the finite, spin-dependent critical limit of the ratio between the instability-rate difference and the reduced latent heat. These results highlight the role of particle spin in shaping the dynamical critical amplitudes of black hole phase transitions.",
+  "title": "Spin-dependent critical behavior of Lyapunov exponents in Reissner--Nordstr\\\"om--AdS black holes"
+ },
+ "2612.18992": {
+  "announce": "new",
+  "authors": [
+   "Tomas Berggren",
+   "Alexei Borodin",
+   "Terrence George"
+  ],
+  "cats": [
+   "math.CO",
+   "math-ph",
+   "math.AG",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "tau function"
+   ]
+  },
+  "id": "2612.18992",
+  "link": "https://arxiv.org/abs/2612.18992",
+  "matched": [
+   "tau function"
+  ],
+  "seen": "2026-12-15T00:39:56.537569+00:00",
+  "summary": "For a periodic bipartite planar dimer model, the toric Kasteleyn matrix and a choice of boundary conditions determine a line bundle on the spectral curve. We define the associated $\\tau$-function as the canonical element of its determinant of cohomology. We identify this $\\tau$-function with the multiweb partition function on a corresponding finite subgraph and with a theta function on the Jacobian of the spectral curve. Its bilinear identity generalizes Kuo's graphical condensation in the first representation and is Fay's trisecant identity in the second. The multiweb formula gives a combinatorial interpretation for the cluster variables obtained by applying spider moves in general periodic bipartite graphs, extending Speyer's perfect matching formula for the octahedron recurrence.",
+  "title": "Tau functions in the dimer model"
+ },
+ "2612.18999": {
+  "announce": "new",
+  "authors": [
+   "R. N. Garifullin"
+  ],
+  "cats": [
+   "nlin.SI",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.18999",
+  "link": "https://arxiv.org/abs/2612.18999",
+  "matched": [
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-15T00:39:56.537569+00:00",
+  "summary": "We study a two-component system of ordinary differential equations for the slowly varying parameters of an elliptic wave profile. The system arises in the asymptotic description of dispersive shock waves in the Korteweg--de Vries equation. We use the roots of the cubic polynomial that defines the profile and an Abelian integral of the second kind to reduce the system to a linear hypergeometric equation. We construct the general local solution with two essential constants and find two functionally independent first integrals. We also study invariant surfaces and degenerate solution curves. On one of these surfaces, the system reduces to a scalar equation that is locally equivalent to the Kudashev equation by an explicit algebraic change of variables.",
+  "title": "Integration of a two-component system for dispersive shock waves in the Korteweg--de Vries equation"
+ },
+ "2612.19011": {
+  "announce": "new",
+  "authors": [
+   "Chiara Cantoni",
+   "Shota Komatsu",
+   "Ji Hoon Lee"
+  ],
+  "cats": [
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.19011",
+  "link": "https://arxiv.org/abs/2612.19011",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-15T00:39:56.537569+00:00",
+  "summary": "We revisit high-energy scattering of strings and branes from the worldsheet perspective. We first analyze the closed-string exchange between two relatively boosted D-branes. Combining worldsheet methods with Regge theory and adapting techniques developed in the analysis of polar states in AdS$_3$/CFT$_2$, we derive a novel representation of the amplitude as an infinite sum over on-shell closed strings with non-integer spin. The resulting expression resembles the extended Regge formula proposed by Mandelstam. We then identify the physical origin of each term in this expansion and construct the corresponding vertex operators explicitly. These stringy Reggeon vertex operators provide a systematic generalization of the familiar Pomeron vertex operator to subleading Regge trajectories. We further develop a semiclassical description of these stringy Reggeons by constructing the associated classical solutions. Applying the same framework to string--brane and multi-string scattering, we use the Riemann-Hurwitz formula to argue that, although only the Pomeron contributes to tree-level low-multiplicity amplitudes, subleading stringy Reggeons can also contribute at higher genus or multiplicity. Finally, we relate our findings to ``higher sister trajectories'' previously identified in multi-Regge kinematics.",
+  "title": "Stringy Reggeons and High Energy Scattering"
  }
 }
