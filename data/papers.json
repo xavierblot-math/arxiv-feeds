@@ -9461,5 +9461,511 @@
   "seen": "2026-12-15T00:39:56.537569+00:00",
   "summary": "We revisit high-energy scattering of strings and branes from the worldsheet perspective. We first analyze the closed-string exchange between two relatively boosted D-branes. Combining worldsheet methods with Regge theory and adapting techniques developed in the analysis of polar states in AdS$_3$/CFT$_2$, we derive a novel representation of the amplitude as an infinite sum over on-shell closed strings with non-integer spin. The resulting expression resembles the extended Regge formula proposed by Mandelstam. We then identify the physical origin of each term in this expansion and construct the corresponding vertex operators explicitly. These stringy Reggeon vertex operators provide a systematic generalization of the familiar Pomeron vertex operator to subleading Regge trajectories. We further develop a semiclassical description of these stringy Reggeons by constructing the associated classical solutions. Applying the same framework to string--brane and multi-string scattering, we use the Riemann-Hurwitz formula to argue that, although only the Pomeron contributes to tree-level low-multiplicity amplitudes, subleading stringy Reggeons can also contribute at higher genus or multiplicity. Finally, we relate our findings to ``higher sister trajectories'' previously identified in multi-Regge kinematics.",
   "title": "Stringy Reggeons and High Energy Scattering"
+ },
+ "2612.19457": {
+  "announce": "cross",
+  "authors": [
+   "Jim Bryan",
+   "Felix Thimm"
+  ],
+  "cats": [
+   "math.AG",
+   "hep-th",
+   "math.CV"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.19457",
+  "link": "https://arxiv.org/abs/2612.19457",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alp\\\"oge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems. The associated genus $g$ potential function $F_{Y}^{g}$ depends on five parameters $q_{0},q_{1},Q_{1},Q_{2},Q_{3}$, and we provide an explicit formula for $F_{Y}^{g}$ and the associated partition function $Z_{Y}=\\exp\\left(\\sum_{g=0}^{\\infty}F_{Y}^{g}\\lambda^{2g-2}\\right)$ in terms of modular forms. Namely, we prove that $$ Z_{Y}=\\frac{\\eta(q_{0}^{3})}{\\eta(q_{0})^{3}}\\cdot\\frac{\\eta(q_{1}^{4})}{\\eta(q_{1}^{2})\\eta(q_{1})^{2}}\\cdot\\prod_{\\mathbf{\\underline{d}}>\\mathbf{\\underline{0}}}\\prod_{k\\in\\mathbb{Z}}\\left(1-p^{k}Q^{\\mathbf{\\underline{d}}}\\right)^{-c(||\\mathbf{\\underline{d}}||,k)} $$ where $p=e^{i\\lambda}$, $Q^{\\mathbf{\\underline{d}}}=Q_{1}^{d_{1}}Q_{2}^{d_{2}}Q_{3}^{d_{3}}$, $\\eta(q)$ is the Dedekind eta function, $||\\mathbf{\\underline{d}}||$ is a natural quadratic form, and $c(a,k)$ are the coefficients of an explicit ratio of theta functions. The potential functions $F^{g}_{Y}$ for $g\\geq 2$ only depend on $Q_{1},Q_{2},Q_{3}$ and (after including the constant term) are meromorphic Siegel modular forms of genus 2 and weight $2g-2$. This is the first complete explicit computation of the Gromov-Witten partition function of a compact $c_{1}=0$ threefold whose theory is nontrivial outside genus one.",
+  "title": "The complete Gromov-Witten partition function of $S^6$"
+ },
+ "2612.19579": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Hao Xu"
+  ],
+  "cats": [
+   "math.DG",
+   "math.GT"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.19579",
+  "link": "https://arxiv.org/abs/2612.19579",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We construct metrics of strictly positive sectional curvature on the standard product \\(S^6\\times S^6\\) by adapting the method Li and Petersen used for \\(S^7\\times S^7\\). We prove an additional estimate in one real normal direction to control sectional curvature throughout the twelve-dimensional product. All these metrics share a totally geodesic copy of \\(S^3\\times S^3\\), and each attains its minimum sectional curvature only on planes tangent to this submanifold. We also ask whether \\(S^6\\) and \\(S^6\\times S^6\\) admit metrics of positive sectional curvature compatible with their complex structures.",
+  "title": "Positive sectional curvature on $S^6\\times S^6$"
+ },
+ "2612.19743": {
+  "announce": "new",
+  "authors": [
+   "Yong Li",
+   "Shanzhong Sun",
+   "Ke Zhang",
+   "Zhengyu Zong"
+  ],
+  "cats": [
+   "math-ph",
+   "math.AG",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ],
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.19743",
+  "link": "https://arxiv.org/abs/2612.19743",
+  "matched": [
+   "Gromov-Witten",
+   "resurgence"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We present a resurgence analysis of the refined topological-string free energy for the resolved conifold in the Nekrasov-Shatashvili (NS) limit, incorporating a conjectural parameter $x$, based on \\'{E}calle's resurgence theory. Following the framework introduced by Alim, Hollands and Tulli to relate formal free energies with analytic functions, we derive the Borel sum with parameter $x$. Furthermore, we employ alien calculus to extract the information on singularities, thereby yielding the corresponding Stokes jumps and characterizing the asymptotic behavior as the summation direction approaches the limiting Stokes ray. Finally, these results are applied to the study of the one-legged orbifold topological vertex in refined Gromov-Witten theory established by Yu and Zong, providing the corresponding resurgent structures.",
+  "title": "Resurgence Analysis of NS Free Energy for Resolved Conifold"
+ },
+ "2612.19789": {
+  "announce": "cross",
+  "authors": [
+   "Koichi Yamagata"
+  ],
+  "cats": [
+   "quant-ph",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.19789",
+  "link": "https://arxiv.org/abs/2612.19789",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "A measurement that extracts all the available information in one tangent direction of a quantum statistical model can lose information in another. We construct a quantum Fisher metric on tuples of tangent vectors by coupling the directions through a positive block operator. The associated tangent cost, extended to $+\\infty$ when no logarithmic derivative exists, contracts under quantum channels acting on the state and the coupling operator. It bounds the classical Fisher information of every measurement. Minimizing the cost of a prescribed estimator response gives a dual quadratic form that remains well defined for singular couplings. Maximizing this form over nested families of couplings yields the maximum block Cram\\'er-Rao bound, the Nagaoka-Hayashi bound, the Holevo bound and the bounds for fixed logarithmic derivative parameters. We give a faithful three-parameter model in which the maximum block bound strictly exceeds the Nagaoka-Hayashi bound. For spin factor models, a single coupling at the reference state certifies the attainability of the Nagaoka-Hayashi bound for every positive definite weight, with a suitable response for each weight. For each fixed weight in a $d$-parameter model, at most $\\lceil d/2\\rceil$ distinct logarithmic derivative constraints suffice to recover the Holevo bound. An optimal product coupling selects these constraints and pairs the weighted estimation directions. The logarithmic derivative parameter can be optimized independently for each pair. The Holevo and maximum logarithmic derivative bounds therefore coincide in every locally identifiable two-parameter model, including at singular states.",
+  "title": "Block Extensions of the Quantum Fisher Metric in Multiparameter Estimation"
+ },
+ "2612.19970": {
+  "announce": "new",
+  "authors": [
+   "Jingcao Wu",
+   "Chunhuizi Zhou"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.19970",
+  "link": "https://arxiv.org/abs/2612.19970",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We prove that every smooth complex projective rationally connected threefold admits a nonzero genus-zero Gromov--Witten invariant with two point insertions and only even primary insertions. The argument shows that the vanishing of all such invariants forces the existence of a constant totally isotropic ideal in big quantum cohomology. Using Iritani's decomposition theorem for the quantum connection of a blowup, we transport these ideals to suitable birational models. The minimal model program and positive enumerative counts on these models then give a contradiction.",
+  "title": "Two-Point Gromov--Witten Nonvanishing on Rationally Connected Threefolds"
+ },
+ "2612.20058": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Hao Xu"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.20058",
+  "link": "https://arxiv.org/abs/2612.20058",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We construct a real-analytic metric of strictly positive sectional curvature on the standard product \\(S^6\\times S^7\\). The spheres \\(S^6\\) and \\(S^7\\) consist of the unit imaginary octonions and all unit octonions, respectively. Their quaternionic counterparts are \\(S^2\\) and \\(S^3\\). This pattern strongly suggests the following conjecture. For integers \\(1\\le a\\le b\\), the standard product \\(S^a\\times S^b\\) admits a Riemannian metric of strictly positive sectional curvature if and only if \\[ (a,b)\\in\\{(2,2),(2,3),(3,3),(6,6),(6,7),(7,7)\\}. \\] Our construction supplies the last of these six examples. If the conjecture holds, the list is exhaustive.",
+  "title": "Positive sectional curvature on \\(S^6\\times S^7\\)"
+ },
+ "2612.20179": {
+  "announce": "cross",
+  "authors": [
+   "Sanskriti Agrawal",
+   "Raktim Abir"
+  ],
+  "cats": [
+   "hep-ph",
+   "hep-ex",
+   "hep-th",
+   "nucl-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.20179",
+  "link": "https://arxiv.org/abs/2612.20179",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "Entanglement has been observed in top-antitop pairs, whose decays reveal their spins; lighter quarks hadronize, and their spin analyzers are poorly known. We find a universal node in quark-antiquark spin correlations in deep-inelastic scattering whose position needs no analyzer calibration. At Born level, a transverse spin correlation changes sign at $Q^4+M^4=4\\varepsilon Q^2M^2$ (pair mass $M$, photon polarization parameter $\\varepsilon$), independent of quark mass, scattering angle and gluon density. For massless quarks, the node marks a separable state between entangled regions. The node can be tested across quark flavors at the Electron-Ion Collider, with light-quark dijets accessible at nominal integrated luminosities.",
+  "title": "A Universal Spin-Correlation Node in Quark Entanglement at the Electron-Ion Collider"
+ },
+ "2612.20337": {
+  "announce": "new",
+  "authors": [
+   "Yunfeng Jiang",
+   "Hsian-Hua Tseng"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Hsian-Hua Tseng"
+   ]
+  },
+  "id": "2612.20337",
+  "link": "https://arxiv.org/abs/2612.20337",
+  "matched": [
+   "Hsian-Hua Tseng"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \\cite{J1}.",
+  "title": "Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces"
+ },
+ "2612.20476": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Yang Shen"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.20476",
+  "link": "https://arxiv.org/abs/2612.20476",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We prove the conjecture of Deng and Tsimerman that period maps arising from polarized integral variations of pure Hodge structure on smooth quasi-projective varieties admit projective completions by nilpotent orbits. Every Deng--Tsimerman completion maps birationally to the Baily--Borel compactification of the open Stein factor. For suitable subdivisions of the monodromy cones, the comparison map is a blowup along a boundary ideal. We construct a relatively ample boundary divisor by expressing logarithmic derivatives of Lefschetz determinants as trace pairings. The same pairings determine the slopes of a rational piecewise linear function and give positive curvature where extensions between adjacent weights vary. For a fixed nilpotent orbit, the reduced limits of two nested nonzero faces lie in the same real orbit precisely when the corresponding Lefschetz determinants have equal degree. In a family of Calabi--Yau threefolds, changing one diagonal of a subdivision destroys projectivity while leaving the reduced limit flag over the cusp unchanged.",
+  "title": "Projective completions of period maps by nilpotent orbits"
+ },
+ "2612.20536": {
+  "announce": "new",
+  "authors": [
+   "Okuto Morikawa"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.20536",
+  "link": "https://arxiv.org/abs/2612.20536",
+  "matched": [
+   "resurgence"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "The Harish-Chandra--Itzykson--Zuber (HCIZ) integral over the unitary group is one-loop exact: the large-coupling expansion around each permutation saddle terminates. In this paper, on the basis of the type-$A$ Dunkl kernel with multiplicity~$k$, we study the one-parameter family of $\\beta$-deformed HCIZ integrals ($k=\\beta/2$), which contains the orthogonal, unitary, and symplectic cases at $k=1/2$, $1$, and~$2$. The vector of non-symmetric kernels obeys a linear differential equation whose formal solutions are labeled by permutations, and their Borel transforms satisfy a Fuchsian system of Okubo type. Then, for real spectra, we conjecture that the first singularity of the Borel transform on each real ray appears at the nearest action difference to a saddle related by a transposition, with the Stokes constant $2i\\sin\\pi k$; this is proven for $N=2$ and is checked numerically for $N=3$ and~$4$. Singularities farther away are reached by lateral continuation, and they include those of non-adjacent saddles, with coefficients that are polynomials in $2i\\sin\\pi k$; for $N=3$, we derive them from a hypergeometric representation of the Borel transform. At positive integer~$k$, we prove that the per-saddle series terminate and that the tail of their $k$-derivative, beyond the order $kM$, is exactly given by the terminating series of the adjacent saddles; this is a Cheshire cat realization of the one-loop exactness.",
+  "title": "Resurgence of Itzykson--Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels"
+ },
+ "2612.20966": {
+  "announce": "new",
+  "authors": [
+   "Isai Davila-Cuba",
+   "Francesco Gentile",
+   "Diego Pontello",
+   "Erik Tonni"
+  ],
+  "cats": [
+   "hep-th",
+   "cond-mat.stat-mech",
+   "math-ph",
+   "math.MP",
+   "quant-ph"
+  ],
+  "feeds": {
+   "broad": [
+    "tau function"
+   ]
+  },
+  "id": "2612.20966",
+  "link": "https://arxiv.org/abs/2612.20966",
+  "matched": [
+   "tau function"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We study the symmetry resolved entanglement entropies and the symmetry resolved entanglement spectrum of an interval on the infinite line in the Schr\\\"odinger field theory of a spinless fermion at finite density and zero temperature. These quantities are finite functions of a single dimensionless parameter proportional to the area of a rectangular region of phase space, determined by the Fermi momentum and the length of the interval. We observe numerically that the configurational entropy and the number entropy are monotonically increasing functions of this parameter. Using the asymptotic properties of the prolate spheroidal wave functions of order zero and of the tau function of the sine kernel, we derive asymptotic expansions of the symmetry resolved entanglement entropies in the regimes of small and large area of the rectangular region of phase space.",
+  "title": "Symmetry resolved entanglement entropies and spectrum in the free Schr\\\"odinger field theory at finite density"
+ },
+ "2612.21100": {
+  "announce": "cross",
+  "authors": [
+   "Carlos Alcalde",
+   "Narbik Manukian"
+  ],
+  "cats": [
+   "math.PR",
+   "math-ph",
+   "math.MP",
+   "physics.class-ph"
+  ],
+  "feeds": {
+   "topics": [
+    "star product"
+   ]
+  },
+  "id": "2612.21100",
+  "link": "https://arxiv.org/abs/2612.21100",
+  "matched": [
+   "star product"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We study N. Manukian's information budget C = M + Phi + S, which divides the information capacity C of a statistical system into information fixed by measurement (M), information supplied by an accepted physical model (Phi), and entropy (S). The budget is static and general. We restrict it to a computable case and introduce dynamics: a target whose position and momentum are registered against passive background noise, evolving under a quadratic Hamiltonian whose imaginary part produces damping. States are Gaussian cells on flat phase space, represented as amplitudes in the Koopman-Accardi Hilbert space. Every scale is an area in phase space. A cell postulate fixes a smallest scale lambda_0 and the entropy reference, while the experimental setup fixes a largest scale and the capacity. A balanced cell has a single scale lambda, which determines both its size and the deformation parameter of its star product. First, cells of fixed scale form a coadjoint orbit of the linear symplectic group. Real Hamiltonians transport cells along their orbits, entropy labels the orbits, and S and M + Phi are proportional to Fisher distances normal to them. Second, in Lichnerowicz's formulation of the classical KMS condition, the conformal factor is the amplitude of the thermal cell, so temperature determines a cell scale kT/Omega. Third, as the target undergoes damping, its state relative to the background noise satisfies a Fokker-Planck equation. The associated diffusion is determined by damping, the smallest cell scale, and the background noise.",
+  "title": "Information Capacity and Orbit Geometry"
+ },
+ "2612.21411": {
+  "announce": "new",
+  "authors": [
+   "Hongjuan Tian",
+   "Jiaxi Peng",
+   "Hu Jin"
+  ],
+  "cats": [
+   "nlin.SI",
+   "math-ph",
+   "math.MP",
+   "quant-ph"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.21411",
+  "link": "https://arxiv.org/abs/2612.21411",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We develop a hybrid quantum inverse scattering transform (HQ-IST) for isospectral Ablowitz-Kaup-Newell-Segur (AKNS) flows with the compact reduction $r=-q^*$ and rapidly decaying initial data. Compatible flows share a spatial spectral problem and a Gelfand-Levitan-Marchenko (GLM) formulation, while their spectral dispersions determine the time evolution. We establish conditions for unitary spatial propagation and construct a midpoint Strang direct-scattering circuit with second-order accuracy on a fixed spatial interval. For $N_s$ spatial slices and an $m$-qubit spectral register, it retains the $O(N_s m)$ high-level rotation count of Lie-Trotter splitting without additional propagation ancillas. For polynomial dispersions of fixed degree $d_\\Omega$, our temporal phase circuits require $O(m^{d_\\Omega})$ high-level phase gates. We compute and evolve discrete scattering data classically and use quantum singular value transformation (QSVT) to solve the discretized GLM systems after classical assembly and any required preconditioning. Ideal statevector simulations cover the focusing nonlinear Schrodinger (NLS) and real modified Korteweg-de Vries (mKdV) equations. For a single NLS soliton at $N_s=1024$, midpoint Strang reduces the maximum spurious reflection by a factor of about 120 relative to Lie-Trotter splitting. Across four reflectionless benchmarks, the maximum final-time relative $L^2$ error against exact soliton solutions is $6.21\\times10^{-5}$. Three real mKdV benchmarks with nonzero reflection resolve left-going radiation alone or alongside right-moving solitons. The largest final-time relative $L^2$ discrepancies from independent numerical PDE solutions are $2.33\\times10^{-4}$ over the full profiles and $2.37\\times10^{-4}$ over the radiation windows.",
+  "title": "Hybrid quantum inverse scattering for soliton and radiation dynamics in reduced AKNS systems"
+ },
+ "2612.21474": {
+  "announce": "cross",
+  "authors": [
+   "Stephen Pietromonaco"
+  ],
+  "cats": [
+   "math.AG",
+   "math.SG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.21474",
+  "link": "https://arxiv.org/abs/2612.21474",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $\\pi : X_{\\text{Ban}} \\to \\mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $\\phi_{0,1} - E_{2}\\phi_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice. The proof involves establishing a connection to the open Gromov-Witten invariants (with boundary on a Lagrangian torus) of a local toric model of a neighbourhood of a singular fiber in the threefold. Moreover, in every genus and base degree for which the Gromov-Witten potentials are defined, we prove that they satisfy the elliptic transformation law of a Siegel-Jacobi form for the $E_{8}$ lattice.",
+  "title": "Gromov-Witten Theory of the Banana Manifold in Base Degree One"
+ },
+ "2612.21822": {
+  "announce": "new",
+  "authors": [
+   "K. Liu",
+   "K. Liu",
+   "L. Zhang"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.21822",
+  "link": "https://arxiv.org/abs/2612.21822",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We construct real-analytic metrics of positive sectional curvature on $\\mathbb{RP}^2\\times\\mathbb{S}^2$ for which both coordinate projections are Riemannian submersions. Each nearby pair of smooth base metrics is realized by a path of positively curved metrics representing uncountably many classes up to diffeomorphism and scale. As a consequence, the only closed connected four-manifolds that split as products of positive-dimensional manifolds and admit positive sectional curvature are $\\mathbb{S}^2\\times\\mathbb{S}^2$ and $\\mathbb{RP}^2\\times\\mathbb{S}^2$.",
+  "title": "Positive sectional curvature on $\\mathbb{RP}^2\\times\\mathbb{S}^2$"
+ },
+ "2612.22673": {
+  "announce": "new",
+  "authors": [
+   "Thomas Lam"
+  ],
+  "cats": [
+   "math.CO",
+   "math.AG"
+  ],
+  "feeds": {
+   "amplituhedron": [
+    "Thomas Lam"
+   ]
+  },
+  "id": "2612.22673",
+  "link": "https://arxiv.org/abs/2612.22673",
+  "matched": [
+   "Thomas Lam"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We give a combinatorial counting rule for multiplication structure constants of Schubert polynomials.",
+  "title": "A combinatorial rule for Schubert multiplication"
+ },
+ "2612.22715": {
+  "announce": "new",
+  "authors": [
+   "Meenakshi Venkatadri"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.22715",
+  "link": "https://arxiv.org/abs/2612.22715",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "This dissertation provides a novel geometric framework to construct twistor integral formulae for massive solutions in curved and conformally flat spacetimes, specifically focusing on $AdS_4$. We do so for the Poincar\\'e patch in $AdS_4$ by defining modified coordinates for which we propose an infinity twistor and a contact form. By analysing the action of conformal generators in twistor space, we derive a family of massive solutions with a discrete mass spectrum $M(n) = n^2 \\pm n\\sqrt{17} +2$, indexed by integers $n$. These solutions are expressed through the twistor integral formulae, both in the bulk and at the boundary of $AdS_4$. Our results indicate a possible novel geometric connection with known Bessel function solutions in Poincar\\'e coordinates, suggesting that twistor methods align naturally with classical analytic approaches. The formalism we propose is inherently conformal and readily generalisable to other conformally flat backgrounds such as de Sitter space, with modifications determined by the curvature-dependent structure of the infinity twistor. We finally briefly discuss future directions, including computing correlation functions from twistor data and extending the framework to higher-spin fields, with potential implications for gravitational theories and quantum field theory in curved spacetimes.",
+  "title": "Novel twistor integral formulae for spectra of massive scalar fields in $(A)dS_4$"
+ },
+ "2612.22717": {
+  "announce": "cross",
+  "authors": [
+   "Alessio Cela",
+   "Erin Dawson",
+   "Hannah Markwig"
+  ],
+  "cats": [
+   "math.AG",
+   "math.CO"
+  ],
+  "feeds": {
+   "ag": [
+    "Alessio Cela",
+    "Hannah Markwig"
+   ]
+  },
+  "id": "2612.22717",
+  "link": "https://arxiv.org/abs/2612.22717",
+  "matched": [
+   "Alessio Cela",
+   "Hannah Markwig"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "Building on the Cela-Koyama correspondence theorem, we establish a correspondence between algebraic and tropical counts of genus-one maps to toric varieties of any dimension, with the source curve fixed together with any chosen subset of its markings. We apply this correspondence to compute the resulting enumerative invariants of $\\mathbb{P}^2$ when the complex structure and two marked points on the source curve are fixed. These invariants can be viewed as a generalization of Tevelev degrees. They satisfy a simple recursive formula and can be expressed in terms of invariants previously computed by Vakil, Pandharipande, and Kontsevich, yielding an unexpected relation among these invariants. Our analysis requires a classification of all contributing strata of codimension zero and one in the moduli space of well-spaced tropical stable maps of genus one and fixed degree. Along the way, we also prove that our tropical counts satisfy the local invariance property in the moduli space of well-spaced tropical stable maps of genus one and of fixed degree.",
+  "title": "Tropically counting planar elliptic curves with fixed skeleton"
+ },
+ "2612.22737": {
+  "announce": "cross",
+  "authors": [
+   "Kangle Li",
+   "Zi-Ting Sun"
+  ],
+  "cats": [
+   "cond-mat.mes-hall",
+   "cond-mat.stat-mech",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.22737",
+  "link": "https://arxiv.org/abs/2612.22737",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "In the chiral continuum model of twisted bilayer graphene, the two central bands become exactly flat at special twist angles known as magic angles. We prove that infinitely many magic angles accumulate at zero and that their reciprocals are asymptotically equally spaced. To determine their distribution, we use the dimensionless coupling \\(t\\), which grows inversely with the twist angle at small angles. Starting at zero, we divide the positive coupling axis into equal intervals whose width is set by a geometric integral of the tunnelling profile. Each open interval contains exactly one magic coupling, and no endpoint is magic. Every such coupling is algebraically simple and gives two independent zero-energy states per spin and valley at every Bloch momentum. At large index the couplings approach the interval midpoints from below, with an explicit inverse-index correction. The count and the location law persist under small symmetry-preserving analytic changes of the tunnelling profile.",
+  "title": "Quantization Law for Magic Angles in Chiral Twisted Bilayer Graphene"
+ },
+ "2612.22837": {
+  "announce": "cross",
+  "authors": [
+   "Xiaobo Liu",
+   "Chongyu Wang"
+  ],
+  "cats": [
+   "math.AG",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "ag": [
+    "Xiaobo Liu"
+   ],
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.22837",
+  "link": "https://arxiv.org/abs/2612.22837",
+  "matched": [
+   "Gromov-Witten",
+   "Xiaobo Liu"
+  ],
+  "seen": "2026-12-16T01:56:21.391736+00:00",
+  "summary": "We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.",
+  "title": "An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants"
  }
 }

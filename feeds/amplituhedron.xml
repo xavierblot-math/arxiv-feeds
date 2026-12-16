@@ -4,7 +4,15 @@
     <title>arXiv – Amplituhedron</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 15 Dec 2026 00:40:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:56:46 +0000</lastBuildDate>
+    <item>
+      <title>A combinatorial rule for Schubert multiplication</title>
+      <link>https://arxiv.org/abs/2612.22673</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.22673</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Thomas Lam</author>
+      <description>&lt;p&gt;&lt;b&gt;Thomas Lam&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Thomas Lam · math.CO, math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give a combinatorial counting rule for multiplication structure constants of Schubert polynomials.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.22673"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The amplituhedron is a ball</title>
       <link>https://arxiv.org/abs/2612.04015</link>

@@ -4,7 +4,63 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 15 Dec 2026 00:40:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:56:46 +0000</lastBuildDate>
+    <item>
+      <title>The complete Gromov-Witten partition function of $S^6$</title>
+      <link>https://arxiv.org/abs/2612.19457</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19457</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Jim Bryan, Felix Thimm</author>
+      <description>&lt;p&gt;&lt;b&gt;Jim Bryan, Felix Thimm&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, hep-th, math.CV · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alp\&amp;quot;oge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems. The associated genus $g$ potential function $F_{Y}^{g}$ depends on five parameters $q_{0},q_{1},Q_{1},Q_{2},Q_{3}$, and we provide an explicit formula for $F_{Y}^{g}$ and the associated partition function $Z_{Y}=\exp\left(\sum_{g=0}^{\infty}F_{Y}^{g}\lambda^{2g-2}\right)$ in terms of modular forms. Namely, we prove that $$ Z_{Y}=\frac{\eta(q_{0}^{3})}{\eta(q_{0})^{3}}\cdot\frac{\eta(q_{1}^{4})}{\eta(q_{1}^{2})\eta(q_{1})^{2}}\cdot\prod_{\mathbf{\underline{d}}&amp;gt;\mathbf{\underline{0}}}\prod_{k\in\mathbb{Z}}\left(1-p^{k}Q^{\mathbf{\underline{d}}}\right)^{-c(||\mathbf{\underline{d}}||,k)} $$ where $p=e^{i\lambda}$, $Q^{\mathbf{\underline{d}}}=Q_{1}^{d_{1}}Q_{2}^{d_{2}}Q_{3}^{d_{3}}$, $\eta(q)$ is the Dedekind eta function, $||\mathbf{\underline{d}}||$ is a natural quadratic form, and $c(a,k)$ are the coefficients of an explicit ratio of theta functions. The potential functions $F^{g}_{Y}$ for $g\geq 2$ only depend on $Q_{1},Q_{2},Q_{3}$ and (after including the constant term) are meromorphic Siegel modular forms of genus 2 and weight $2g-2$. This is the first complete explicit computation of the Gromov-Witten partition function of a compact $c_{1}=0$ threefold whose theory is nontrivial outside genus one.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19457"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Two-Point Gromov--Witten Nonvanishing on Rationally Connected Threefolds</title>
+      <link>https://arxiv.org/abs/2612.19970</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19970</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Jingcao Wu, Chunhuizi Zhou</author>
+      <description>&lt;p&gt;&lt;b&gt;Jingcao Wu, Chunhuizi Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that every smooth complex projective rationally connected threefold admits a nonzero genus-zero Gromov--Witten invariant with two point insertions and only even primary insertions. The argument shows that the vanishing of all such invariants forces the existence of a constant totally isotropic ideal in big quantum cohomology. Using Iritani&amp;#x27;s decomposition theorem for the quantum connection of a blowup, we transport these ideals to suitable birational models. The minimal model program and positive enumerative counts on these models then give a contradiction.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19970"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gromov-Witten Theory of the Banana Manifold in Base Degree One</title>
+      <link>https://arxiv.org/abs/2612.21474</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21474</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Stephen Pietromonaco</author>
+      <description>&lt;p&gt;&lt;b&gt;Stephen Pietromonaco&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math.SG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $\pi : X_{\text{Ban}} \to \mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $\phi_{0,1} - E_{2}\phi_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice. The proof involves establishing a connection to the open Gromov-Witten invariants (with boundary on a Lagrangian torus) of a local toric model of a neighbourhood of a singular fiber in the threefold. Moreover, in every genus and base degree for which the Gromov-Witten potentials are defined, we prove that they satisfy the elliptic transformation law of a Siegel-Jacobi form for the $E_{8}$ lattice.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.21474"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants</title>
+      <link>https://arxiv.org/abs/2612.22837</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.22837</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Xiaobo Liu, Chongyu Wang</author>
+      <description>&lt;p&gt;&lt;b&gt;Xiaobo Liu, Chongyu Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.22837"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Resurgence Analysis of NS Free Energy for Resolved Conifold</title>
+      <link>https://arxiv.org/abs/2612.19743</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19743</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Yong Li, Shanzhong Sun, Ke Zhang, Zhengyu Zong</author>
+      <description>&lt;p&gt;&lt;b&gt;Yong Li, Shanzhong Sun, Ke Zhang, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math-ph, math.AG, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We present a resurgence analysis of the refined topological-string free energy for the resolved conifold in the Nekrasov-Shatashvili (NS) limit, incorporating a conjectural parameter $x$, based on \&amp;#x27;{E}calle&amp;#x27;s resurgence theory. Following the framework introduced by Alim, Hollands and Tulli to relate formal free energies with analytic functions, we derive the Borel sum with parameter $x$. Furthermore, we employ alien calculus to extract the information on singularities, thereby yielding the corresponding Stokes jumps and characterizing the asymptotic behavior as the summation direction approaches the limiting Stokes ray. Finally, these results are applied to the study of the one-legged orbifold topological vertex in refined Gromov-Witten theory established by Yu and Zong, providing the corresponding resurgent structures.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19743"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Symmetry resolved entanglement entropies and spectrum in the free Schr\"odinger field theory at finite density</title>
+      <link>https://arxiv.org/abs/2612.20966</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.20966</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Isai Davila-Cuba, Francesco Gentile, Diego Pontello, Erik Tonni</author>
+      <description>&lt;p&gt;&lt;b&gt;Isai Davila-Cuba, Francesco Gentile, Diego Pontello, Erik Tonni&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · hep-th, cond-mat.stat-mech, math-ph, math.MP, quant-ph · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the symmetry resolved entanglement entropies and the symmetry resolved entanglement spectrum of an interval on the infinite line in the Schr\&amp;quot;odinger field theory of a spinless fermion at finite density and zero temperature. These quantities are finite functions of a single dimensionless parameter proportional to the area of a rectangular region of phase space, determined by the Fermi momentum and the length of the interval. We observe numerically that the configurational entropy and the number entropy are monotonically increasing functions of this parameter. Using the asymptotic properties of the prolate spheroidal wave functions of order zero and of the tau function of the sine kernel, we derive asymptotic expansions of the symmetry resolved entanglement entropies in the regimes of small and large area of the rectangular region of phase space.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.20966"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hybrid quantum inverse scattering for soliton and radiation dynamics in reduced AKNS systems</title>
+      <link>https://arxiv.org/abs/2612.21411</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21411</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Hongjuan Tian, Jiaxi Peng, Hu Jin</author>
+      <description>&lt;p&gt;&lt;b&gt;Hongjuan Tian, Jiaxi Peng, Hu Jin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · nlin.SI, math-ph, math.MP, quant-ph · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop a hybrid quantum inverse scattering transform (HQ-IST) for isospectral Ablowitz-Kaup-Newell-Segur (AKNS) flows with the compact reduction $r=-q^*$ and rapidly decaying initial data. Compatible flows share a spatial spectral problem and a Gelfand-Levitan-Marchenko (GLM) formulation, while their spectral dispersions determine the time evolution. We establish conditions for unitary spatial propagation and construct a midpoint Strang direct-scattering circuit with second-order accuracy on a fixed spatial interval. For $N_s$ spatial slices and an $m$-qubit spectral register, it retains the $O(N_s m)$ high-level rotation count of Lie-Trotter splitting without additional propagation ancillas. For polynomial dispersions of fixed degree $d_\Omega$, our temporal phase circuits require $O(m^{d_\Omega})$ high-level phase gates. We compute and evolve discrete scattering data classically and use quantum singular value transformation (QSVT) to solve the discretized GLM systems after classical assembly and any required preconditioning. Ideal statevector simulations cover the focusing nonlinear Schrodinger (NLS) and real modified Korteweg-de Vries (mKdV) equations. For a single NLS soliton at $N_s=1024$, midpoint Strang reduces the maximum spurious reflection by a factor of about 120 relative to Lie-Trotter splitting. Across four reflectionless benchmarks, the maximum final-time relative $L^2$ error against exact soliton solutions is $6.21\times10^{-5}$. Three real mKdV benchmarks with nonzero reflection resolve left-going radiation alone or alongside right-moving solitons. The largest final-time relative $L^2$ discrepancies from independent numerical PDE solutions are $2.33\times10^{-4}$ over the full profiles and $2.37\times10^{-4}$ over the radiation windows.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.21411"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Tau functions in the dimer model</title>
       <link>https://arxiv.org/abs/2612.18992</link>

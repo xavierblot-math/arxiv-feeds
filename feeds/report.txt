@@ -1,15 +1,31 @@
-Last run: 2026-12-15 00:39 UTC
-Announcements downloaded: 215 (0 category feeds failed)
-New papers stored this run: 4
+Last run: 2026-12-16 01:56 UTC
+Announcements downloaded: 631 (0 category feeds failed)
+New papers stored this run: 20
 
-ag             |   66 items |   0 new this run
-amplituhedron  |    6 items |   0 new this run
-broad          |  117 items |   2 new this run
+ag             |   73 items |   7 new this run
+amplituhedron  |    7 items |   1 new this run
+broad          |  124 items |   7 new this run
 mathphys       |   33 items |   0 new this run
-topics         |  186 items |   2 new this run
+topics         |  193 items |   7 new this run
 
 Matched this run:
-  tau function                             | Tau functions in the dimer model
-  Korteweg-de Vries                        | Integration of a two-component system for dispersive shock waves in th
-  r-spin                                   | Spin-dependent critical behavior of Lyapunov exponents in Reissner--No
-  r-spin                                   | Stringy Reggeons and High Energy Scattering
+  Gromov-Witten                            | The complete Gromov-Witten partition function of $S^6$
+  Gromov-Witten                            | Two-Point Gromov--Witten Nonvanishing on Rationally Connected Threefol
+  Hsian-Hua Tseng                          | Explicit virtual fundamental classes on KSBA moduli spaces of stable s
+  Kefeng Liu                               | Projective completions of period maps by nilpotent orbits
+  Gromov-Witten                            | Gromov-Witten Theory of the Banana Manifold in Base Degree One
+  Alessio Cela, Hannah Markwig             | Tropically counting planar elliptic curves with fixed skeleton
+  Gromov-Witten, Xiaobo Liu                | An AI-generated proof of Virasoro conjecture for Gromov-Witten invaria
+  Gromov-Witten, resurgence                | Resurgence Analysis of NS Free Energy for Resolved Conifold
+  Thomas Lam                               | A combinatorial rule for Schubert multiplication
+  r-spin                                   | Block Extensions of the Quantum Fisher Metric in Multiparameter Estima
+  resurgence                               | Resurgence of Itzykson--Zuber integrals beyond the unitary group: Stok
+  tau function                             | Symmetry resolved entanglement entropies and spectrum in the free Schr
+  star product                             | Information Capacity and Orbit Geometry
+  KdV, Korteweg-de Vries                   | Hybrid quantum inverse scattering for soliton and radiation dynamics i
+  r-spin                                   | Novel twistor integral formulae for spectra of massive scalar fields i
+  r-spin                                   | Quantization Law for Magic Angles in Chiral Twisted Bilayer Graphene
+  r-spin                                   | A Universal Spin-Correlation Node in Quark Entanglement at the Electro
+  Kefeng Liu                               | Positive sectional curvature on $S^6\times S^6$
+  Kefeng Liu                               | Positive sectional curvature on \(S^6\times S^7\)
+  Kefeng Liu                               | Positive sectional curvature on $\mathbb{RP}^2\times\mathbb{S}^2$
