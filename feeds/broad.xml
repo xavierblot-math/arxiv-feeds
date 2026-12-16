@@ -4,7 +4,63 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:56:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:44:46 +0000</lastBuildDate>
+    <item>
+      <title>KdV for completed Masur-Veech volumes and the ADGZZ large genus conjecture for REL Zero</title>
+      <link>https://arxiv.org/abs/2612.23334</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23334</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Martin M\"oller, Miguel Prado</author>
+      <description>&lt;p&gt;&lt;b&gt;Martin M\&amp;quot;oller, Miguel Prado&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, tau function · math.AG, math.DS, math.GT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the generating series of completed quadratic Masur-Veech volumes with odd orders of zeros are the log of a tau-function for the KdV hierarchy. As a consequence we give a proof of the Aggarwal-Delecroix-Goujard-Zograf-Zorich conjecture for the large genus limits of (completed and usual) Masur-Veech volumes. The proof relies on the identification of volumes with top Chiodo classes. We moreover show the monomiality in the auxiliary spin parameter, a full wall-crossing formula and a closed formula in the all-but-one-negative chamber for those top Chiodo classes. Key for large genus asymptotics are two ways to express tau-functions as regularized matrix determinants together with the rapid growth of the volumes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23334"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Analysis of Diagonal Anomaly and Heuristic Construction of Genus $2$ Degree $1$ Virtual Structure Constants of Projective Hypersurfaces</title>
+      <link>https://arxiv.org/abs/2612.24020</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24020</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Masao Jinzenji, Ken Kuwata</author>
+      <description>&lt;p&gt;&lt;b&gt;Masao Jinzenji, Ken Kuwata&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper, we explain the background idea of how to find the elliptic virtual structure constants in the degree $1$ case. Then we test whether this idea is applicable to the construction of $g=2, d=1$ virtual structure constants of projective hypersurfaces. As a result, we present the residue integral representation of the $g=2, d=1$ virtual structure constants, which are equal to the Gromov-Witten invariants in this case, of projective hypersurfaces.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.24020"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Equivariant $K$-Theoretic Gromov-Witten Positivity for Complete Flags</title>
+      <link>https://arxiv.org/abs/2612.24173</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24173</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Likai Yang</author>
+      <description>&lt;p&gt;&lt;b&gt;Likai Yang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math.KT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $X = G/B$ be a complex complete flag variety and $T \subset B$ a maximal torus in a Borel subgroup. We prove Kumar&amp;#x27;s positivity conjecture for the Schubert structure constants of the product on $QK_T(X)$. To prove this, we express each coefficient(up to sign) $(-1)^{|J|}[x^J]N_{uv}^{w,d}$ of these structure constants as the Euler characteristic of a boundary ideal sheaf $\mathcal{O}_Y(-\Delta)$ on a smooth proper Deligne--Mumford stack $Y$, and show the cohomology groups vanish outside the top degree.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.24173"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Virasoro constraints in orbifold Gromov--Witten theory</title>
+      <link>https://arxiv.org/abs/2612.24910</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24910</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Hsian-Hua Tseng</author>
+      <description>&lt;p&gt;&lt;b&gt;Hsian-Hua Tseng&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. Moving a nonstacky marking on the source of a stable map gives a section of a twisted tangent complex. Its residues on tails and bridges give the changes of insertions and the nodal invariants, respectively. We explain how the Hodge grading and the age enter the formula and compute the genus one constant independently by Riemann--Roch on inertia.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.24910"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kontsevich-type Matrix models for Gromov--Witten invariants of $\mathbb{P}^1$-orbifolds</title>
+      <link>https://arxiv.org/abs/2612.24043</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24043</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Alexander Alexandrov, Zhengfei Huang, Di Yang</author>
+      <description>&lt;p&gt;&lt;b&gt;Alexander Alexandrov, Zhengfei Huang, Di Yang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math-ph, hep-th, math.AG, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Based on the matrix-resolvent method for the bigraded Toda hierarchy and KP integrability, we construct Kontsevich-type matrix models for Gromov--Witten invariants of certain $\mathbb{P}^1$-orbifolds.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.24043"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Multi-soliton solutions of the (2+1)-dimensional Est\'{e}vez-Prada equation</title>
+      <link>https://arxiv.org/abs/2612.24196</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24196</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Asl{\i} Pekcan</author>
+      <description>&lt;p&gt;&lt;b&gt;Asl{\i} Pekcan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · nlin.SI · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Soliton solutions to the $(2+1)$-dimensional Est\&amp;#x27;{e}vez-Prada equation are investigated by means of the Hirota bilinear method. A bilinear form involving three tau functions is obtained, and exact one-, two-, three-, and four-soliton solutions are found. Next, we obtain an $N$-soliton solution for any positive integer $N$ by using a Cauchy matrix representation within the Sylvester equation approach. The resulting tau functions satisfy all three bilinear equations. Under suitable real parameter conditions, the soliton solutions are real and smooth everywhere and satisfy the original equation wherever $u_z\neq 0$. Some graphical examples are provided, and a Hirota bilinear form for a $(3+1)$-dimensional generalization of the Est\&amp;#x27;{e}vez-Prada equation is derived.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.24196"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hydrodynamic Large Deviations for the Airy Lines and the Zero Dispersion Limit of the Kadomtsev-Petviashvili Equation</title>
+      <link>https://arxiv.org/abs/2612.23660</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23660</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Jeremy Quastel, C. Alexander Rodriguez</author>
+      <description>&lt;p&gt;&lt;b&gt;Jeremy Quastel, C. Alexander Rodriguez&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Korteweg-de Vries · math.AP, math.PR, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove a large deviation principle for the occupation measure of the stationary Airy line ensemble, in the scaling in which the lines have a deterministic limiting density. The rate function is an explicit local action of the density and the current of the lines, a kinetic energy plus a cubic pressure. The proof treats the lines as a diffusion with small noise. When the lines are labelled by the mass above them, the driving Brownian motions are normalized increments of a Brownian sheet, and the main probabilistic step is a hydrodynamic limit for the lines when the sheet is shifted by a square-integrable control. In our path integral formula (arXiv:2611.31500), the solution of the Kadomtsev-Petviashvili II equation with dispersion $\varepsilon$ is given by twice the second derivative in $r$ of the free energy of this occupation measure in a potential built from the initial data, and the large deviation principle gives the limit of this free energy as $\varepsilon\to0$. For smooth compactly supported initial data we obtain the weak limits of the solution and of its square, and the limit of the square exceeds the square of the limit by a nonnegative defect measure. For a parabolic shock we determine the region where the defect measure is positive. For the Korteweg-de Vries equation the same limits hold for all real $L^2(\mathbb{R})$ initial data. For bounded compactly supported data we also obtain spectral formulas. We express the limits through the variational problem of Lax and Levermore when the data are nonpositive and through a modified spectral problem when the data take both signs, and for a positive bump the limit is expressed through the variational problem of Venakides.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23660"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The complete Gromov-Witten partition function of $S^6$</title>
       <link>https://arxiv.org/abs/2612.19457</link>
@@ -14,36 +70,20 @@
       <description>&lt;p&gt;&lt;b&gt;Jim Bryan, Felix Thimm&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, hep-th, math.CV · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alp\&amp;quot;oge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems. The associated genus $g$ potential function $F_{Y}^{g}$ depends on five parameters $q_{0},q_{1},Q_{1},Q_{2},Q_{3}$, and we provide an explicit formula for $F_{Y}^{g}$ and the associated partition function $Z_{Y}=\exp\left(\sum_{g=0}^{\infty}F_{Y}^{g}\lambda^{2g-2}\right)$ in terms of modular forms. Namely, we prove that $$ Z_{Y}=\frac{\eta(q_{0}^{3})}{\eta(q_{0})^{3}}\cdot\frac{\eta(q_{1}^{4})}{\eta(q_{1}^{2})\eta(q_{1})^{2}}\cdot\prod_{\mathbf{\underline{d}}&amp;gt;\mathbf{\underline{0}}}\prod_{k\in\mathbb{Z}}\left(1-p^{k}Q^{\mathbf{\underline{d}}}\right)^{-c(||\mathbf{\underline{d}}||,k)} $$ where $p=e^{i\lambda}$, $Q^{\mathbf{\underline{d}}}=Q_{1}^{d_{1}}Q_{2}^{d_{2}}Q_{3}^{d_{3}}$, $\eta(q)$ is the Dedekind eta function, $||\mathbf{\underline{d}}||$ is a natural quadratic form, and $c(a,k)$ are the coefficients of an explicit ratio of theta functions. The potential functions $F^{g}_{Y}$ for $g\geq 2$ only depend on $Q_{1},Q_{2},Q_{3}$ and (after including the constant term) are meromorphic Siegel modular forms of genus 2 and weight $2g-2$. This is the first complete explicit computation of the Gromov-Witten partition function of a compact $c_{1}=0$ threefold whose theory is nontrivial outside genus one.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19457"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Two-Point Gromov--Witten Nonvanishing on Rationally Connected Threefolds</title>
-      <link>https://arxiv.org/abs/2612.19970</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.19970</guid>
-      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
-      <author>Jingcao Wu, Chunhuizi Zhou</author>
-      <description>&lt;p&gt;&lt;b&gt;Jingcao Wu, Chunhuizi Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that every smooth complex projective rationally connected threefold admits a nonzero genus-zero Gromov--Witten invariant with two point insertions and only even primary insertions. The argument shows that the vanishing of all such invariants forces the existence of a constant totally isotropic ideal in big quantum cohomology. Using Iritani&amp;#x27;s decomposition theorem for the quantum connection of a blowup, we transport these ideals to suitable birational models. The minimal model program and positive enumerative counts on these models then give a contradiction.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19970"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gromov-Witten Theory of the Banana Manifold in Base Degree One</title>
-      <link>https://arxiv.org/abs/2612.21474</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.21474</guid>
-      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
-      <author>Stephen Pietromonaco</author>
-      <description>&lt;p&gt;&lt;b&gt;Stephen Pietromonaco&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math.SG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $\pi : X_{\text{Ban}} \to \mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $\phi_{0,1} - E_{2}\phi_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice. The proof involves establishing a connection to the open Gromov-Witten invariants (with boundary on a Lagrangian torus) of a local toric model of a neighbourhood of a singular fiber in the threefold. Moreover, in every genus and base degree for which the Gromov-Witten potentials are defined, we prove that they satisfy the elliptic transformation law of a Siegel-Jacobi form for the $E_{8}$ lattice.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.21474"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants</title>
-      <link>https://arxiv.org/abs/2612.22837</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.22837</guid>
-      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
-      <author>Xiaobo Liu, Chongyu Wang</author>
-      <description>&lt;p&gt;&lt;b&gt;Xiaobo Liu, Chongyu Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.22837"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Resurgence Analysis of NS Free Energy for Resolved Conifold</title>
       <link>https://arxiv.org/abs/2612.19743</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.19743</guid>
       <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
       <author>Yong Li, Shanzhong Sun, Ke Zhang, Zhengyu Zong</author>
       <description>&lt;p&gt;&lt;b&gt;Yong Li, Shanzhong Sun, Ke Zhang, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math-ph, math.AG, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We present a resurgence analysis of the refined topological-string free energy for the resolved conifold in the Nekrasov-Shatashvili (NS) limit, incorporating a conjectural parameter $x$, based on \&amp;#x27;{E}calle&amp;#x27;s resurgence theory. Following the framework introduced by Alim, Hollands and Tulli to relate formal free energies with analytic functions, we derive the Borel sum with parameter $x$. Furthermore, we employ alien calculus to extract the information on singularities, thereby yielding the corresponding Stokes jumps and characterizing the asymptotic behavior as the summation direction approaches the limiting Stokes ray. Finally, these results are applied to the study of the one-legged orbifold topological vertex in refined Gromov-Witten theory established by Yu and Zong, providing the corresponding resurgent structures.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19743"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Two-Point Gromov--Witten Nonvanishing on Rationally Connected Threefolds</title>
+      <link>https://arxiv.org/abs/2612.19970</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19970</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Jingcao Wu, Chunhuizi Zhou</author>
+      <description>&lt;p&gt;&lt;b&gt;Jingcao Wu, Chunhuizi Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that every smooth complex projective rationally connected threefold admits a nonzero genus-zero Gromov--Witten invariant with two point insertions and only even primary insertions. The argument shows that the vanishing of all such invariants forces the existence of a constant totally isotropic ideal in big quantum cohomology. Using Iritani&amp;#x27;s decomposition theorem for the quantum connection of a blowup, we transport these ideals to suitable birational models. The minimal model program and positive enumerative counts on these models then give a contradiction.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19970"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Symmetry resolved entanglement entropies and spectrum in the free Schr\"odinger field theory at finite density</title>
@@ -60,6 +100,22 @@
       <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
       <author>Hongjuan Tian, Jiaxi Peng, Hu Jin</author>
       <description>&lt;p&gt;&lt;b&gt;Hongjuan Tian, Jiaxi Peng, Hu Jin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · nlin.SI, math-ph, math.MP, quant-ph · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop a hybrid quantum inverse scattering transform (HQ-IST) for isospectral Ablowitz-Kaup-Newell-Segur (AKNS) flows with the compact reduction $r=-q^*$ and rapidly decaying initial data. Compatible flows share a spatial spectral problem and a Gelfand-Levitan-Marchenko (GLM) formulation, while their spectral dispersions determine the time evolution. We establish conditions for unitary spatial propagation and construct a midpoint Strang direct-scattering circuit with second-order accuracy on a fixed spatial interval. For $N_s$ spatial slices and an $m$-qubit spectral register, it retains the $O(N_s m)$ high-level rotation count of Lie-Trotter splitting without additional propagation ancillas. For polynomial dispersions of fixed degree $d_\Omega$, our temporal phase circuits require $O(m^{d_\Omega})$ high-level phase gates. We compute and evolve discrete scattering data classically and use quantum singular value transformation (QSVT) to solve the discretized GLM systems after classical assembly and any required preconditioning. Ideal statevector simulations cover the focusing nonlinear Schrodinger (NLS) and real modified Korteweg-de Vries (mKdV) equations. For a single NLS soliton at $N_s=1024$, midpoint Strang reduces the maximum spurious reflection by a factor of about 120 relative to Lie-Trotter splitting. Across four reflectionless benchmarks, the maximum final-time relative $L^2$ error against exact soliton solutions is $6.21\times10^{-5}$. Three real mKdV benchmarks with nonzero reflection resolve left-going radiation alone or alongside right-moving solitons. The largest final-time relative $L^2$ discrepancies from independent numerical PDE solutions are $2.33\times10^{-4}$ over the full profiles and $2.37\times10^{-4}$ over the radiation windows.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.21411"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gromov-Witten Theory of the Banana Manifold in Base Degree One</title>
+      <link>https://arxiv.org/abs/2612.21474</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21474</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Stephen Pietromonaco</author>
+      <description>&lt;p&gt;&lt;b&gt;Stephen Pietromonaco&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math.SG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $\pi : X_{\text{Ban}} \to \mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $\phi_{0,1} - E_{2}\phi_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice. The proof involves establishing a connection to the open Gromov-Witten invariants (with boundary on a Lagrangian torus) of a local toric model of a neighbourhood of a singular fiber in the threefold. Moreover, in every genus and base degree for which the Gromov-Witten potentials are defined, we prove that they satisfy the elliptic transformation law of a Siegel-Jacobi form for the $E_{8}$ lattice.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.21474"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants</title>
+      <link>https://arxiv.org/abs/2612.22837</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.22837</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Xiaobo Liu, Chongyu Wang</author>
+      <description>&lt;p&gt;&lt;b&gt;Xiaobo Liu, Chongyu Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.22837"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tau functions in the dimer model</title>

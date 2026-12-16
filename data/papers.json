@@ -9967,5 +9967,317 @@
   "seen": "2026-12-16T01:56:21.391736+00:00",
   "summary": "We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.",
   "title": "An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants"
+ },
+ "2612.23221": {
+  "announce": "new",
+  "authors": [
+   "Saptaswa Ghosh",
+   "Sounak Pal"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.AG",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "topological recursion"
+   ]
+  },
+  "id": "2612.23221",
+  "link": "https://arxiv.org/abs/2612.23221",
+  "matched": [
+   "topological recursion"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "We construct a zero-dimensional matrix integral for two-dimensional superstring theory with matter central charge $(c_{\\mathrm{m}}=\\frac{3}{2})$ on time-independent backgrounds. In terms of a covering coordinate $z$, the spectral curve takes the form $x(z)=\\cos^{2}z$ and $y(z)=\\sqrt{2}\\tan z$ at zero RR flux. We compute the spectral differentials by topological recursion and obtain the closed-string amplitudes from their residues. This construction allows us to explore a proposed resurgent triality among the closed-string worldsheet theory, its dual matrix quantum mechanics, and the zero-dimensional matrix integral. At genus one, the residues at the regular points and the hard edges give a closed expression for the one-point amplitude. We independently compute the corresponding torus one-point amplitude for a Neveu-Schwarz-Neveu-Schwarz (NS-NS) state by implementing the type 0A Gliozzi-Scherk-Olive (GSO) projection in the worldsheet spin-structure sum. We isolate the contribution of the unique odd spin structure, for which the worldsheet fermions are periodic around both cycles of the torus. Matching the worldsheet amplitude to the matrix-integral prediction fixes the combination of worldsheet normalization constants that multiplies this odd-spin contribution.",
+  "title": "Adding edges to type-0A superstrings I: The matrix integral"
+ },
+ "2612.23334": {
+  "announce": "new",
+  "authors": [
+   "Martin M\\\"oller",
+   "Miguel Prado"
+  ],
+  "cats": [
+   "math.AG",
+   "math.DS",
+   "math.GT"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "tau function"
+   ],
+   "topics": [
+    "Chiodo class",
+    "KdV hierarchy"
+   ]
+  },
+  "id": "2612.23334",
+  "link": "https://arxiv.org/abs/2612.23334",
+  "matched": [
+   "Chiodo class",
+   "KdV",
+   "KdV hierarchy",
+   "tau function"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "We prove that the generating series of completed quadratic Masur-Veech volumes with odd orders of zeros are the log of a tau-function for the KdV hierarchy. As a consequence we give a proof of the Aggarwal-Delecroix-Goujard-Zograf-Zorich conjecture for the large genus limits of (completed and usual) Masur-Veech volumes. The proof relies on the identification of volumes with top Chiodo classes. We moreover show the monomiality in the auxiliary spin parameter, a full wall-crossing formula and a closed formula in the all-but-one-negative chamber for those top Chiodo classes. Key for large genus asymptotics are two ways to express tau-functions as regularized matrix determinants together with the rapid growth of the volumes.",
+  "title": "KdV for completed Masur-Veech volumes and the ADGZZ large genus conjecture for REL Zero"
+ },
+ "2612.23660": {
+  "announce": "cross",
+  "authors": [
+   "Jeremy Quastel",
+   "C. Alexander Rodriguez"
+  ],
+  "cats": [
+   "math.AP",
+   "math.PR",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.23660",
+  "link": "https://arxiv.org/abs/2612.23660",
+  "matched": [
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "We prove a large deviation principle for the occupation measure of the stationary Airy line ensemble, in the scaling in which the lines have a deterministic limiting density. The rate function is an explicit local action of the density and the current of the lines, a kinetic energy plus a cubic pressure. The proof treats the lines as a diffusion with small noise. When the lines are labelled by the mass above them, the driving Brownian motions are normalized increments of a Brownian sheet, and the main probabilistic step is a hydrodynamic limit for the lines when the sheet is shifted by a square-integrable control. In our path integral formula (arXiv:2611.31500), the solution of the Kadomtsev-Petviashvili II equation with dispersion $\\varepsilon$ is given by twice the second derivative in $r$ of the free energy of this occupation measure in a potential built from the initial data, and the large deviation principle gives the limit of this free energy as $\\varepsilon\\to0$. For smooth compactly supported initial data we obtain the weak limits of the solution and of its square, and the limit of the square exceeds the square of the limit by a nonnegative defect measure. For a parabolic shock we determine the region where the defect measure is positive. For the Korteweg-de Vries equation the same limits hold for all real $L^2(\\mathbb{R})$ initial data. For bounded compactly supported data we also obtain spectral formulas. We express the limits through the variational problem of Lax and Levermore when the data are nonpositive and through a modified spectral problem when the data take both signs, and for a positive bump the limit is expressed through the variational problem of Venakides.",
+  "title": "Hydrodynamic Large Deviations for the Airy Lines and the Zero Dispersion Limit of the Kadomtsev-Petviashvili Equation"
+ },
+ "2612.23989": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Hao Xu",
+   "Yanhui Zhi"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.23989",
+  "link": "https://arxiv.org/abs/2612.23989",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "For each fixed $0\\le p\\le n$, we prove that the ordinary Hodge spectrum on $p$-forms determines the round real projective space $\\mathbb{RP}^{n}$ among closed connected Riemannian manifolds. The competitor may be nonorientable. This paper continues the first two authors' work on the spectral rigidity of $\\mathbb{CP}^{n}$. A key difficulty in treating $\\mathbb{RP}^{n}$ is that the identities relating curvature integrals to Chern classes on K\\\"ahler manifolds are unavailable in the general Riemannian setting.",
+  "title": "Real projective space is determined by the spectrum on forms of any one degree"
+ },
+ "2612.24020": {
+  "announce": "cross",
+  "authors": [
+   "Masao Jinzenji",
+   "Ken Kuwata"
+  ],
+  "cats": [
+   "math.AG",
+   "hep-th"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.24020",
+  "link": "https://arxiv.org/abs/2612.24020",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "In this paper, we explain the background idea of how to find the elliptic virtual structure constants in the degree $1$ case. Then we test whether this idea is applicable to the construction of $g=2, d=1$ virtual structure constants of projective hypersurfaces. As a result, we present the residue integral representation of the $g=2, d=1$ virtual structure constants, which are equal to the Gromov-Witten invariants in this case, of projective hypersurfaces.",
+  "title": "Analysis of Diagonal Anomaly and Heuristic Construction of Genus $2$ Degree $1$ Virtual Structure Constants of Projective Hypersurfaces"
+ },
+ "2612.24043": {
+  "announce": "cross",
+  "authors": [
+   "Alexander Alexandrov",
+   "Zhengfei Huang",
+   "Di Yang"
+  ],
+  "cats": [
+   "math-ph",
+   "hep-th",
+   "math.AG",
+   "math.MP",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ],
+   "mathphys": [
+    "Alexander Alexandrov",
+    "Di Yang"
+   ]
+  },
+  "id": "2612.24043",
+  "link": "https://arxiv.org/abs/2612.24043",
+  "matched": [
+   "Alexander Alexandrov",
+   "Di Yang",
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "Based on the matrix-resolvent method for the bigraded Toda hierarchy and KP integrability, we construct Kontsevich-type matrix models for Gromov--Witten invariants of certain $\\mathbb{P}^1$-orbifolds.",
+  "title": "Kontsevich-type Matrix models for Gromov--Witten invariants of $\\mathbb{P}^1$-orbifolds"
+ },
+ "2612.24173": {
+  "announce": "new",
+  "authors": [
+   "Likai Yang"
+  ],
+  "cats": [
+   "math.AG",
+   "math.KT"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.24173",
+  "link": "https://arxiv.org/abs/2612.24173",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "Let $X = G/B$ be a complex complete flag variety and $T \\subset B$ a maximal torus in a Borel subgroup. We prove Kumar's positivity conjecture for the Schubert structure constants of the product on $QK_T(X)$. To prove this, we express each coefficient(up to sign) $(-1)^{|J|}[x^J]N_{uv}^{w,d}$ of these structure constants as the Euler characteristic of a boundary ideal sheaf $\\mathcal{O}_Y(-\\Delta)$ on a smooth proper Deligne--Mumford stack $Y$, and show the cohomology groups vanish outside the top degree.",
+  "title": "Equivariant $K$-Theoretic Gromov-Witten Positivity for Complete Flags"
+ },
+ "2612.24196": {
+  "announce": "new",
+  "authors": [
+   "Asl{\\i} Pekcan"
+  ],
+  "cats": [
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "tau function"
+   ]
+  },
+  "id": "2612.24196",
+  "link": "https://arxiv.org/abs/2612.24196",
+  "matched": [
+   "tau function"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "Soliton solutions to the $(2+1)$-dimensional Est\\'{e}vez-Prada equation are investigated by means of the Hirota bilinear method. A bilinear form involving three tau functions is obtained, and exact one-, two-, three-, and four-soliton solutions are found. Next, we obtain an $N$-soliton solution for any positive integer $N$ by using a Cauchy matrix representation within the Sylvester equation approach. The resulting tau functions satisfy all three bilinear equations. Under suitable real parameter conditions, the soliton solutions are real and smooth everywhere and satisfy the original equation wherever $u_z\\neq 0$. Some graphical examples are provided, and a Hirota bilinear form for a $(3+1)$-dimensional generalization of the Est\\'{e}vez-Prada equation is derived.",
+  "title": "Multi-soliton solutions of the (2+1)-dimensional Est\\'{e}vez-Prada equation"
+ },
+ "2612.24236": {
+  "announce": "new",
+  "authors": [
+   "Guillaume Bal",
+   "Xixian Wang",
+   "Zhongjian Wang"
+  ],
+  "cats": [
+   "math-ph",
+   "math.AP",
+   "math.MP",
+   "math.SP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.24236",
+  "link": "https://arxiv.org/abs/2612.24236",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "This paper concerns the inverse scattering theory of waveguides confined by their spectral structure, such as interfaces separating two-dimensional topological insulators. The data are the scattering coefficients between propagating guided modes on an unbounded set of energies. Under a modal completeness condition and a pair observability condition on the unperturbed operator, we show that these data determine the resolvent of the perturbed operator outside a slab containing the perturbation. High-energy wave packets with logarithmic damping then reduce the problem to the inversion of ray transforms. For Dirac interface models, we recover matrix-valued perturbations up to an unavoidable local gauge transformation, in many cases from transmission in one direction only. Klein--Gordon, higher-order and higher-spin waveguides are treated in the Supplementary Material. When some modes never propagate at the same energy, pair observability fails. Under additional hypotheses, the data still determine this resolvent within groups of modes linked by the measurements, and they acquire an additional global gauge symmetry. In particle--hole models, we recover the diagonal potentials and the modulus of the coupling, but not its global phase, and we show that some phase information is invisible at high energies while present in the exact data.",
+  "title": "Inverse scattering theory for fully confined interface Hamiltonians"
+ },
+ "2612.24910": {
+  "announce": "new",
+  "authors": [
+   "Hsian-Hua Tseng"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Hsian-Hua Tseng"
+   ],
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.24910",
+  "link": "https://arxiv.org/abs/2612.24910",
+  "matched": [
+   "Gromov-Witten",
+   "Hsian-Hua Tseng"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. Moving a nonstacky marking on the source of a stable map gives a section of a twisted tangent complex. Its residues on tails and bridges give the changes of insertions and the nodal invariants, respectively. We explain how the Hodge grading and the age enter the formula and compute the genus one constant independently by Riemann--Roch on inertia.",
+  "title": "Virasoro constraints in orbifold Gromov--Witten theory"
+ },
+ "2612.25064": {
+  "announce": "new",
+  "authors": [
+   "Zhengyu Hu",
+   "Kefeng Liu",
+   "Yang Shen"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.25064",
+  "link": "https://arxiv.org/abs/2612.25064",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "For a complex projective canonical variety $Y$ with $K_Y\\sim0$, we bound in terms of $\\dim Y$ the rank of the rational Hodge substructure generated by the top form on a smooth projective resolution. The induction does not use uniform Iitaka degrees in lower dimensions. Let $f:(X,B)\\to Z$ be a contraction whose geometric generic pair is effective log canonical (lc). Fix a degree-$m$ presentation $K_X+B+m^{-1}\\operatorname{div}\\psi=f^*D_Z$ with moduli b-divisor $\\mathbf{M}_f$. We prove that $p\\mathbf{M}_f$ is b-Cartier for some $p>0$ depending only on $m$ and the dimension of a minimal source. If $X$ and $Z$ are projective, then $p\\mathbf{M}_f\\sim0$ whenever $\\mathbf{M}_f$ is numerically trivial or a minimal source is a point. For projective lc pairs with pseudo-effective log canonical divisor and coefficients in a fixed rational set satisfying the descending chain condition (DCC), we prove effective nonvanishing, uniform Iitaka degrees and the DCC for Iitaka volumes in fixed dimension. Over $\\mathbb{C}$ it suffices to bound the dimension of a stratum dominating the Iitaka base on a good divisorial log terminal minimal model. In fixed dimension, with boundary and polarization coefficients in a fixed rational DCC set, we bound the indices of projective semi-log-canonical (slc) log Calabi-Yau pairs and prove Birkar's boundedness conjecture for slc stable minimal models with fixed volume polynomial.",
+  "title": "Uniform indices and effective Iitaka fibrations"
+ },
+ "2612.25116": {
+  "announce": "new",
+  "authors": [
+   "Zhengyu Hu",
+   "Yunkai Ji",
+   "Kefeng Liu"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.25116",
+  "link": "https://arxiv.org/abs/2612.25116",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-16T16:44:20.736622+00:00",
+  "summary": "We give a short proof of the good minimal model theorem over $\\mathbb{C}$, combining OpenAI's nonvanishing argument with the Cao-P\\u{a}un extension theorem for dlt pairs. A log canonical pair $(X,B)$ with an $\\mathbb{R}$-boundary, projective over a quasi-projective variety $Z$, has a good minimal model over $Z$ if $K_X+B$ is pseudo-effective over $Z$. For smooth projective varieties $X$ with $K_X$ pseudo-effective, we deduce pluricanonical nonvanishing from the existence of good minimal models in lower dimensions. If $\\kappa(X)=-\\infty$, ordinary jets on a projective bundle over $X\\times X$ give divisors on $X$ whose multiplicities exceed a volume bound.",
+  "title": "Log abundance via pluricanonical nonvanishing"
  }
 }

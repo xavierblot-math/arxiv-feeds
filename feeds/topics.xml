@@ -4,7 +4,31 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:56:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:44:46 +0000</lastBuildDate>
+    <item>
+      <title>KdV for completed Masur-Veech volumes and the ADGZZ large genus conjecture for REL Zero</title>
+      <link>https://arxiv.org/abs/2612.23334</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23334</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Martin M\"oller, Miguel Prado</author>
+      <description>&lt;p&gt;&lt;b&gt;Martin M\&amp;quot;oller, Miguel Prado&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Chiodo class, KdV hierarchy · math.AG, math.DS, math.GT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the generating series of completed quadratic Masur-Veech volumes with odd orders of zeros are the log of a tau-function for the KdV hierarchy. As a consequence we give a proof of the Aggarwal-Delecroix-Goujard-Zograf-Zorich conjecture for the large genus limits of (completed and usual) Masur-Veech volumes. The proof relies on the identification of volumes with top Chiodo classes. We moreover show the monomiality in the auxiliary spin parameter, a full wall-crossing formula and a closed formula in the all-but-one-negative chamber for those top Chiodo classes. Key for large genus asymptotics are two ways to express tau-functions as regularized matrix determinants together with the rapid growth of the volumes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23334"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Adding edges to type-0A superstrings I: The matrix integral</title>
+      <link>https://arxiv.org/abs/2612.23221</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23221</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Saptaswa Ghosh, Sounak Pal</author>
+      <description>&lt;p&gt;&lt;b&gt;Saptaswa Ghosh, Sounak Pal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: topological recursion · hep-th, math-ph, math.AG, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct a zero-dimensional matrix integral for two-dimensional superstring theory with matter central charge $(c_{\mathrm{m}}=\frac{3}{2})$ on time-independent backgrounds. In terms of a covering coordinate $z$, the spectral curve takes the form $x(z)=\cos^{2}z$ and $y(z)=\sqrt{2}\tan z$ at zero RR flux. We compute the spectral differentials by topological recursion and obtain the closed-string amplitudes from their residues. This construction allows us to explore a proposed resurgent triality among the closed-string worldsheet theory, its dual matrix quantum mechanics, and the zero-dimensional matrix integral. At genus one, the residues at the regular points and the hard edges give a closed expression for the one-point amplitude. We independently compute the corresponding torus one-point amplitude for a Neveu-Schwarz-Neveu-Schwarz (NS-NS) state by implementing the type 0A Gliozzi-Scherk-Olive (GSO) projection in the worldsheet spin-structure sum. We isolate the contribution of the unique odd spin structure, for which the worldsheet fermions are periodic around both cycles of the torus. Matching the worldsheet amplitude to the matrix-integral prediction fixes the combination of worldsheet normalization constants that multiplies this odd-spin contribution.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23221"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Inverse scattering theory for fully confined interface Hamiltonians</title>
+      <link>https://arxiv.org/abs/2612.24236</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24236</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Guillaume Bal, Xixian Wang, Zhongjian Wang</author>
+      <description>&lt;p&gt;&lt;b&gt;Guillaume Bal, Xixian Wang, Zhongjian Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · math-ph, math.AP, math.MP, math.SP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;This paper concerns the inverse scattering theory of waveguides confined by their spectral structure, such as interfaces separating two-dimensional topological insulators. The data are the scattering coefficients between propagating guided modes on an unbounded set of energies. Under a modal completeness condition and a pair observability condition on the unperturbed operator, we show that these data determine the resolvent of the perturbed operator outside a slab containing the perturbation. High-energy wave packets with logarithmic damping then reduce the problem to the inversion of ray transforms. For Dirac interface models, we recover matrix-valued perturbations up to an unavoidable local gauge transformation, in many cases from transmission in one direction only. Klein--Gordon, higher-order and higher-spin waveguides are treated in the Supplementary Material. When some modes never propagate at the same energy, pair observability fails. Under additional hypotheses, the data still determine this resolvent within groups of modes linked by the measurements, and they acquire an additional global gauge symmetry. In particle--hole models, we recover the diagonal potentials and the modulus of the coupling, but not its global phase, and we show that some phase information is invisible at high energies while present in the exact data.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.24236"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Resurgence Analysis of NS Free Energy for Resolved Conifold</title>
       <link>https://arxiv.org/abs/2612.19743</link>
@@ -20,6 +44,14 @@
       <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
       <author>Koichi Yamagata</author>
       <description>&lt;p&gt;&lt;b&gt;Koichi Yamagata&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · quant-ph, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A measurement that extracts all the available information in one tangent direction of a quantum statistical model can lose information in another. We construct a quantum Fisher metric on tuples of tangent vectors by coupling the directions through a positive block operator. The associated tangent cost, extended to $+\infty$ when no logarithmic derivative exists, contracts under quantum channels acting on the state and the coupling operator. It bounds the classical Fisher information of every measurement. Minimizing the cost of a prescribed estimator response gives a dual quadratic form that remains well defined for singular couplings. Maximizing this form over nested families of couplings yields the maximum block Cram\&amp;#x27;er-Rao bound, the Nagaoka-Hayashi bound, the Holevo bound and the bounds for fixed logarithmic derivative parameters. We give a faithful three-parameter model in which the maximum block bound strictly exceeds the Nagaoka-Hayashi bound. For spin factor models, a single coupling at the reference state certifies the attainability of the Nagaoka-Hayashi bound for every positive definite weight, with a suitable response for each weight. For each fixed weight in a $d$-parameter model, at most $\lceil d/2\rceil$ distinct logarithmic derivative constraints suffice to recover the Holevo bound. An optimal product coupling selects these constraints and pairs the weighted estimation directions. The logarithmic derivative parameter can be optimized independently for each pair. The Holevo and maximum logarithmic derivative bounds therefore coincide in every locally identifiable two-parameter model, including at singular states.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.19789"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Universal Spin-Correlation Node in Quark Entanglement at the Electron-Ion Collider</title>
+      <link>https://arxiv.org/abs/2612.20179</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.20179</guid>
+      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
+      <author>Sanskriti Agrawal, Raktim Abir</author>
+      <description>&lt;p&gt;&lt;b&gt;Sanskriti Agrawal, Raktim Abir&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-ph, hep-ex, hep-th, nucl-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Entanglement has been observed in top-antitop pairs, whose decays reveal their spins; lighter quarks hadronize, and their spin analyzers are poorly known. We find a universal node in quark-antiquark spin correlations in deep-inelastic scattering whose position needs no analyzer calibration. At Born level, a transverse spin correlation changes sign at $Q^4+M^4=4\varepsilon Q^2M^2$ (pair mass $M$, photon polarization parameter $\varepsilon$), independent of quark mass, scattering angle and gluon density. For massless quarks, the node marks a separable state between entangled regions. The node can be tested across quark flavors at the Electron-Ion Collider, with light-quark dijets accessible at nominal integrated luminosities.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.20179"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Resurgence of Itzykson--Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels</title>
@@ -52,14 +84,6 @@
       <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
       <author>Kangle Li, Zi-Ting Sun</author>
       <description>&lt;p&gt;&lt;b&gt;Kangle Li, Zi-Ting Sun&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · cond-mat.mes-hall, cond-mat.stat-mech, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In the chiral continuum model of twisted bilayer graphene, the two central bands become exactly flat at special twist angles known as magic angles. We prove that infinitely many magic angles accumulate at zero and that their reciprocals are asymptotically equally spaced. To determine their distribution, we use the dimensionless coupling \(t\), which grows inversely with the twist angle at small angles. Starting at zero, we divide the positive coupling axis into equal intervals whose width is set by a geometric integral of the tunnelling profile. Each open interval contains exactly one magic coupling, and no endpoint is magic. Every such coupling is algebraically simple and gives two independent zero-energy states per spin and valley at every Bloch momentum. At large index the couplings approach the interval midpoints from below, with an explicit inverse-index correction. The count and the location law persist under small symmetry-preserving analytic changes of the tunnelling profile.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.22737"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Universal Spin-Correlation Node in Quark Entanglement at the Electron-Ion Collider</title>
-      <link>https://arxiv.org/abs/2612.20179</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.20179</guid>
-      <pubDate>Wed, 16 Dec 2026 01:56:21 +0000</pubDate>
-      <author>Sanskriti Agrawal, Raktim Abir</author>
-      <description>&lt;p&gt;&lt;b&gt;Sanskriti Agrawal, Raktim Abir&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-ph, hep-ex, hep-th, nucl-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Entanglement has been observed in top-antitop pairs, whose decays reveal their spins; lighter quarks hadronize, and their spin analyzers are poorly known. We find a universal node in quark-antiquark spin correlations in deep-inelastic scattering whose position needs no analyzer calibration. At Born level, a transverse spin correlation changes sign at $Q^4+M^4=4\varepsilon Q^2M^2$ (pair mass $M$, photon polarization parameter $\varepsilon$), independent of quark mass, scattering angle and gluon density. For massless quarks, the node marks a separable state between entangled regions. The node can be tested across quark flavors at the Electron-Ion Collider, with light-quark dijets accessible at nominal integrated luminosities.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.20179"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Spin-dependent critical behavior of Lyapunov exponents in Reissner--Nordstr\"om--AdS black holes</title>
