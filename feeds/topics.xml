@@ -4,15 +4,7 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 16 Dec 2026 16:44:46 +0000</lastBuildDate>
-    <item>
-      <title>KdV for completed Masur-Veech volumes and the ADGZZ large genus conjecture for REL Zero</title>
-      <link>https://arxiv.org/abs/2612.23334</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.23334</guid>
-      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
-      <author>Martin M\"oller, Miguel Prado</author>
-      <description>&lt;p&gt;&lt;b&gt;Martin M\&amp;quot;oller, Miguel Prado&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Chiodo class, KdV hierarchy · math.AG, math.DS, math.GT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the generating series of completed quadratic Masur-Veech volumes with odd orders of zeros are the log of a tau-function for the KdV hierarchy. As a consequence we give a proof of the Aggarwal-Delecroix-Goujard-Zograf-Zorich conjecture for the large genus limits of (completed and usual) Masur-Veech volumes. The proof relies on the identification of volumes with top Chiodo classes. We moreover show the monomiality in the auxiliary spin parameter, a full wall-crossing formula and a closed formula in the all-but-one-negative chamber for those top Chiodo classes. Key for large genus asymptotics are two ways to express tau-functions as regularized matrix determinants together with the rapid growth of the volumes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23334"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 23:46:55 +0000</lastBuildDate>
     <item>
       <title>Adding edges to type-0A superstrings I: The matrix integral</title>
       <link>https://arxiv.org/abs/2612.23221</link>
@@ -20,6 +12,14 @@
       <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
       <author>Saptaswa Ghosh, Sounak Pal</author>
       <description>&lt;p&gt;&lt;b&gt;Saptaswa Ghosh, Sounak Pal&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: topological recursion · hep-th, math-ph, math.AG, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct a zero-dimensional matrix integral for two-dimensional superstring theory with matter central charge $(c_{\mathrm{m}}=\frac{3}{2})$ on time-independent backgrounds. In terms of a covering coordinate $z$, the spectral curve takes the form $x(z)=\cos^{2}z$ and $y(z)=\sqrt{2}\tan z$ at zero RR flux. We compute the spectral differentials by topological recursion and obtain the closed-string amplitudes from their residues. This construction allows us to explore a proposed resurgent triality among the closed-string worldsheet theory, its dual matrix quantum mechanics, and the zero-dimensional matrix integral. At genus one, the residues at the regular points and the hard edges give a closed expression for the one-point amplitude. We independently compute the corresponding torus one-point amplitude for a Neveu-Schwarz-Neveu-Schwarz (NS-NS) state by implementing the type 0A Gliozzi-Scherk-Olive (GSO) projection in the worldsheet spin-structure sum. We isolate the contribution of the unique odd spin structure, for which the worldsheet fermions are periodic around both cycles of the torus. Matching the worldsheet amplitude to the matrix-integral prediction fixes the combination of worldsheet normalization constants that multiplies this odd-spin contribution.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23221"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>KdV for completed Masur-Veech volumes and the ADGZZ large genus conjecture for REL Zero</title>
+      <link>https://arxiv.org/abs/2612.23334</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23334</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Martin M\"oller, Miguel Prado</author>
+      <description>&lt;p&gt;&lt;b&gt;Martin M\&amp;quot;oller, Miguel Prado&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Chiodo class, KdV hierarchy · math.AG, math.DS, math.GT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the generating series of completed quadratic Masur-Veech volumes with odd orders of zeros are the log of a tau-function for the KdV hierarchy. As a consequence we give a proof of the Aggarwal-Delecroix-Goujard-Zograf-Zorich conjecture for the large genus limits of (completed and usual) Masur-Veech volumes. The proof relies on the identification of volumes with top Chiodo classes. We moreover show the monomiality in the auxiliary spin parameter, a full wall-crossing formula and a closed formula in the all-but-one-negative chamber for those top Chiodo classes. Key for large genus asymptotics are two ways to express tau-functions as regularized matrix determinants together with the rapid growth of the volumes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23334"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Inverse scattering theory for fully confined interface Hamiltonians</title>

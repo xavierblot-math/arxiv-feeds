@@ -4,7 +4,15 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 16 Dec 2026 16:44:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:46:55 +0000</lastBuildDate>
+    <item>
+      <title>Real projective space is determined by the spectrum on forms of any one degree</title>
+      <link>https://arxiv.org/abs/2612.23989</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23989</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
+      <author>Kefeng Liu, Hao Xu, Yanhui Zhi</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Hao Xu, Yanhui Zhi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For each fixed $0\le p\le n$, we prove that the ordinary Hodge spectrum on $p$-forms determines the round real projective space $\mathbb{RP}^{n}$ among closed connected Riemannian manifolds. The competitor may be nonorientable. This paper continues the first two authors&amp;#x27; work on the spectral rigidity of $\mathbb{CP}^{n}$. A key difficulty in treating $\mathbb{RP}^{n}$ is that the identities relating curvature integrals to Chern classes on K\&amp;quot;ahler manifolds are unavailable in the general Riemannian setting.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23989"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Virasoro constraints in orbifold Gromov--Witten theory</title>
       <link>https://arxiv.org/abs/2612.24910</link>
@@ -28,14 +36,6 @@
       <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
       <author>Zhengyu Hu, Yunkai Ji, Kefeng Liu</author>
       <description>&lt;p&gt;&lt;b&gt;Zhengyu Hu, Yunkai Ji, Kefeng Liu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give a short proof of the good minimal model theorem over $\mathbb{C}$, combining OpenAI&amp;#x27;s nonvanishing argument with the Cao-P\u{a}un extension theorem for dlt pairs. A log canonical pair $(X,B)$ with an $\mathbb{R}$-boundary, projective over a quasi-projective variety $Z$, has a good minimal model over $Z$ if $K_X+B$ is pseudo-effective over $Z$. For smooth projective varieties $X$ with $K_X$ pseudo-effective, we deduce pluricanonical nonvanishing from the existence of good minimal models in lower dimensions. If $\kappa(X)=-\infty$, ordinary jets on a projective bundle over $X\times X$ give divisors on $X$ whose multiplicities exceed a volume bound.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.25116"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Real projective space is determined by the spectrum on forms of any one degree</title>
-      <link>https://arxiv.org/abs/2612.23989</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.23989</guid>
-      <pubDate>Wed, 16 Dec 2026 16:44:20 +0000</pubDate>
-      <author>Kefeng Liu, Hao Xu, Yanhui Zhi</author>
-      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Hao Xu, Yanhui Zhi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For each fixed $0\le p\le n$, we prove that the ordinary Hodge spectrum on $p$-forms determines the round real projective space $\mathbb{RP}^{n}$ among closed connected Riemannian manifolds. The competitor may be nonorientable. This paper continues the first two authors&amp;#x27; work on the spectral rigidity of $\mathbb{CP}^{n}$. A key difficulty in treating $\mathbb{RP}^{n}$ is that the identities relating curvature integrals to Chern classes on K\&amp;quot;ahler manifolds are unavailable in the general Riemannian setting.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.23989"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Positive sectional curvature on $S^6\times S^6$</title>
