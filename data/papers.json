@@ -10279,5 +10279,231 @@
   "seen": "2026-12-16T16:44:20.736622+00:00",
   "summary": "We give a short proof of the good minimal model theorem over $\\mathbb{C}$, combining OpenAI's nonvanishing argument with the Cao-P\\u{a}un extension theorem for dlt pairs. A log canonical pair $(X,B)$ with an $\\mathbb{R}$-boundary, projective over a quasi-projective variety $Z$, has a good minimal model over $Z$ if $K_X+B$ is pseudo-effective over $Z$. For smooth projective varieties $X$ with $K_X$ pseudo-effective, we deduce pluricanonical nonvanishing from the existence of good minimal models in lower dimensions. If $\\kappa(X)=-\\infty$, ordinary jets on a projective bundle over $X\\times X$ give divisors on $X$ whose multiplicities exceed a volume bound.",
   "title": "Log abundance via pluricanonical nonvanishing"
+ },
+ "2612.25496": {
+  "announce": "new",
+  "authors": [
+   "Bochao Kong"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "tautological relation"
+   ]
+  },
+  "id": "2612.25496",
+  "link": "https://arxiv.org/abs/2612.25496",
+  "matched": [
+   "tautological relation"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "Let $\\mathsf{Q}$ be the relation in the cohomological tautological ring $\\mathsf{RH}^*(\\overline{\\mathcal{M}}_{2,14})$ constructed in arXiv:2611.17536, which lies outside the space of 3-spin relations and is expected to be nonzero in Chow. We glue $\\mathsf{Q}$ to the pullback of $\\mathsf{Q}$ to $\\overline{\\mathcal{M}}_{2,15}$ to obtain a class $\\mathsf{QQ}$ of codimension 19 on $\\overline{\\mathcal{M}}_{4,27}$. We prove that $\\mathsf{QQ}$ is a cohomological relation which lies outside the space of 3-spin relations. Assuming the Bloch-Beilinson conjecture, we prove that $\\mathsf{QQ}$ is a relation in Chow, whether or not $\\mathsf{Q}$ is. We end with a discussion of the role of AI in this work and of the importance of new foundational infrastructure for the study of the moduli of curves.",
+  "title": "A candidate for a new tautological relation on $\\overline{\\mathcal{M}}_{4,27}$ in Chow"
+ },
+ "2612.25672": {
+  "announce": "new",
+  "authors": [
+   "Yue Di",
+   "Shanzhong Sun"
+  ],
+  "cats": [
+   "math-ph",
+   "math.GT",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.25672",
+  "link": "https://arxiv.org/abs/2612.25672",
+  "matched": [
+   "resurgence"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "The GPPV invariants for the Seifert manifolds associated with the Arnold 14 unimodal singularities are cumputed. We confirm their conjectural relation to WRT invariants. Their asymptotics and quantum modularity are also explored through resurgence theory.",
+  "title": "On the GPPV Invariants for Seifert Manifolds Associated with the Arnold 14 Unimodal Singularities"
+ },
+ "2612.25967": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Xiaolan Nie",
+   "Liangdi Zhang"
+  ],
+  "cats": [
+   "math.DG",
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.25967",
+  "link": "https://arxiv.org/abs/2612.25967",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "Let $\\mu$ be a harmonic Beltrami differential of unit Weil--Petersson norm on a hyperbolic surface of finite area $A$. The first two nonconstant coefficients of a weighted geodesic circle average give $\\operatorname{Var}(A|\\mu|^2)>1/7$ with respect to normalized area. This sharpens the classical Weil--Petersson holomorphic sectional curvature bound by a factor of $64/63$. For generically immersive families of pointed curves we obtain an intersection inequality for the first kappa class with a divisorial ramification term. In particular, every Kodaira fibration satisfies $c_1^2/c_2<3-1/64$.",
+  "title": "Geodesic circles and the curvature of the Weil--Petersson metric"
+ },
+ "2612.26118": {
+  "announce": "new",
+  "authors": [
+   "Simon Douaud",
+   "Jie Gu",
+   "Gengbei Guo"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "tau function"
+   ],
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.26118",
+  "link": "https://arxiv.org/abs/2612.26118",
+  "matched": [
+   "resurgence",
+   "tau function"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "We study the resurgence of the topological string free energy on seven gauge theories: the 4d $\\mathcal{N}=2$ $SU(2)$ supersymmetric gauge theories with $N_f=1,2,3$ fundamental hypermultiplets, the $\\mathcal{H}_0,\\mathcal{H}_1,\\mathcal{H}_2$ Argyres-Douglas theories, and the 5d $\\mathcal{N}=1$ $SU(2)$ pure SYM corresponding to local $\\mathbb{F}_0$. The dual topological partition functions of those theories are $\\tau$-functions of ordinary Painlev\\'e or $q$-Painlev\\'e equations. We use analytical and numerical tools to test the conjecture that the resurgence structure of topological string is controlled by the spectrum of BPS states. We compare Borel singularities with normalized central charges and Stokes constants with Donaldson--Thomas invariants computed using spectral networks and wall crossing. We discuss how this resurgence structure naturally arises in the context of isomonodromic system and the Painlev\\'e/Gauge theory correspondence. In addition, we compare the Nekrasov partition function with a certain Borel re-summation of the perturbative free energy, and in the 4d case we conjecture that the two should be equal.",
+  "title": "Resurgence of topological string, 4d/5d gauge theories and $\\tau$-functions"
+ },
+ "2612.26845": {
+  "announce": "new",
+  "authors": [
+   "Alessio Cela",
+   "Aitor Iribar L\\'opez"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Alessio Cela"
+   ]
+  },
+  "id": "2612.26845",
+  "link": "https://arxiv.org/abs/2612.26845",
+  "matched": [
+   "Alessio Cela"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "We develop operational bivariant Chow theories for morphisms of algebraic stacks locally of finite type over a field, under the assumption that the relative diagonal has affine geometric fibres. Using Kresch's Chow groups, we construct the basic bivariant operations, orientations associated with relative perfect obstruction theories, and Poincar\\'e duality for smooth targets stratified by global quotients. We compare four bivariant Chow theories, whose test morphisms are, respectively, arbitrary morphisms from stacks stratified by global quotients, representable morphisms from such stacks, morphisms from algebraic spaces, and morphisms from schemes. We show that the first two theories and the last two theories coincide. When the target can be covered by projective morphisms from a global quotient, all four theories coincide. This includes quotient stacks, or moduli stacks of vector bundles on prestable curves.",
+  "title": "Bivariant Chow groups of algebraic stacks"
+ },
+ "2612.27025": {
+  "announce": "new",
+  "authors": [
+   "Yassine Ait Mohamed"
+  ],
+  "cats": [
+   "math.SG",
+   "math.AG",
+   "math.RT"
+  ],
+  "feeds": {
+   "topics": [
+    "star product"
+   ]
+  },
+  "id": "2612.27025",
+  "link": "https://arxiv.org/abs/2612.27025",
+  "matched": [
+   "star product"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "We introduce decorated quiver varieties as holomorphic Poisson manifolds obtained by reducing stable representations of doubled quivers along invariant embedded complex submanifolds, and describe their underlying real Poisson structures via reduction along $1$-shifted coisotropics. We determine the monodromy groups of all decorated quiver varieties in terms of coadjoint stabilizers and the boundary maps of principal bundles over their symplectic leaves, and exhibit a non-integrable decorated quiver variety of type $D_4$ arising from a determinantal decoration. For affine families of central levels, we express the monodromy groups through tautological Chern classes and show that integrability is equivalent to their pointwise discreteness, a condition that is not sufficient for general Poisson manifolds. In particular, the universal Poisson deformation of the minimal resolution of a Kleinian singularity is integrable, although its restriction to a line of levels is integrable only under an arithmetic condition on the line. Varying the line gives a smooth algebraic family of holomorphic Poisson manifolds whose set of integrable parameters is not constructible. We also construct regular Poisson structures on the spaces of closures of the characteristic leaves of the coisotropic constraints and show that their integrability is equivalent to that of the reduced families when the latter are locally trivial fibrations over convex bases. Finally, reducing by the centre of the projective gauge group yields shifted presentations with vanishing Lie algebroid cohomology in degrees one and two, from which we construct formal star products on the underlying real Poisson manifolds.",
+  "title": "Integrability and quantization of decorated quiver varieties"
+ },
+ "2612.27066": {
+  "announce": "new",
+  "authors": [
+   "Fei Han",
+   "Ruizhi Huang",
+   "Kefeng Liu",
+   "Xueyuan Wan"
+  ],
+  "cats": [
+   "math.DG",
+   "math.AT",
+   "math.GT"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.27066",
+  "link": "https://arxiv.org/abs/2612.27066",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "We prove the Farrell-Zdravkovska-Yau conjecture that every closed almost flat manifold of positive dimension bounds a compact smooth manifold.",
+  "title": "Almost flat manifolds bound"
+ },
+ "2612.27129": {
+  "announce": "new",
+  "authors": [
+   "Yuma Mizuno"
+  ],
+  "cats": [
+   "math.AG",
+   "math.CV",
+   "math.NT"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.27129",
+  "link": "https://arxiv.org/abs/2612.27129",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "We consider a $q$-Painlev\\'e surface (a rational surface $Y$ with a nef anticanonical nodal cycle $D$ satisfying $D^2=0$). We show that the genus-$0$ log Gromov--Witten generating series and the structure constants of the theta basis of the mirror algebra converge absolutely for every character $\\chi:\\operatorname{Pic}(Y)\\to\\mathbb{C}^\\times$ satisfying $0<|\\chi(D)|<1$. From this mirror algebra we construct a flat projective family with a smooth elliptic curve as boundary. After a suitable normalization, these series admit completions satisfying holomorphic anomaly equations and Jacobi transformation laws, and are weak mixed mock Jacobi forms.",
+  "title": "Mirrors of $q$-Painlev\\'e surfaces and mock modularity"
+ },
+ "2612.27183": {
+  "announce": "cross",
+  "authors": [
+   "Ilmar Gahramanov",
+   "Ali Pazarci"
+  ],
+  "cats": [
+   "math-ph",
+   "hep-th",
+   "math.MP",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.27183",
+  "link": "https://arxiv.org/abs/2612.27183",
+  "matched": [
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-17T12:26:52.695383+00:00",
+  "summary": "The nonlinear Schr\\\"odinger equation has one local and three nonlocal reductions. We show that all four come from one complexified string sigma model on $\\mathbb R_t\\times S^3$. It has a $\\mathbb Z_2^4$ symmetry generated by worldsheet reflections, complex conjugation and transposition. At large spin, four fixed sets give the four reductions of the AKNS hierarchy, and the third string flow gives the Korteweg-de Vries and the local and nonlocal modified Korteweg-de Vries equations. After the Pohlmeyer reduction eight fixed sets give eight reductions of the complex sine-Gordon equation, and several appear to be new.",
+  "title": "Nonlocal integrable equations from string worldsheet symmetries"
  }
 }

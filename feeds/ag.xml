@@ -4,7 +4,31 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 16 Dec 2026 23:46:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:27:17 +0000</lastBuildDate>
+    <item>
+      <title>Bivariant Chow groups of algebraic stacks</title>
+      <link>https://arxiv.org/abs/2612.26845</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.26845</guid>
+      <pubDate>Thu, 17 Dec 2026 12:26:52 +0000</pubDate>
+      <author>Alessio Cela, Aitor Iribar L\'opez</author>
+      <description>&lt;p&gt;&lt;b&gt;Alessio Cela, Aitor Iribar L\&amp;#x27;opez&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Alessio Cela · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop operational bivariant Chow theories for morphisms of algebraic stacks locally of finite type over a field, under the assumption that the relative diagonal has affine geometric fibres. Using Kresch&amp;#x27;s Chow groups, we construct the basic bivariant operations, orientations associated with relative perfect obstruction theories, and Poincar\&amp;#x27;e duality for smooth targets stratified by global quotients. We compare four bivariant Chow theories, whose test morphisms are, respectively, arbitrary morphisms from stacks stratified by global quotients, representable morphisms from such stacks, morphisms from algebraic spaces, and morphisms from schemes. We show that the first two theories and the last two theories coincide. When the target can be covered by projective morphisms from a global quotient, all four theories coincide. This includes quotient stacks, or moduli stacks of vector bundles on prestable curves.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.26845"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Geodesic circles and the curvature of the Weil--Petersson metric</title>
+      <link>https://arxiv.org/abs/2612.25967</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25967</guid>
+      <pubDate>Thu, 17 Dec 2026 12:26:52 +0000</pubDate>
+      <author>Kefeng Liu, Xiaolan Nie, Liangdi Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Xiaolan Nie, Liangdi Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG, math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $\mu$ be a harmonic Beltrami differential of unit Weil--Petersson norm on a hyperbolic surface of finite area $A$. The first two nonconstant coefficients of a weighted geodesic circle average give $\operatorname{Var}(A|\mu|^2)&amp;gt;1/7$ with respect to normalized area. This sharpens the classical Weil--Petersson holomorphic sectional curvature bound by a factor of $64/63$. For generically immersive families of pointed curves we obtain an intersection inequality for the first kappa class with a divisorial ramification term. In particular, every Kodaira fibration satisfies $c_1^2/c_2&amp;lt;3-1/64$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.25967"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Almost flat manifolds bound</title>
+      <link>https://arxiv.org/abs/2612.27066</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.27066</guid>
+      <pubDate>Thu, 17 Dec 2026 12:26:52 +0000</pubDate>
+      <author>Fei Han, Ruizhi Huang, Kefeng Liu, Xueyuan Wan</author>
+      <description>&lt;p&gt;&lt;b&gt;Fei Han, Ruizhi Huang, Kefeng Liu, Xueyuan Wan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG, math.AT, math.GT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove the Farrell-Zdravkovska-Yau conjecture that every closed almost flat manifold of positive dimension bounds a compact smooth manifold.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.27066"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Real projective space is determined by the spectrum on forms of any one degree</title>
       <link>https://arxiv.org/abs/2612.23989</link>
