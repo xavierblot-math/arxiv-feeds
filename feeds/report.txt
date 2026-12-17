@@ -1,20 +1,9 @@
-Last run: 2026-12-17 12:26 UTC
+Last run: 2026-12-17 21:48 UTC
 Announcements downloaded: 313 (0 category feeds failed)
-New papers stored this run: 9
+New papers stored this run: 0
 
 ag             |   80 items |   3 new this run
 amplituhedron  |    7 items |   0 new this run
 broad          |  134 items |   3 new this run
 mathphys       |   34 items |   0 new this run
 topics         |  200 items |   4 new this run
-
-Matched this run:
-  tautological relation                    | A candidate for a new tautological relation on $\overline{\mathcal{M}}
-  Alessio Cela                             | Bivariant Chow groups of algebraic stacks
-  Gromov-Witten                            | Mirrors of $q$-Painlev\'e surfaces and mock modularity
-  Kefeng Liu                               | Geodesic circles and the curvature of the Weil--Petersson metric
-  star product                             | Integrability and quantization of decorated quiver varieties
-  resurgence                               | On the GPPV Invariants for Seifert Manifolds Associated with the Arnol
-  Korteweg-de Vries                        | Nonlocal integrable equations from string worldsheet symmetries
-  resurgence, tau function                 | Resurgence of topological string, 4d/5d gauge theories and $\tau$-func
-  Kefeng Liu                               | Almost flat manifolds bound
