@@ -4,7 +4,7 @@
     <title>arXiv – Mathematical Physics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Fri, 18 Dec 2026 12:01:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:38:22 +0000</lastBuildDate>
     <item>
       <title>The Nochka-Cartan theorem for divisors on projective varieties</title>
       <link>https://arxiv.org/abs/2612.27923</link>
@@ -14,20 +14,20 @@
       <description>&lt;p&gt;&lt;b&gt;Min Ru, Zhe Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Zhe Wang · math.CV, math.AG, math.NT · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;It has been a long-standing open problem to establish the Nochka-Cartan type Second Main Theorem for algebraically nondegenerate holomorphic curves in projective varieties intersecting ample divisors in $m$-subgeneral position. This paper gives an affirmative answer with the sharp bound $2m-n+1$, where $n$ is the dimension of the variety. The corresponding arithmetic inequality is also obtained. The proof uses monomial filtrations, a rank estimate for increments of Hilbert weights, and a convexity argument.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.27923"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>A birational approach to the Second Main Theorem</title>
-      <link>https://arxiv.org/abs/2612.29240</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.29240</guid>
-      <pubDate>Fri, 18 Dec 2026 12:01:27 +0000</pubDate>
-      <author>Min Ru, Zhe Wang</author>
-      <description>&lt;p&gt;&lt;b&gt;Min Ru, Zhe Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Zhe Wang · math.CV, math.AG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;This paper develops a systematic rank-excess approach to the Second Main Theorem for hypersurfaces in subgeneral position, building on the birational Nevanlinna theory of Ru and Vojta. The approach decomposes the sum of the hypersurface divisors into rank and excess Cartier b-divisors. The rank part is controlled by Ru&amp;#x27;s method, while critical partial flags provide an exact description of the excess. For hyperplanes, this framework yields a new and simpler proof of Nochka&amp;#x27;s theorem without using Nochka weights. With a suitable modification, the method also establishes a Second Main Theorem for hypersurfaces with the bound $\frac{3}{2}(2N-n+1)-\frac{1}{2}-\frac{4(N-n)}{n+2}$ when $n$ is even and $\frac{3}{2}(2N-n+1)-1-\frac{2(N-n)}{n+1}$ when $n$ is odd, which improves the Heier-Levin bound $\frac{3}{2}(2N-n+1)$. Going further, we develop a more refined approach that combines carefully constructed filtration-adapted bases with codimension-two Samuel intersection theory. This yields the sharp bound $(2N-n+1)$ in dimensions at most four, together with an explicit bound in higher dimensions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.29240"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Hamiltonian operators of the first and higher orders: compatibility and reciprocal invariance</title>
       <link>https://arxiv.org/abs/2612.29030</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.29030</guid>
       <pubDate>Fri, 18 Dec 2026 12:01:27 +0000</pubDate>
       <author>Paolo Lorenzoni, Stanislav Opanasenko, Raffaele Vitolo</author>
       <description>&lt;p&gt;&lt;b&gt;Paolo Lorenzoni, Stanislav Opanasenko, Raffaele Vitolo&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Paolo Lorenzoni · nlin.SI, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the compatibility of a first-order Hamiltonian operator of Ferapontov type with a homogeneous Hamiltonian operator of order two or three in Doyle--Pot\&amp;quot;emin form. We first prove that the variational Schouten bracket of weakly nonlocal bivectors transforms as a trivector under Miura-reciprocal transformations, and we show that a reciprocal transformation maps an operator of Ferapontov type into an operator of the same type when its density is conserved by the flows of the tails. As a consequence, compatible pairs are preserved by projective reciprocal transformations, which motivates the study of the problem in projectively invariant terms. In the second-order case we derive the compatibility conditions and a structure formula for the metric; in the third-order case we show that one of the known conditions is redundant and another is independent. Finally, we interpret the conditions in terms of projective geometry, prove that all the geometric data are mapped into data of the same nature by projective reciprocal transformations, and compare the two cases.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.29030"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A birational approach to the Second Main Theorem</title>
+      <link>https://arxiv.org/abs/2612.29240</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29240</guid>
+      <pubDate>Fri, 18 Dec 2026 12:01:27 +0000</pubDate>
+      <author>Min Ru, Zhe Wang</author>
+      <description>&lt;p&gt;&lt;b&gt;Min Ru, Zhe Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Zhe Wang · math.CV, math.AG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;This paper develops a systematic rank-excess approach to the Second Main Theorem for hypersurfaces in subgeneral position, building on the birational Nevanlinna theory of Ru and Vojta. The approach decomposes the sum of the hypersurface divisors into rank and excess Cartier b-divisors. The rank part is controlled by Ru&amp;#x27;s method, while critical partial flags provide an exact description of the excess. For hyperplanes, this framework yields a new and simpler proof of Nochka&amp;#x27;s theorem without using Nochka weights. With a suitable modification, the method also establishes a Second Main Theorem for hypersurfaces with the bound $\frac{3}{2}(2N-n+1)-\frac{1}{2}-\frac{4(N-n)}{n+2}$ when $n$ is even and $\frac{3}{2}(2N-n+1)-1-\frac{2(N-n)}{n+1}$ when $n$ is odd, which improves the Heier-Levin bound $\frac{3}{2}(2N-n+1)$. Going further, we develop a more refined approach that combines carefully constructed filtration-adapted bases with codimension-two Samuel intersection theory. This yields the sharp bound $(2N-n+1)$ in dimensions at most four, together with an explicit bound in higher dimensions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.29240"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Screening operators and Lie algebra symmetry of q-characters</title>
