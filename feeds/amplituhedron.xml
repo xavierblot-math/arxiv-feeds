@@ -4,7 +4,15 @@
     <title>arXiv – Amplituhedron</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:48:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:01:52 +0000</lastBuildDate>
+    <item>
+      <title>Spectral discriminants and webs</title>
+      <link>https://arxiv.org/abs/2612.29423</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29423</guid>
+      <pubDate>Fri, 18 Dec 2026 12:01:27 +0000</pubDate>
+      <author>Thomas Lam, Jian-Rong Li, Francesca Zaffalon</author>
+      <description>&lt;p&gt;&lt;b&gt;Thomas Lam, Jian-Rong Li, Francesca Zaffalon&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Thomas Lam · math.AG, math.CO, math.RT · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study Chow--Lam forms and Hurwitz--Lam forms of positroid varieties. Our results give universal formulae for boundary hypersurfaces of positroid tiles, a problem at the heart of the study of the amplituhedron. We express our formulae in terms of SL(m)-web invariants, and use the connection between webs and the dual canonical basis to resolve cases of a conjecture of one of us. Our main tool is a variant of the graph Laplacian whose kernel encodes vector-relation configurations.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.29423"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A combinatorial rule for Schubert multiplication</title>
       <link>https://arxiv.org/abs/2612.22673</link>

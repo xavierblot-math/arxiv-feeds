@@ -4,7 +4,23 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:48:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:01:52 +0000</lastBuildDate>
+    <item>
+      <title>Toda Lattices and Isomonodromic Tau-Functions Associated with CUE Joint Moments</title>
+      <link>https://arxiv.org/abs/2612.28709</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.28709</guid>
+      <pubDate>Fri, 18 Dec 2026 12:01:27 +0000</pubDate>
+      <author>Dan Dai, Han-Han Sheng, Fei Wei</author>
+      <description>&lt;p&gt;&lt;b&gt;Dan Dai, Han-Han Sheng, Fei Wei&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · math-ph, math.CA, math.MP, math.NT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We establish a Toda lattice equation for a family of Painlev\&amp;#x27;e III$&amp;#x27;$ tau-functions associated with joint moments of characteristic polynomials and their first derivatives in the circular unitary ensemble (CUE). The equation holds along every forward orbit of the unit shift in the real moment parameter $s$, throughout the admissible range $s&amp;gt;-1/2$. Our proof proceeds directly from the limiting Riemann--Hilbert problem introduced by Bothner and Wei. We further establish an explicit relationship between the tau-functions associated with the $x$-deformation of the same Riemann--Hilbert problem and the Bertola--Mo isomonodromic tau-functions. For nonnegative integer values of $s$, the Toda recursion, together with the explicit initial tau-functions at $s=0$ and $s=1$, recovers the known Bessel determinant representation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.28709"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Divergence of the Witten-Kontsevich generating series via the DVV equation</title>
+      <link>https://arxiv.org/abs/2612.28860</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.28860</guid>
+      <pubDate>Fri, 18 Dec 2026 12:01:27 +0000</pubDate>
+      <author>Andrei Dmitrenko</author>
+      <description>&lt;p&gt;&lt;b&gt;Andrei Dmitrenko&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV · math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the convergence of the Witten--Kontsevich generating series $F(t_0, t_1, \ldots)$ of intersection numbers of $\psi$-classes on the compactified moduli spaces $\overline{\mathcal{M}}_{g, n}$. After setting all but finitely many variables to zero, the resulting series converges in a neighborhood of the origin if and only if the remaining variables belong to $\{t_0, t_1\}$. This result follows from a stronger theorem of Guo, Yang, and Zagier (arXiv:2603.15233). Here we give a short direct proof via the DVV equation and obtain an explicit lower bound for the relevant intersection numbers. A related divergence result for the corresponding formal solution of the KdV hierarchy was obtained by Domrin and Domrina (2008) using a different method.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.28860"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Resurgence of topological string, 4d/5d gauge theories and $\tau$-functions</title>
       <link>https://arxiv.org/abs/2612.26118</link>

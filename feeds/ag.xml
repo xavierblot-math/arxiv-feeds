@@ -4,7 +4,15 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:48:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:01:52 +0000</lastBuildDate>
+    <item>
+      <title>The rational cohomology of A_4 and A_5</title>
+      <link>https://arxiv.org/abs/2612.28902</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.28902</guid>
+      <pubDate>Fri, 18 Dec 2026 12:01:27 +0000</pubDate>
+      <author>Caleb Ji, Sam Payne</author>
+      <description>&lt;p&gt;&lt;b&gt;Caleb Ji, Sam Payne&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Sam Payne · math.AG, math.NT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We compute the rational cohomology of the moduli space A_g of principally polarized abelian varieties of dimension g, for g = 4 and g = 5, together with its mixed Hodge structure. In particular, we show that the odd cohomology of A_4 vanishes, H^{15}(A_5) is the only nonvanishing odd cohomology group of A_5, and zeta(5) is a period of a Tate twist of H^{20}(A_5). We use a theorem of Franke relating the cohomology of A_g to automorphic forms, a classification theorem of Chenevier and Lannes for cuspidal algebraic automorphic representations of conductor 1 and low motivic weight, and a transfer theorem of Cai, Friedberg, and Kaplan.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.28902"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Geodesic circles and the curvature of the Weil--Petersson metric</title>
       <link>https://arxiv.org/abs/2612.25967</link>

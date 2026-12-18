@@ -1,9 +1,29 @@
-Last run: 2026-12-17 21:48 UTC
-Announcements downloaded: 313 (0 category feeds failed)
-New papers stored this run: 0
+Last run: 2026-12-18 12:01 UTC
+Announcements downloaded: 385 (0 category feeds failed)
+New papers stored this run: 18
 
-ag             |   80 items |   3 new this run
-amplituhedron  |    7 items |   0 new this run
-broad          |  134 items |   3 new this run
-mathphys       |   34 items |   0 new this run
-topics         |  200 items |   4 new this run
+ag             |   81 items |   1 new this run
+amplituhedron  |    8 items |   1 new this run
+broad          |  136 items |   2 new this run
+mathphys       |   38 items |   4 new this run
+topics         |  211 items |  11 new this run
+
+Matched this run:
+  Frobenius manifold, topological recursion | Open higher genera of rational Hurwitz-Frobenius manifold I: construct
+  Sam Payne                                | The rational cohomology of A_4 and A_5
+  Thomas Lam                               | Spectral discriminants and webs
+  Zhe Wang                                 | The Nochka-Cartan theorem for divisors on projective varieties
+  Zhe Wang                                 | A birational approach to the Second Main Theorem
+  tau function                             | Toda Lattices and Isomonodromic Tau-Functions Associated with CUE Join
+  KdV, KdV hierarchy, Witten-Kontsevich    | Divergence of the Witten-Kontsevich generating series via the DVV equa
+  r-spin                                   | Superselection sectors and covariance in curved spacetimes
+  Paolo Lorenzoni                          | Hamiltonian operators of the first and higher orders: compatibility an
+  Edward Frenkel                           | Screening operators and Lie algebra symmetry of q-characters
+  r-spin                                   | Shiftification, vertex operators, and spin charge for spin Hall--Littl
+  r-spin                                   | Emergent Spacetime from Bilocal Fields in AdS$_3$ and dS$_3$
+  r-spin                                   | Emergent Spacetime from Bilocal Fields beyond the Vacuum
+  r-spin                                   | All-n BCJ Relations for AdS Correlators
+  r-spin                                   | Radiative Losses of Spinning Bodies at Fourth Post-Minkowskian Order
+  r-spin                                   | Self-Dual Higher-Spin Holography on Squashed Spheres
+  r-spin                                   | Dark matter self-interactions from quantum forces
+  r-spin                                   | Chaos bound restoration and near-Nariai saturation for spinning partic
