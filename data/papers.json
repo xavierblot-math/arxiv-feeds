@@ -10966,5 +10966,102 @@
   "seen": "2026-12-18T12:01:27.399047+00:00",
   "summary": "We study Chow--Lam forms and Hurwitz--Lam forms of positroid varieties. Our results give universal formulae for boundary hypersurfaces of positroid tiles, a problem at the heart of the study of the amplituhedron. We express our formulae in terms of SL(m)-web invariants, and use the connection between webs and the dual canonical basis to resolve cases of a conjecture of one of us. Our main tool is a variant of the graph Laplacian whose kernel encodes vector-relation configurations.",
   "title": "Spectral discriminants and webs"
+ },
+ "2612.30040": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Siyi Wang",
+   "Hao Xu"
+  ],
+  "cats": [
+   "math.DG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.30040",
+  "link": "https://arxiv.org/abs/2612.30040",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-21T14:21:04.226379+00:00",
+  "summary": "We construct real analytic metrics of strongly positive curvature on the Cayley plane $\\mathbb{C}\\mathrm{aP}^{2}=F_4/\\operatorname{Spin}(9)$. This answers a question of Bettiol and Mendes.",
+  "title": "Strongly positive curvature on the Cayley plane"
+ },
+ "2612.30596": {
+  "announce": "new",
+  "authors": [
+   "Ming Lu",
+   "Zhuoyi Zhao",
+   "Xujie Zhou"
+  ],
+  "cats": [
+   "math.QA",
+   "math.RT"
+  ],
+  "feeds": {
+   "topics": [
+    "star product"
+   ]
+  },
+  "id": "2612.30596",
+  "link": "https://arxiv.org/abs/2612.30596",
+  "matched": [
+   "star product"
+  ],
+  "seen": "2026-12-21T14:21:04.226379+00:00",
+  "summary": "We establish the invariance of the dual canonical bases of universal iquantum groups of finite type under braid group symmetries. By relating the iHopf algebra realization of universal iquantum groups to the star product construction of Kolb and Yakimov, we derive explicit formulas for the relative braid group symmetries on iHopf algebras. We then construct dual PBW bases for universal iquantum groups and establish their transformation formulas under relative braid group symmetries. Together with a characterization of the dual canonical bases in terms of dual PBW bases, these formulas yield the invariance of the dual canonical bases under the braid group symmetries associated with both black and white nodes of the Satake diagrams.",
+  "title": "Dual canonical bases of iquantum groups II: braid group symmetries"
+ },
+ "2612.30912": {
+  "announce": "new",
+  "authors": [
+   "Haniya Azam",
+   "Catherine Cannizzo",
+   "Heather Lee",
+   "Chiu-Chu Melissa Liu"
+  ],
+  "cats": [
+   "math.SG",
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Melissa Liu"
+   ]
+  },
+  "id": "2612.30912",
+  "link": "https://arxiv.org/abs/2612.30912",
+  "matched": [
+   "Melissa Liu"
+  ],
+  "seen": "2026-12-21T14:21:04.226379+00:00",
+  "summary": "We prove a homological mirror symmetry result with the complex side being a theta divisor $\\Theta_\\tau$ in a principally polarized abelian variety $V_\\tau$ of complex dimension $g$. The symplectic side is a locally toric noncompact Calabi-Yau manifold of complex dimension $g+1$, together with a complex valued function on it that is a symplectic fibration away from a singular fiber. Our result is for any dimension $g\\geq 2$ and any generic $\\tau$ in the Siegel upper half space.",
+  "title": "Homological mirror symmetry for theta divisors"
+ },
+ "2612.31338": {
+  "announce": "new",
+  "authors": [
+   "Semon Rezchikov"
+  ],
+  "cats": [
+   "math.SG"
+  ],
+  "feeds": {
+   "topics": [
+    "Givental"
+   ]
+  },
+  "id": "2612.31338",
+  "link": "https://arxiv.org/abs/2612.31338",
+  "matched": [
+   "Givental"
+  ],
+  "seen": "2026-12-21T14:21:04.226379+00:00",
+  "summary": "We prove Lee's conjecture on the $p$-curvature of the small quantum connection in the setting of semipositive symplectic manifolds. The innovation is to give a new definition of the quantum differential equation in terms of an $S^1$-equivariant line bundle on the moduli space of holomorphic spheres, implementing an idea of Givental.",
+  "title": "The p-curvature of the quantum connection"
  }
 }

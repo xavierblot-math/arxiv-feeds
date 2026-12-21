@@ -1,9 +1,15 @@
-Last run: 2026-12-20 21:08 UTC
-Announcements downloaded: 0 (0 category feeds failed)
-New papers stored this run: 0
+Last run: 2026-12-21 14:21 UTC
+Announcements downloaded: 292 (0 category feeds failed)
+New papers stored this run: 4
 
-ag             |   81 items |   0 new this run
+ag             |   83 items |   2 new this run
 amplituhedron  |    8 items |   0 new this run
 broad          |  136 items |   0 new this run
 mathphys       |   38 items |   0 new this run
-topics         |  211 items |   0 new this run
+topics         |  213 items |   2 new this run
+
+Matched this run:
+  Melissa Liu                              | Homological mirror symmetry for theta divisors
+  star product                             | Dual canonical bases of iquantum groups II: braid group symmetries
+  Givental                                 | The p-curvature of the quantum connection
+  Kefeng Liu                               | Strongly positive curvature on the Cayley plane
