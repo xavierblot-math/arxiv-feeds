@@ -4,15 +4,7 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Mon, 21 Dec 2026 14:21:28 +0000</lastBuildDate>
-    <item>
-      <title>Homological mirror symmetry for theta divisors</title>
-      <link>https://arxiv.org/abs/2612.30912</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.30912</guid>
-      <pubDate>Mon, 21 Dec 2026 14:21:04 +0000</pubDate>
-      <author>Haniya Azam, Catherine Cannizzo, Heather Lee, Chiu-Chu Melissa Liu</author>
-      <description>&lt;p&gt;&lt;b&gt;Haniya Azam, Catherine Cannizzo, Heather Lee, Chiu-Chu Melissa Liu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Melissa Liu · math.SG, math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove a homological mirror symmetry result with the complex side being a theta divisor $\Theta_\tau$ in a principally polarized abelian variety $V_\tau$ of complex dimension $g$. The symplectic side is a locally toric noncompact Calabi-Yau manifold of complex dimension $g+1$, together with a complex valued function on it that is a symplectic fibration away from a singular fiber. Our result is for any dimension $g\geq 2$ and any generic $\tau$ in the Siegel upper half space.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.30912"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 00:05:51 +0000</lastBuildDate>
     <item>
       <title>Strongly positive curvature on the Cayley plane</title>
       <link>https://arxiv.org/abs/2612.30040</link>
@@ -20,6 +12,14 @@
       <pubDate>Mon, 21 Dec 2026 14:21:04 +0000</pubDate>
       <author>Kefeng Liu, Siyi Wang, Hao Xu</author>
       <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Siyi Wang, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct real analytic metrics of strongly positive curvature on the Cayley plane $\mathbb{C}\mathrm{aP}^{2}=F_4/\operatorname{Spin}(9)$. This answers a question of Bettiol and Mendes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.30040"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Homological mirror symmetry for theta divisors</title>
+      <link>https://arxiv.org/abs/2612.30912</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.30912</guid>
+      <pubDate>Mon, 21 Dec 2026 14:21:04 +0000</pubDate>
+      <author>Haniya Azam, Catherine Cannizzo, Heather Lee, Chiu-Chu Melissa Liu</author>
+      <description>&lt;p&gt;&lt;b&gt;Haniya Azam, Catherine Cannizzo, Heather Lee, Chiu-Chu Melissa Liu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Melissa Liu · math.SG, math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove a homological mirror symmetry result with the complex side being a theta divisor $\Theta_\tau$ in a principally polarized abelian variety $V_\tau$ of complex dimension $g$. The symplectic side is a locally toric noncompact Calabi-Yau manifold of complex dimension $g+1$, together with a complex valued function on it that is a symplectic fibration away from a singular fiber. Our result is for any dimension $g\geq 2$ and any generic $\tau$ in the Siegel upper half space.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.30912"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The rational cohomology of A_4 and A_5</title>
