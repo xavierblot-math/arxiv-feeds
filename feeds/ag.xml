@@ -4,7 +4,23 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 22 Dec 2026 13:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:46:24 +0000</lastBuildDate>
+    <item>
+      <title>FOP invariants, symplectic rational connectedness and the order of the fundamental group</title>
+      <link>https://arxiv.org/abs/2612.31777</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31777</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Tian-Jun Li, Lauren Pusey-Nazzaro</author>
+      <description>&lt;p&gt;&lt;b&gt;Tian-Jun Li, Lauren Pusey-Nazzaro&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Jun Li · math.SG, math.AG, math.GT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Using integrality of the FOP invariants of Bai-Xu, we bound the order of $\pi_1(X)$ of a FOP rationally connected symplectic manifold $(X,\omega)$. Via the equivalence of genus zero GW invariants and FOP invariants on semipositive manifolds, we give explicit bounds for symplectic Fano hypersurfaces in $\CP^N$. In particular, we show that all degree 2 symplectic hypersurfaces are rationally connected and simply connected.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.31777"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Positive sectional curvature on $\mathbb{HP}^2\times\mathbb{HP}^2$</title>
+      <link>https://arxiv.org/abs/2612.32132</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.32132</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Kefeng Liu, Hao Xu, Yanhui Zhi</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Hao Xu, Yanhui Zhi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct metrics of strictly positive sectional curvature on the product of two quaternionic projective planes. Both coordinate projections are Riemannian submersions onto the same base. After rescaling, the base metric approaches the standard symmetric metric. The product has real dimension $16$, the largest known to us for a product of two closed manifolds of positive dimension admitting strictly positive sectional curvature.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.32132"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Riemann-Hilbert for linear q-difference equations</title>
       <link>https://arxiv.org/abs/2612.33045</link>
@@ -20,6 +36,14 @@
       <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
       <author>Pierrick Bousseau, Tom Bridgeland, Luca Giovenzana</author>
       <description>&lt;p&gt;&lt;b&gt;Pierrick Bousseau, Tom Bridgeland, Luca Giovenzana&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Pierrick Bousseau, Tom Bridgeland · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections. They also parameterise what we call boomerangs: filtrations of the zero object in $D^b\mathrm{Coh}(C)$ with semistable factors of ascending phase. Our main result relates moduli spaces of boomerangs with certain fixed numerical types to complements of embeddings of $C$ as an anti-canonical divisor in a del Pezzo surface.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.33046"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Positive sectional curvature on $S^4\times\mathbb{CP}^3$</title>
+      <link>https://arxiv.org/abs/2612.33113</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33113</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Kefeng Liu, Siyi Wang, Hao Xu</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Siyi Wang, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct a real analytic metric of strictly positive sectional curvature on $S^4\times\mathbb{CP}^3$ for which both coordinate projections are Riemannian submersions. The twistor map from the second factor to a four-sphere is also a Riemannian submersion. The same total space thus fibers over four-spheres with fibers $\mathbb{CP}^3$ and $S^4\times S^2$. To our knowledge, this is the first construction of positive sectional curvature on a product of two simply connected compact rank-one symmetric spaces of different types.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.33113"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>A curvature proof of Vojta's geometric height inequality</title>
@@ -60,30 +84,6 @@
       <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
       <author>Anders S. Buch, Pierre-Emmanuel Chaput, Leonardo C. Mihalcea, Nicolas Perrin</author>
       <description>&lt;p&gt;&lt;b&gt;Anders S. Buch, Pierre-Emmanuel Chaput, Leonardo C. Mihalcea, Nicolas Perrin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Nicolas Perrin · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove a positivity result for the structure constants in products of Schubert classes in the torus-equivariant quantum $K$-theory of a generalized flag manifold $G/P$. The proof uses a variant of the Kawamata--Viehweg vanishing theorem applied to a divisor on a resolution of a Gromov-Witten subvariety of the Kontsevich moduli space. This divisor is the sum of the boundary divisor that separates the third marked point from the other two marked points and the pullback of a hyperplane class via the third evaluation map. The key step is to show that the resulting divisor is big and nef and that the pair consisting of the ambient space and the support of the divisor is log canonical. By Kato&amp;#x27;s &amp;quot;quantum=affine&amp;quot; theorem, this result also implies a positivity theorem for the structure constants in the Pontryagin product of Schubert classes in the equivariant $K$-homology of the affine Grassmannian, proving a conjecture of Kumar.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.35179"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FOP invariants, symplectic rational connectedness and the order of the fundamental group</title>
-      <link>https://arxiv.org/abs/2612.31777</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.31777</guid>
-      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
-      <author>Tian-Jun Li, Lauren Pusey-Nazzaro</author>
-      <description>&lt;p&gt;&lt;b&gt;Tian-Jun Li, Lauren Pusey-Nazzaro&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Jun Li · math.SG, math.AG, math.GT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Using integrality of the FOP invariants of Bai-Xu, we bound the order of $\pi_1(X)$ of a FOP rationally connected symplectic manifold $(X,\omega)$. Via the equivalence of genus zero GW invariants and FOP invariants on semipositive manifolds, we give explicit bounds for symplectic Fano hypersurfaces in $\CP^N$. In particular, we show that all degree 2 symplectic hypersurfaces are rationally connected and simply connected.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.31777"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Positive sectional curvature on $\mathbb{HP}^2\times\mathbb{HP}^2$</title>
-      <link>https://arxiv.org/abs/2612.32132</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.32132</guid>
-      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
-      <author>Kefeng Liu, Hao Xu, Yanhui Zhi</author>
-      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Hao Xu, Yanhui Zhi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct metrics of strictly positive sectional curvature on the product of two quaternionic projective planes. Both coordinate projections are Riemannian submersions onto the same base. After rescaling, the base metric approaches the standard symmetric metric. The product has real dimension $16$, the largest known to us for a product of two closed manifolds of positive dimension admitting strictly positive sectional curvature.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.32132"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Positive sectional curvature on $S^4\times\mathbb{CP}^3$</title>
-      <link>https://arxiv.org/abs/2612.33113</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.33113</guid>
-      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
-      <author>Kefeng Liu, Siyi Wang, Hao Xu</author>
-      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Siyi Wang, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct a real analytic metric of strictly positive sectional curvature on $S^4\times\mathbb{CP}^3$ for which both coordinate projections are Riemannian submersions. The twistor map from the second factor to a four-sphere is also a Riemannian submersion. The same total space thus fibers over four-spheres with fibers $\mathbb{CP}^3$ and $S^4\times S^2$. To our knowledge, this is the first construction of positive sectional curvature on a product of two simply connected compact rank-one symmetric spaces of different types.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.33113"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Strongly positive curvature on the Cayley plane</title>

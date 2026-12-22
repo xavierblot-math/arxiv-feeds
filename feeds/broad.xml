@@ -4,7 +4,7 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 22 Dec 2026 13:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:46:24 +0000</lastBuildDate>
     <item>
       <title>Positivity in equivariant quantum $K$-theory of $G/P$</title>
       <link>https://arxiv.org/abs/2612.35179</link>
@@ -14,20 +14,20 @@
       <description>&lt;p&gt;&lt;b&gt;Anders S. Buch, Pierre-Emmanuel Chaput, Leonardo C. Mihalcea, Nicolas Perrin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove a positivity result for the structure constants in products of Schubert classes in the torus-equivariant quantum $K$-theory of a generalized flag manifold $G/P$. The proof uses a variant of the Kawamata--Viehweg vanishing theorem applied to a divisor on a resolution of a Gromov-Witten subvariety of the Kontsevich moduli space. This divisor is the sum of the boundary divisor that separates the third marked point from the other two marked points and the pullback of a hyperplane class via the third evaluation map. The key step is to show that the resulting divisor is big and nef and that the pair consisting of the ambient space and the support of the divisor is log canonical. By Kato&amp;#x27;s &amp;quot;quantum=affine&amp;quot; theorem, this result also implies a positivity theorem for the structure constants in the Pontryagin product of Schubert classes in the equivariant $K$-homology of the affine Grassmannian, proving a conjecture of Kumar.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.35179"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The all-genus LG/CY correspondence for Fermat hypersurfaces and diagonal quotients</title>
-      <link>https://arxiv.org/abs/2612.35375</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.35375</guid>
-      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
-      <author>Qian Chao, Huijun Fan</author>
-      <description>&lt;p&gt;&lt;b&gt;Qian Chao, Huijun Fan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We compare the Gromov--Witten and Fan--Jarvis--Ruan--Witten theories of weighted Fermat Calabi--Yau hypersurfaces for every diagonal symmetry group containing the grading element. The comparison includes primitive classes on twisted sectors. In mixed-spin-$P$ localization, two orbits meeting at a node of zero smoothing weight contribute a single two-point tensor. An incidence condition at a primitive marking gives two genus-zero relations that determine this tensor. Summing the resulting chains gives the factor $(1+4qr)^{-1/4}$ on each primitive leg, where $q,r$ record the two mixed degrees. We recover the broad spin tensors from gluings with narrow exterior markings. This yields an identity of ancestor classes on $\M_{g,n}$ in the stable range. After analytic continuation in one parameter, quantization identifies the descendant potentials coefficientwise up to a genus-one constant.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.35375"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Total action integral, Landen isogeny and the Widom corner for a family of elliptic Painlev\'e VI solutions</title>
       <link>https://arxiv.org/abs/2612.35359</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.35359</guid>
       <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
       <author>Ivan Dornic</author>
       <description>&lt;p&gt;&lt;b&gt;Ivan Dornic&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · math-ph, cond-mat.stat-mech, math.CA, math.MP, math.PR, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fredholm determinants of truncated Wiener--Hopf operators with hyperbolic symbols form a two-parameter family of tau functions of Painlev\&amp;#x27;e~VI. We show that their large-length connection data determine the finite part of the classical action along the entire Painlev\&amp;#x27;e trajectory. The parameter variations of the action localize at the endpoints, up to a single potential integral, which we evaluate in closed form as a product of Gamma functions. On the full line, two members of the family are linked by a quadratic identity: the squared Fourier transform of one kernel is the dilate of the other. Truncation breaks this identity for operators but preserves it for determinants, provided the length is changed according to the degree-two Landen isogeny $\tau(\log\cosh\frac L2)=\frac12\tau(L)$; the remaining compression factor is the integral of an explicit, modular-covariant elliptic action density. As the symbol acquires a double zero, the trajectory collides with a half-period. In this double scaling limit, which we call the Widom corner, the dynamics becomes autonomous, yet the connection constants persist and fix the origin of the autonomous quadrature. The determinants converge to the gap probabilities of a renewal process.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.35359"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The all-genus LG/CY correspondence for Fermat hypersurfaces and diagonal quotients</title>
+      <link>https://arxiv.org/abs/2612.35375</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.35375</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Qian Chao, Huijun Fan</author>
+      <description>&lt;p&gt;&lt;b&gt;Qian Chao, Huijun Fan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We compare the Gromov--Witten and Fan--Jarvis--Ruan--Witten theories of weighted Fermat Calabi--Yau hypersurfaces for every diagonal symmetry group containing the grading element. The comparison includes primitive classes on twisted sectors. In mixed-spin-$P$ localization, two orbits meeting at a node of zero smoothing weight contribute a single two-point tensor. An incidence condition at a primitive marking gives two genus-zero relations that determine this tensor. Summing the resulting chains gives the factor $(1+4qr)^{-1/4}$ on each primitive leg, where $q,r$ record the two mixed degrees. We recover the broad spin tensors from gluings with narrow exterior markings. This yields an identity of ancestor classes on $\M_{g,n}$ in the stable range. After analytic continuation in one parameter, quantization identifies the descendant potentials coefficientwise up to a genus-one constant.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.35375"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Toda Lattices and Isomonodromic Tau-Functions Associated with CUE Joint Moments</title>

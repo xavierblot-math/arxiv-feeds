@@ -1,31 +1,9 @@
-Last run: 2026-12-22 13:32 UTC
+Last run: 2026-12-22 22:45 UTC
 Announcements downloaded: 616 (0 category feeds failed)
-New papers stored this run: 20
+New papers stored this run: 0
 
 ag             |   93 items |  10 new this run
 amplituhedron  |    8 items |   0 new this run
 broad          |  139 items |   3 new this run
 mathphys       |   38 items |   0 new this run
 topics         |  221 items |   8 new this run
-
-Matched this run:
-  Givental                                 | A framework for quantum generalized cohomology Part I. The quantum pro
-  Tom Bridgeland                           | Riemann-Hilbert for linear q-difference equations
-  Pierrick Bousseau, Tom Bridgeland        | Boomerangs, elliptic curves and del Pezzo surfaces
-  Kefeng Liu                               | A curvature proof of Vojta's geometric height inequality
-  Kefeng Liu                               | Ramification of period maps and slope defects of marked fibrations
-  Maximilian Schimpf                       | Minimal categorical resolutions need not exist
-  Kefeng Liu                               | Lorentzian polynomiality and a local limit theorem for super intersect
-  Gromov-Witten, Nicolas Perrin            | Positivity in equivariant quantum $K$-theory of $G/P$
-  Gromov-Witten                            | The all-genus LG/CY correspondence for Fermat hypersurfaces and diagon
-  Jun Li                                   | FOP invariants, symplectic rational connectedness and the order of the
-  Givental                                 | The lens map for a point mass and quantum cohomology
-  r-spin                                   | Exact ground states and moment relaxations of a frustrated projective 
-  tau function                             | Total action integral, Landen isogeny and the Widom corner for a famil
-  r-spin                                   | Functional inequalities for spin systems via the Hubbard-Stratonovich 
-  r-spin                                   | Conformal manifolds of $\mathcal{N}=1$ orbifold theories - Part II: Sp
-  r-spin                                   | Higher-Spin Extensions of Higher-Form Symmetries: A Brane Perspective
-  r-spin                                   | Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick posit
-  r-spin                                   | Gauge-invariant off-shell actions for massive $4D,\mathcal N=2$ BPS hi
-  Kefeng Liu                               | Positive sectional curvature on $\mathbb{HP}^2\times\mathbb{HP}^2$
-  Kefeng Liu                               | Positive sectional curvature on $S^4\times\mathbb{CP}^3$
