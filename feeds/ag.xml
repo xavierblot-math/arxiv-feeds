@@ -4,7 +4,87 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 22 Dec 2026 00:05:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:33:07 +0000</lastBuildDate>
+    <item>
+      <title>Riemann-Hilbert for linear q-difference equations</title>
+      <link>https://arxiv.org/abs/2612.33045</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33045</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Tom Bridgeland, Marius van der Put</author>
+      <description>&lt;p&gt;&lt;b&gt;Tom Bridgeland, Marius van der Put&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Tom Bridgeland · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $q\in \mathbb{C}^*$ with $|q|&amp;lt;1$. We establish an analogue of the Riemann-Hilbert correspondence for linear $q$-difference equations on $\mathbb{C}^*$. Namely, we prove that the category of $q$-difference modules over $\mathbb{C}[z^{\pm 1}]$ is equivalent to the category of holomorphic vector bundles on the elliptic curve $\mathbb{C}^*/q^{\mathbb{Z}}$ equipped with two filtrations, whose factors are semistable bundles of strictly increasing slope. The two filtrations encode the behaviour of solutions near $z=0$ and $z=\infty$. The statement is due to Kontsevich and Soibelman; our proof relies on results of van der Put and Reversat and of Sauloy.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.33045"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Boomerangs, elliptic curves and del Pezzo surfaces</title>
+      <link>https://arxiv.org/abs/2612.33046</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33046</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Pierrick Bousseau, Tom Bridgeland, Luca Giovenzana</author>
+      <description>&lt;p&gt;&lt;b&gt;Pierrick Bousseau, Tom Bridgeland, Luca Giovenzana&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Pierrick Bousseau, Tom Bridgeland · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections. They also parameterise what we call boomerangs: filtrations of the zero object in $D^b\mathrm{Coh}(C)$ with semistable factors of ascending phase. Our main result relates moduli spaces of boomerangs with certain fixed numerical types to complements of embeddings of $C$ as an anti-canonical divisor in a del Pezzo surface.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.33046"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A curvature proof of Vojta's geometric height inequality</title>
+      <link>https://arxiv.org/abs/2612.33126</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33126</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Kefeng Liu, Liangdi Zhang, Shiming Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Liangdi Zhang, Shiming Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG, math.DG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give a curvature proof of Vojta&amp;#x27;s logarithmic $1+\eps$ height inequality for curves over complex function fields, with no bound on the degree of the point.For $0&amp;lt;\eps\le1$ the additive constant in the normalized inequality is $O(\eps^{-1})$. If $q$ denotes the sum of the discriminant and the truncated counting function, corrected for the zeros of the differential, this gives $h\le q+O(\sqrt{1+\max\{q,0\}})$.The correction is intrinsic to the horizontal curve on the given model. The estimates hold on normal projective models and are uniform in the weights of a fixed collection of divisors on a smooth model.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.33126"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ramification of period maps and slope defects of marked fibrations</title>
+      <link>https://arxiv.org/abs/2612.33129</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33129</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Kefeng Liu, Liangdi Zhang, Shiming Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Liangdi Zhang, Shiming Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG, math.DG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For a polarized variation of Hodge structure of weight one over a curve, we express the Arakelov defect as a ramification term and a curvature integral. The integral vanishes precisely when the lifted period map takes values in a diagonal disk in Siegel space.For semistable families of curves, we compute the slope defect for differentials with prescribed poles along marked sections.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.33129"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Minimal categorical resolutions need not exist</title>
+      <link>https://arxiv.org/abs/2612.34707</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.34707</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Xianyu Hu, Maximilian Schimpf</author>
+      <description>&lt;p&gt;&lt;b&gt;Xianyu Hu, Maximilian Schimpf&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Maximilian Schimpf · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct a normal projective Gorenstein fourfold with rational singularities that, despite having a geometric crepant resolution and an NCCR, admits no minimal categorical resolution in the sense of Kuznetsov and has two non-equivalent indecomposable strongly crepant resolutions. Moreover, we show that $\Spec(\bC)$ has no minimal categorical resolution in the sense of Bondal--Orlov.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.34707"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lorentzian polynomiality and a local limit theorem for super intersection numbers</title>
+      <link>https://arxiv.org/abs/2612.34947</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.34947</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Xuanyu Huang, Kefeng Liu, Hao Xu, Yanhui Zhi</author>
+      <description>&lt;p&gt;&lt;b&gt;Xuanyu Huang, Kefeng Liu, Hao Xu, Yanhui Zhi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG, math-ph, math.DG, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Hashemi~\cite{H} proved that the exponential generating polynomials for mixed intersections of $\psi$-, $\kappa$- and $\lambda$-classes on the moduli space of stable curves are Lorentzian, thereby settling the balancing conjecture of Liu and Xu. We generalize Hashemi&amp;#x27;s work to super intersection numbers and prove the corresponding balancing inequalities.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.34947"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Positivity in equivariant quantum $K$-theory of $G/P$</title>
+      <link>https://arxiv.org/abs/2612.35179</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.35179</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Anders S. Buch, Pierre-Emmanuel Chaput, Leonardo C. Mihalcea, Nicolas Perrin</author>
+      <description>&lt;p&gt;&lt;b&gt;Anders S. Buch, Pierre-Emmanuel Chaput, Leonardo C. Mihalcea, Nicolas Perrin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Nicolas Perrin · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove a positivity result for the structure constants in products of Schubert classes in the torus-equivariant quantum $K$-theory of a generalized flag manifold $G/P$. The proof uses a variant of the Kawamata--Viehweg vanishing theorem applied to a divisor on a resolution of a Gromov-Witten subvariety of the Kontsevich moduli space. This divisor is the sum of the boundary divisor that separates the third marked point from the other two marked points and the pullback of a hyperplane class via the third evaluation map. The key step is to show that the resulting divisor is big and nef and that the pair consisting of the ambient space and the support of the divisor is log canonical. By Kato&amp;#x27;s &amp;quot;quantum=affine&amp;quot; theorem, this result also implies a positivity theorem for the structure constants in the Pontryagin product of Schubert classes in the equivariant $K$-homology of the affine Grassmannian, proving a conjecture of Kumar.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.35179"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FOP invariants, symplectic rational connectedness and the order of the fundamental group</title>
+      <link>https://arxiv.org/abs/2612.31777</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31777</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Tian-Jun Li, Lauren Pusey-Nazzaro</author>
+      <description>&lt;p&gt;&lt;b&gt;Tian-Jun Li, Lauren Pusey-Nazzaro&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Jun Li · math.SG, math.AG, math.GT · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Using integrality of the FOP invariants of Bai-Xu, we bound the order of $\pi_1(X)$ of a FOP rationally connected symplectic manifold $(X,\omega)$. Via the equivalence of genus zero GW invariants and FOP invariants on semipositive manifolds, we give explicit bounds for symplectic Fano hypersurfaces in $\CP^N$. In particular, we show that all degree 2 symplectic hypersurfaces are rationally connected and simply connected.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.31777"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Positive sectional curvature on $\mathbb{HP}^2\times\mathbb{HP}^2$</title>
+      <link>https://arxiv.org/abs/2612.32132</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.32132</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Kefeng Liu, Hao Xu, Yanhui Zhi</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Hao Xu, Yanhui Zhi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct metrics of strictly positive sectional curvature on the product of two quaternionic projective planes. Both coordinate projections are Riemannian submersions onto the same base. After rescaling, the base metric approaches the standard symmetric metric. The product has real dimension $16$, the largest known to us for a product of two closed manifolds of positive dimension admitting strictly positive sectional curvature.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.32132"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Positive sectional curvature on $S^4\times\mathbb{CP}^3$</title>
+      <link>https://arxiv.org/abs/2612.33113</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33113</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:42 +0000</pubDate>
+      <author>Kefeng Liu, Siyi Wang, Hao Xu</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Siyi Wang, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct a real analytic metric of strictly positive sectional curvature on $S^4\times\mathbb{CP}^3$ for which both coordinate projections are Riemannian submersions. The twistor map from the second factor to a four-sphere is also a Riemannian submersion. The same total space thus fibers over four-spheres with fibers $\mathbb{CP}^3$ and $S^4\times S^2$. To our knowledge, this is the first construction of positive sectional curvature on a product of two simply connected compact rank-one symmetric spaces of different types.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.33113"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Strongly positive curvature on the Cayley plane</title>
       <link>https://arxiv.org/abs/2612.30040</link>
