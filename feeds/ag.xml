@@ -4,7 +4,15 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 23 Dec 2026 13:10:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:36:54 +0000</lastBuildDate>
+    <item>
+      <title>The Poincar\'e Problem for Rational First Integrals</title>
+      <link>https://arxiv.org/abs/2612.32200</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.32200</guid>
+      <pubDate>Wed, 23 Dec 2026 13:10:03 +0000</pubDate>
+      <author>Bo Huang, Kefeng Liu, Liangdi Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Bo Huang, Kefeng Liu, Liangdi Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DS, math.AG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give an algorithm to decide whether a plane foliation defined over the algebraic numbers admits a rational first integral. For pencils of large primitive degree, a multisection inequality bounds the degree of the twelfth power of an integrating factor. The decision uses two bounded searches, one for a first integral and the other, if needed, for this twelfth power. At most one candidate is tested for a logarithmic or elliptic pullback on a cyclic cover of degree at most six. In the affirmative case, the degree of a first integral found directly or obtained by descent bounds a final search for a primitive first integral. We also compute its degree and the geometric genus of its general fiber. The decision procedure extends to smooth projective surfaces.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.32200"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>On positivity of $\psi$-classes on spaces of stable maps</title>
       <link>https://arxiv.org/abs/2612.36845</link>
@@ -28,14 +36,6 @@
       <pubDate>Wed, 23 Dec 2026 13:10:03 +0000</pubDate>
       <author>Andr\'es Jaramillo Puentes, Hannah Markwig, Sabrina Pauli, Felix R\"ohrle</author>
       <description>&lt;p&gt;&lt;b&gt;Andr\&amp;#x27;es Jaramillo Puentes, Hannah Markwig, Sabrina Pauli, Felix R\&amp;quot;ohrle&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Hannah Markwig · math.AG, math.CO · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We describe a Caporaso-Harris style recursive algorithm for computing quadratically enriched counts of plane tropical curves with multiquadratic point condition. By the correspondence theorem from our previous work, this gives an effective algorithm for computing quadratically enriched counts of algebraic curves. The algorithm is purely combinatorial and we provide an implementation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.37456"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Poincar\'e Problem for Rational First Integrals</title>
-      <link>https://arxiv.org/abs/2612.32200</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.32200</guid>
-      <pubDate>Wed, 23 Dec 2026 13:10:03 +0000</pubDate>
-      <author>Bo Huang, Kefeng Liu, Liangdi Zhang</author>
-      <description>&lt;p&gt;&lt;b&gt;Bo Huang, Kefeng Liu, Liangdi Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DS, math.AG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give an algorithm to decide whether a plane foliation defined over the algebraic numbers admits a rational first integral. For pencils of large primitive degree, a multisection inequality bounds the degree of the twelfth power of an integrating factor. The decision uses two bounded searches, one for a first integral and the other, if needed, for this twelfth power. At most one candidate is tested for a logarithmic or elliptic pullback on a cyclic cover of degree at most six. In the affirmative case, the degree of a first integral found directly or obtained by descent bounds a final search for a primitive first integral. We also compute its degree and the geometric genus of its general fiber. The decision procedure extends to smooth projective surfaces.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.32200"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>FOP invariants, symplectic rational connectedness and the order of the fundamental group</title>
