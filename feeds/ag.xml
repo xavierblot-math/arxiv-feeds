@@ -4,7 +4,39 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 22 Dec 2026 22:46:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:10:28 +0000</lastBuildDate>
+    <item>
+      <title>On positivity of $\psi$-classes on spaces of stable maps</title>
+      <link>https://arxiv.org/abs/2612.36845</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36845</guid>
+      <pubDate>Wed, 23 Dec 2026 13:10:03 +0000</pubDate>
+      <author>Alessio Cela, Yi Qun Liu</author>
+      <description>&lt;p&gt;&lt;b&gt;Alessio Cela, Yi Qun Liu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Alessio Cela · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Keel established the nefness of the psi-classes on the moduli space of stable pointed curves in his paper &amp;quot;Basepoint freeness for nef and big line bundles in positive characteristic&amp;#x27;&amp;#x27;. We show that nefness can fail on moduli spaces of genus-zero stable maps to a product of partial flag varieties. We quantify this failure by expressing each psi-class as a linear combination of nef classes and determining the negative coefficients explicitly. In particular, we characterise the tuples of line bundles $L_1,\ldots,L_n$ on the target for which $\mathbb L_i\otimes\bigotimes_{r=1}^n\operatorname{ev}_r^*L_r$ is nef.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.36845"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lorentzian polynomial for the BGW quadratic</title>
+      <link>https://arxiv.org/abs/2612.36887</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36887</guid>
+      <pubDate>Wed, 23 Dec 2026 13:10:03 +0000</pubDate>
+      <author>Xuanyu Huang, Kefeng Liu, Hao Xu, Yanhui Zhi</author>
+      <description>&lt;p&gt;&lt;b&gt;Xuanyu Huang, Kefeng Liu, Hao Xu, Yanhui Zhi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG, math-ph, math.CO, math.DG, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Yang and Zhang proved the strict monotonicity conjecture of Guo, Norbury, Yang and Zagier for normalized Br\&amp;#x27;ezin--Gross--Witten numbers. We give a new proof of the conjecture of Guo--Norbury--Yang--Zagier via strict Lorentzianity of a quadratic polynomial indexed by partitions. A proof using the KdV recursion and weighted beta integrals gives quantitative estimates for the gaps. For partitions of $s$ we show that the smallest gap is asymptotic to $\pi^{-3/2}s^{-3/2}4^{-s}$ and identify the unique closest pair for all sufficiently large $s$. We also derive limiting laws for the logarithms of the absolute Hessian eigenvalues, both at fixed partition length and over all partitions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.36887"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Caporaso-Harris Algorithm for Quadratically Enriched Plane Curve Counts</title>
+      <link>https://arxiv.org/abs/2612.37456</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37456</guid>
+      <pubDate>Wed, 23 Dec 2026 13:10:03 +0000</pubDate>
+      <author>Andr\'es Jaramillo Puentes, Hannah Markwig, Sabrina Pauli, Felix R\"ohrle</author>
+      <description>&lt;p&gt;&lt;b&gt;Andr\&amp;#x27;es Jaramillo Puentes, Hannah Markwig, Sabrina Pauli, Felix R\&amp;quot;ohrle&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Hannah Markwig · math.AG, math.CO · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We describe a Caporaso-Harris style recursive algorithm for computing quadratically enriched counts of plane tropical curves with multiquadratic point condition. By the correspondence theorem from our previous work, this gives an effective algorithm for computing quadratically enriched counts of algebraic curves. The algorithm is purely combinatorial and we provide an implementation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.37456"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Poincar\'e Problem for Rational First Integrals</title>
+      <link>https://arxiv.org/abs/2612.32200</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.32200</guid>
+      <pubDate>Wed, 23 Dec 2026 13:10:03 +0000</pubDate>
+      <author>Bo Huang, Kefeng Liu, Liangdi Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Bo Huang, Kefeng Liu, Liangdi Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DS, math.AG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give an algorithm to decide whether a plane foliation defined over the algebraic numbers admits a rational first integral. For pencils of large primitive degree, a multisection inequality bounds the degree of the twelfth power of an integrating factor. The decision uses two bounded searches, one for a first integral and the other, if needed, for this twelfth power. At most one candidate is tested for a logarithmic or elliptic pullback on a cyclic cover of degree at most six. In the affirmative case, the degree of a first integral found directly or obtained by descent bounds a final search for a primitive first integral. We also compute its degree and the geometric genus of its general fiber. The decision procedure extends to smooth projective surfaces.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.32200"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>FOP invariants, symplectic rational connectedness and the order of the fundamental group</title>
       <link>https://arxiv.org/abs/2612.31777</link>

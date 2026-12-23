@@ -1,9 +1,25 @@
-Last run: 2026-12-22 22:45 UTC
-Announcements downloaded: 616 (0 category feeds failed)
-New papers stored this run: 0
+Last run: 2026-12-23 13:10 UTC
+Announcements downloaded: 425 (0 category feeds failed)
+New papers stored this run: 14
 
-ag             |   93 items |  10 new this run
+ag             |   97 items |   4 new this run
 amplituhedron  |    8 items |   0 new this run
-broad          |  139 items |   3 new this run
-mathphys       |   38 items |   0 new this run
-topics         |  221 items |   8 new this run
+broad          |  144 items |   5 new this run
+mathphys       |   39 items |   1 new this run
+topics         |  228 items |   7 new this run
+
+Matched this run:
+  Gromov-Witten                            | Gromov-Witten invariants with weighted twisted stable maps
+  Alessio Cela                             | On positivity of $\psi$-classes on spaces of stable maps
+  KdV, Kefeng Liu                          | Lorentzian polynomial for the BGW quadratic
+  Frobenius manifold, Gromov-Witten, Paolo Rossi, cohomological field theory, double ramification | The double ramification hierarchy of the relative projective line and 
+  Hannah Markwig                           | Caporaso-Harris Algorithm for Quadratically Enriched Plane Curve Count
+  Kefeng Liu                               | The Poincar\'e Problem for Rational First Integrals
+  Gromov-Witten                            | Quantum BCOV Theory on Calabi--Yau Manifolds I : The Local Model
+  r-spin                                   | Singletons and the Flato-Fronsdal theorem for $so(d+1,1)$: A group-the
+  tau function                             | Refined Argyres--Douglas free energies from geometry, matrix models an
+  r-spin                                   | Nonlocal unitary symmetries and spectral multiplicities of the open co
+  r-spin                                   | The Tails Matter: Thermal Phase Transitions in Quantum Spin Chains wit
+  r-spin                                   | Conformal Collider Bounds for Interacting CFTs
+  r-spin                                   | Unitarity/thermodynamic bounds on Scherk-Schwarz potentials II
+  r-spin                                   | Higher-spin geometry and Lagrangian distributions

@@ -11190,6 +11190,31 @@
   "summary": "We construct metrics of strictly positive sectional curvature on the product of two quaternionic projective planes. Both coordinate projections are Riemannian submersions onto the same base. After rescaling, the base metric approaches the standard symmetric metric. The product has real dimension $16$, the largest known to us for a product of two closed manifolds of positive dimension admitting strictly positive sectional curvature.",
   "title": "Positive sectional curvature on $\\mathbb{HP}^2\\times\\mathbb{HP}^2$"
  },
+ "2612.32200": {
+  "announce": "cross",
+  "authors": [
+   "Bo Huang",
+   "Kefeng Liu",
+   "Liangdi Zhang"
+  ],
+  "cats": [
+   "math.DS",
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.32200",
+  "link": "https://arxiv.org/abs/2612.32200",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "We give an algorithm to decide whether a plane foliation defined over the algebraic numbers admits a rational first integral. For pencils of large primitive degree, a multisection inequality bounds the degree of the twelfth power of an integrating factor. The decision uses two bounded searches, one for a first integral and the other, if needed, for this twelfth power. At most one candidate is tested for a logarithmic or elliptic pullback on a cyclic cover of degree at most six. In the affirmative case, the degree of a first integral found directly or obtained by descent bounds a final search for a primitive first integral. We also compute its degree and the geometric genus of its general fiber. The decision procedure extends to smooth projective surfaces.",
+  "title": "The Poincar\\'e Problem for Rational First Integrals"
+ },
  "2612.32617": {
   "announce": "new",
   "authors": [
@@ -11564,5 +11589,349 @@
   "seen": "2026-12-22T13:32:42.012656+00:00",
   "summary": "We construct gauge-invariant off-shell harmonic superspace actions for massive \\(4D,\\mathcal N=2\\) BPS higher-spin supermultiplets of arbitrary integer spin \\(s\\geq 2\\) by Kaluza--Klein reduction of massless \\(5D,\\mathcal N=1\\) theories. The reduction is performed at the level of unconstrained analytic prepotentials, preserving manifest supersymmetry and Grassmann analyticity. The Kaluza--Klein mass enters only through a central-charge deformation of the harmonic derivatives, with no explicit mass terms in the action. The corresponding deformations of the gauge transformations and harmonic zero-curvature equations preserve the off-shell gauge structure and generate St\\\"uckelberg couplings that assemble the massless spin-\\(1,\\ldots,s\\) sectors into a single massive BPS supermultiplet. For arbitrary spin, we derive the reduced quadratic action in closed form. We also show how, in the massless limit, a gauge-invariant action for an isolated massless \\(4D,\\mathcal N=2\\) spin-\\(s\\) multiplet can be extracted from the full reduced system. At non-zero Kaluza--Klein levels, the five-dimensional reality condition relates modes with opposite momenta and hence opposite central charges. A fixed non-zero mode is described by complex four-dimensional prepotentials, while the pair of opposite modes forms a CPT-invariant massive BPS supermultiplet.",
   "title": "Gauge-invariant off-shell actions for massive $4D,\\mathcal N=2$ BPS higher-spin supermultiplets"
+ },
+ "2612.35609": {
+  "announce": "new",
+  "authors": [
+   "Cyuan-Han Chang",
+   "Clay Cordova"
+  ],
+  "cats": [
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.35609",
+  "link": "https://arxiv.org/abs/2612.35609",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "We study constraints on general conformal field theories (CFTs) in $d=3$ and $d=4$ from the average null energy condition (ANEC) and its higher-spin generalization. In particular, we address the question of whether the Hofman-Maldacena conformal collider bounds on the stress tensor OPE coefficients $\\lambda_{TTT}$, saturated by free theories, can be strengthened for interacting CFTs. By imposing the ANEC and the spin-4 ANEC in states created by linear combinations of the stress tensor $T$ and the leading spin-4 operator $\\mathcal{O}_4$, we derive universal analytic and numerical bounds on $\\lambda_{TTT}$ as functions of the leading spin-4 twist $\\tau_4$ and OPE coefficients $\\lambda_{TT\\mathcal{O}_4}$. For interacting CFTs, whose leading spin-4 data differ from the free theory values, our bounds are stronger than the Hofman-Maldacena bounds. For example, the allowed region for $a/c$ in 4d CFTs shrinks as $\\tau_4$ and $\\lambda_{TT\\mathcal{O}_4}$ increase. Our method also gives analytic upper bounds on the $\\lambda_{TT\\mathcal{O}}$ coefficients of an arbitrary spin-4 operator $\\mathcal{O}$, and on the sum of $\\lambda_{TT\\mathcal{O}}^2$ over all spin-4 operators. Additionally, we show that the spin-4 ANEC allows us to derive universal lower bounds on the $\\lambda_{\\mathcal{O}_4\\mathcal{O}_4\\mathcal{O}_4}$ OPE coefficients for the leading spin-4 operator.",
+  "title": "Conformal Collider Bounds for Interacting CFTs"
+ },
+ "2612.35638": {
+  "announce": "new",
+  "authors": [
+   "Alek Bedroya",
+   "Nicolas Patino",
+   "Paul J. Steinhardt"
+  ],
+  "cats": [
+   "hep-th",
+   "gr-qc"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.35638",
+  "link": "https://arxiv.org/abs/2612.35638",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "In Part I, we showed that the scalar potential of a Scherk-Schwarz compactification with $d$ noncompact dimensions on a circle of circumference $\\beta$ equals $\\beta$ times the free-energy density of its $(d{+}1)$-dimensional parent theory at temperature $T=1/\\beta$. Wherever this potential is real, positivity of the entropy, specific heat, and charge susceptibility bounds its slope and curvature along the radion direction, forces its Wilson-line axions to be non-tachyonic at trivial holonomy, and rules out perturbatively stable vacua. Here we extend these results to the complex potentials that arise when tachyonic infrared divergences are regulated. A Scherk-Schwarz compactification can develop a tachyon in five ways, each signaling an instability with a thermodynamic interpretation: (i) a winding tachyon, an instability of the canonical ensemble driven by exponential growth of the density of states; (ii) a tachyon of the parent theory, an instability of the parent vacuum; (iii) a massless scalar of the parent that becomes tachyonic, a positive-temperature thermodynamic instability; (iv) a tachyonic radion, a gravitational instability under variations of the local temperature; and (v) tachyonic Wilson-line axions, an instability of charge fluctuations. When the only tachyons are the massless scalars of the parent and the radion, the potential becomes complex at higher loops, but its real part continues to satisfy all the bounds. We verify the inequalities for the one-loop potentials of the heterotic, type IIA, and type IIB strings and follow them through the Hagedorn transition, obtaining the imaginary parts of the potential, entropy, and specific heat in closed form and finding the predicted sequence of sign changes. Finally, we generalize our results to compactifications with nontrivial twists and explain why they do not extend to other spin structures or generic internal manifolds.",
+  "title": "Unitarity/thermodynamic bounds on Scherk-Schwarz potentials II"
+ },
+ "2612.36009": {
+  "announce": "new",
+  "authors": [
+   "Rachel Webb"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.36009",
+  "link": "https://arxiv.org/abs/2612.36009",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "For a smooth proper tame Deligne-Mumford stack $X$ with projective coarse moduli space, we define twisted Gromov-Witten invariants of $X$ with respect to weight data $ (a_1, \\ldots, a_n) \\in (0, 1]^n$, using the theory of generalized log twisted curves and stable maps developed by Olsson and the author. Unlike the projective case, weighted twisted invariants depend on the value of $(a_1, \\ldots, a_n)$ in general. We prove a weak wall-crossing formula by identifying that part of the virtual cycle that is preserved by pushforward along weight reduction morphisms.",
+  "title": "Gromov-Witten invariants with weighted twisted stable maps"
+ },
+ "2612.36103": {
+  "announce": "new",
+  "authors": [
+   "Vasileios A. Letsios"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.36103",
+  "link": "https://arxiv.org/abs/2612.36103",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "While the singleton modules of $so(d,2)$ and the Flato-Fronsdal theorem provide the representation-theoretic basis for higher-spin (HS) AdS/CFT, their counterparts in HS de Sitter (dS) holography have remained elusive. We identify the scalar and spinor singleton modules of the dS$_{d+1}$ isometry algebra, $so(d+1,1)$ ($d\\geq2$). These modules are infinite-dimensional, lowest-weight, and non-unitarisable. They are irreducible except for the scalar singleton in $d=2$ and the spinor singleton in even $d$, in which cases they split into two irreducible modules. We construct them in terms of conformally coupled scalar and massless spinor modes on dS$_d$. We establish a dS analogue of the Flato-Fronsdal theorem for the scalar singleton for all $d\\geq3$ at the level of $so(d+1,1)$-characters. Remarkably, these character fusion identities relate non-unitarisable microscopic modules to unitarisable bulk modules. For all $d \\geq 3$, the square of the scalar dS singleton character, supplemented by the character of off-shell conformal HS (CHS) gravity in $d$ dimensions, reproduces the character of the linearised spectrum of non-minimal type-A HS gravity on dS$_{d+1}$. For $d=3$, an alternative form of this identity involves twice the square of the scalar dS singleton character, accompanied by the ``path-integral character'' of CHS gravity in 3 dimensions. We explicitly construct the underlying $so(4,1)$-module associated with the latter character. We generalise the alternative form of the identity to all even $d\\geq4$, in which case the CHS character corresponds to the familiar on-shell CHS gravity. For $d=3$, we establish identities using scalar and spinor singletons relevant to type-B and $\\mathcal{N}=2$ supersymmetric HS gravity on dS$_4$. Our results clarify the representation theory underlying the recently proposed microscopic description of the 4-sphere path integral of dS HS gravity.",
+  "title": "Singletons and the Flato-Fronsdal theorem for $so(d+1,1)$: A group-theoretic basis for higher-spin de Sitter quantum gravity"
+ },
+ "2612.36402": {
+  "announce": "new",
+  "authors": [
+   "Zhou Cheng",
+   "Babak Haghighat",
+   "Raphael Senghaas"
+  ],
+  "cats": [
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "tau function"
+   ]
+  },
+  "id": "2612.36402",
+  "link": "https://arxiv.org/abs/2612.36402",
+  "matched": [
+   "tau function"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "We compute the refined free energies of the Argyres--Douglas chain $H_2\\to H_1\\to H_0$ from Seiberg--Witten geometry and formal matrix integrals. We embed the chain as limiting points in the moduli space of the mirror of the elliptic $(-3)$ Calabi--Yau threefold, and successively show that it supplies all four deformations of $H_2$. Continuing the light periods to large radius identifies their charges in the lattice of the six-dimensional $\\mathfrak{su}(3)$ parent. At every genus $g\\ge2$, the refined holomorphic anomaly equation, the full conifold gaps and decay at Coulomb infinity determine the free energy before a choice of electric cycle. These free energies are compatible with both decoupling limits. Without assuming AGT, we identify the rank-$2$ and rank-$3/2$ irregular Virasoro blocks with the normalized Gaussian--Penner and two-cut cubic $\\beta$-ensemble interactions, respectively, to all orders. We derive refined special geometry from the loop equations and prove that the Coulomb and coupling derivatives of the matrix-model free energies match those of the marked geometric amplitudes at every genus $g\\ge2$. Restoring the Gaussian factors gives the marked geometric free energy at $H_1$. At $H_2$ a determinant depending only on the puncture mass and refinement remains. Its flavour charge has a compact surface component in our large-radius frame. At $H_0$ we prove the full conifold gap at general refinement for the Painlev\\'e~I free energies of Iorgov, Iwaki, Lisovyy and Zhuravlov. We also prove their conjectured normalization of the rank-$5/2$ state and the genus expansion of its block at fixed filling, including the universal power of the expansion parameter. At $c=1$ the block gives the regular part of one formal Fourier coefficient of the tau function.",
+  "title": "Refined Argyres--Douglas free energies from geometry, matrix models and irregular blocks"
+ },
+ "2612.36700": {
+  "announce": "cross",
+  "authors": [
+   "Pramod Padmanabhan",
+   "Debi Prasad Mohapatra",
+   "Vladimir Korepin"
+  ],
+  "cats": [
+   "quant-ph",
+   "cond-mat.stat-mech",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.36700",
+  "link": "https://arxiv.org/abs/2612.36700",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "We identify nonlocal unitary symmetries of the open spin-one Motzkin chain that relate eigenstates with different magnetizations. In the path representation, the sequence of unmatched up and down steps labels mutually orthogonal invariant sectors. With both boundary terms present, unitary rotations among equivalent sectors give rise to two commuting angular momentum algebras. We construct their generators and derive the spectral multiplicities associated with singlets, doublets and higher spin multiplets. We reconstruct the full spectrum by diagonalizing one smaller matrix for each family of equivalent sectors. The number of matrices is twice the chain length. For a fixed number of sites outside the unmatched sequence, at most two matrices suffice, each of polynomial dimension in the chain length. We solve the first two cases analytically. When every step is unmatched, the boundaries alone determine the energies of the frozen product states. When all but one step are unmatched, a single flat step moves along the chain. We determine all energies, eigenstates and multiplicities within this family and identify states localized at the ends.",
+  "title": "Nonlocal unitary symmetries and spectral multiplicities of the open colorless Motzkin chain"
+ },
+ "2612.36741": {
+  "announce": "cross",
+  "authors": [
+   "Si Li",
+   "Minghao Wang"
+  ],
+  "cats": [
+   "math-ph",
+   "hep-th",
+   "math.AG",
+   "math.DG",
+   "math.MP",
+   "math.QA"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.36741",
+  "link": "https://arxiv.org/abs/2612.36741",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "This is the first in a series of papers in which we construct a canonical quantization of BCOV theory on Calabi--Yau manifolds and the corresponding higher-genus $B$-model in the framework developed by Costello and the first author \\cite{CL}. Mirror symmetry conjecturally identifies this $B$-model with the Gromov--Witten theory of the mirror Calabi--Yau manifold. In this paper we develop the local quantization of BCOV theory on $C^N$. We construct the quantum BCOV interaction at all genera and with all descendants by explicit integration over a logarithmic resolution of the Deligne--Mumford compactification of the moduli space of marked curves. We also construct an equivariant version of the local theory for formal holomorphic volume-preserving changes of coordinates. In the second paper \\cite{LW-II}, we use this equivariance to globalize the local theory to compact Calabi--Yau manifolds and derive the holomorphic anomaly equation.",
+  "title": "Quantum BCOV Theory on Calabi--Yau Manifolds I : The Local Model"
+ },
+ "2612.36845": {
+  "announce": "new",
+  "authors": [
+   "Alessio Cela",
+   "Yi Qun Liu"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Alessio Cela"
+   ]
+  },
+  "id": "2612.36845",
+  "link": "https://arxiv.org/abs/2612.36845",
+  "matched": [
+   "Alessio Cela"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "Keel established the nefness of the psi-classes on the moduli space of stable pointed curves in his paper \"Basepoint freeness for nef and big line bundles in positive characteristic''. We show that nefness can fail on moduli spaces of genus-zero stable maps to a product of partial flag varieties. We quantify this failure by expressing each psi-class as a linear combination of nef classes and determining the negative coefficients explicitly. In particular, we characterise the tuples of line bundles $L_1,\\ldots,L_n$ on the target for which $\\mathbb L_i\\otimes\\bigotimes_{r=1}^n\\operatorname{ev}_r^*L_r$ is nef.",
+  "title": "On positivity of $\\psi$-classes on spaces of stable maps"
+ },
+ "2612.36887": {
+  "announce": "cross",
+  "authors": [
+   "Xuanyu Huang",
+   "Kefeng Liu",
+   "Hao Xu",
+   "Yanhui Zhi"
+  ],
+  "cats": [
+   "math.AG",
+   "math-ph",
+   "math.CO",
+   "math.DG",
+   "math.MP"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ],
+   "broad": [
+    "KdV"
+   ]
+  },
+  "id": "2612.36887",
+  "link": "https://arxiv.org/abs/2612.36887",
+  "matched": [
+   "KdV",
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "Yang and Zhang proved the strict monotonicity conjecture of Guo, Norbury, Yang and Zagier for normalized Br\\'ezin--Gross--Witten numbers. We give a new proof of the conjecture of Guo--Norbury--Yang--Zagier via strict Lorentzianity of a quadratic polynomial indexed by partitions. A proof using the KdV recursion and weighted beta integrals gives quantitative estimates for the gaps. For partitions of $s$ we show that the smallest gap is asymptotic to $\\pi^{-3/2}s^{-3/2}4^{-s}$ and identify the unique closest pair for all sufficiently large $s$. We also derive limiting laws for the logarithms of the absolute Hessian eigenvalues, both at fixed partition length and over all partitions.",
+  "title": "Lorentzian polynomial for the BGW quadratic"
+ },
+ "2612.36981": {
+  "announce": "cross",
+  "authors": [
+   "Arkady Y. Segal"
+  ],
+  "cats": [
+   "hep-th",
+   "gr-qc",
+   "math.DG"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.36981",
+  "link": "https://arxiv.org/abs/2612.36981",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "We construct, on the phase space $\\mathcal M^{2d}$ of a relativistic particle, a geometric action whose linearization about flat and constant-curvature vacua contains one massless field of each integer spin, in Fronsdal's form. The geometric data are a Hamiltonian constraint $H\\approx 0$ and a $d$-form defining a Lagrangian distribution $J$. Canonical transformations provide a natural gauge principle. The Euclidean action is built from the generalized Jacobi curvature of the Hamiltonian flow relative to $J$, integrated over the constraint surface. On a low-spin metric-only background it reduces to the Einstein action. The double-traceless Fronsdal fields are encoded in the infinitesimal constraint-surface shift $h_1$ and the $d$-form rescaling $h_2$. The quadratic action splits into two gauge-invariant blocks, $S_0[h_1,h_2]+S_{\\rm extra}[h_1,k]$, with $k$ the deformation of $J$. The first block yields a sum of Fronsdal actions and is exactly the action of our generating formulation (arXiv:hep-th/0103028). The field $k$ is non-dynamical, and once it is eliminated, the $h_1$ contribution of $S_{\\rm extra}$ to the Fronsdal equations vanishes. The linearized theory thus describes free Fronsdal fields sourced by conserved currents determined by arbitrary integration constants, while $k$ is induced by $h_1$ up to a homogeneous solution fixed by these constants. We briefly discuss implications for the higher-spin interaction problem and speculate on connections to holography and geometric quantization.",
+  "title": "Higher-spin geometry and Lagrangian distributions"
+ },
+ "2612.37202": {
+  "announce": "cross",
+  "authors": [
+   "Paolo Rossi"
+  ],
+  "cats": [
+   "math.AG",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ],
+   "mathphys": [
+    "Paolo Rossi"
+   ],
+   "topics": [
+    "Frobenius manifold",
+    "cohomological field theory",
+    "double ramification"
+   ]
+  },
+  "id": "2612.37202",
+  "link": "https://arxiv.org/abs/2612.37202",
+  "matched": [
+   "Frobenius manifold",
+   "Gromov-Witten",
+   "Paolo Rossi",
+   "cohomological field theory",
+   "double ramification"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "We consider the infinite-rank partial cohomological field theory associated to the Gromov--Witten theory of the projective line relative to two points, with signed contact orders. We show that its double ramification hierarchy admits a reduction to the 2D-Toda hierarchy. The fields of the reduced hierarchy correspond to the ordinary point class and to insertions of negative contact order at the two relative points. The restricted DR normal coordinates for these relative insertions are shifted and rescaled residues of powers of the two Lax operators. The proof uses the linear terms of the first two primary flows at the constant solution and a single nonlinear equation obtained from degree-one relative Gromov--Witten theory. A rigidity argument based on the linearized scalar 2D-Toda equation and commutativity determines all nonlinear terms by induction on polynomial degree. We obtain closed formulas for all stable genus zero primary relative Gromov--Witten invariants with arbitrary signed contact orders. We also evaluate, in every genus, the four-point intersection of the degree-zero relative class with contact orders \\((1,1,-1,-1)\\), the top Hodge class and the double ramification cycle with weights \\((0,0,a,-a)\\). We recover the cotangent product and metric of the Frobenius manifold of Carlet, Dubrovin and Mertens from the relative quantum product. In genus zero, the primary flows indexed by positive contact orders form two descendant sequences of its orthogonally calibrated principal hierarchy.",
+  "title": "The double ramification hierarchy of the relative projective line and the 2D-Toda hierarchy"
+ },
+ "2612.37456": {
+  "announce": "cross",
+  "authors": [
+   "Andr\\'es Jaramillo Puentes",
+   "Hannah Markwig",
+   "Sabrina Pauli",
+   "Felix R\\\"ohrle"
+  ],
+  "cats": [
+   "math.AG",
+   "math.CO"
+  ],
+  "feeds": {
+   "ag": [
+    "Hannah Markwig"
+   ]
+  },
+  "id": "2612.37456",
+  "link": "https://arxiv.org/abs/2612.37456",
+  "matched": [
+   "Hannah Markwig"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "We describe a Caporaso-Harris style recursive algorithm for computing quadratically enriched counts of plane tropical curves with multiquadratic point condition. By the correspondence theorem from our previous work, this gives an effective algorithm for computing quadratically enriched counts of algebraic curves. The algorithm is purely combinatorial and we provide an implementation.",
+  "title": "Caporaso-Harris Algorithm for Quadratically Enriched Plane Curve Counts"
+ },
+ "2612.37553": {
+  "announce": "cross",
+  "authors": [
+   "\\'Angela Capel",
+   "\\'Alvaro M. Alhambra",
+   "David P\\'erez-Garc\\'ia"
+  ],
+  "cats": [
+   "quant-ph",
+   "cond-mat.stat-mech",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.37553",
+  "link": "https://arxiv.org/abs/2612.37553",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-23T13:10:03.635671+00:00",
+  "summary": "We show that a one-dimensional quantum spin chain with rapidly decaying interactions can undergo a thermal phase transition even when its Gibbs state is unique, its free-energy density is analytic and its correlations decay rapidly at every positive temperature. The transition is instead quantified by how much local expectation values are affected by conditioning on distant measurement outcomes, which we identify as the breakdown of the local topological quantum order (LTQO) condition for thermal states. For every $0<\\gamma<1$, we construct a 2-body translation-invariant Hamiltonian with interactions decaying as $e^{-s^\\gamma}$ for which LTQO breaks down below a constant temperature. This means that, in this regime, conditioning on a particular spin pattern makes an exponentially unlikely outcome almost certain at arbitrarily large distances, something impossible for classical one-dimensional Gibbs measures with the same interaction decay. We show that for translation-invariant spin chains with exponentially-decaying two-body interactions, LTQO holds at every positive temperature. At the same time, we also show that LTQO still holds at high temperatures, including all models with stretched-exponentially-decaying interactions. Our results thus reveal a qualitative distinction between exponential and sub-exponential long-range interactions exclusive to quantum Hamiltonians that is invisible to ordinary decay of correlations.",
+  "title": "The Tails Matter: Thermal Phase Transitions in Quantum Spin Chains with Fast-Decaying Interactions"
  }
 }

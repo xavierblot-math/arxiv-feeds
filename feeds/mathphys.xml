@@ -4,7 +4,15 @@
     <title>arXiv – Mathematical Physics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 22 Dec 2026 22:46:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:10:28 +0000</lastBuildDate>
+    <item>
+      <title>The double ramification hierarchy of the relative projective line and the 2D-Toda hierarchy</title>
+      <link>https://arxiv.org/abs/2612.37202</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37202</guid>
+      <pubDate>Wed, 23 Dec 2026 13:10:03 +0000</pubDate>
+      <author>Paolo Rossi</author>
+      <description>&lt;p&gt;&lt;b&gt;Paolo Rossi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Paolo Rossi · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We consider the infinite-rank partial cohomological field theory associated to the Gromov--Witten theory of the projective line relative to two points, with signed contact orders. We show that its double ramification hierarchy admits a reduction to the 2D-Toda hierarchy. The fields of the reduced hierarchy correspond to the ordinary point class and to insertions of negative contact order at the two relative points. The restricted DR normal coordinates for these relative insertions are shifted and rescaled residues of powers of the two Lax operators. The proof uses the linear terms of the first two primary flows at the constant solution and a single nonlinear equation obtained from degree-one relative Gromov--Witten theory. A rigidity argument based on the linearized scalar 2D-Toda equation and commutativity determines all nonlinear terms by induction on polynomial degree. We obtain closed formulas for all stable genus zero primary relative Gromov--Witten invariants with arbitrary signed contact orders. We also evaluate, in every genus, the four-point intersection of the degree-zero relative class with contact orders \((1,1,-1,-1)\), the top Hodge class and the double ramification cycle with weights \((0,0,a,-a)\). We recover the cotangent product and metric of the Frobenius manifold of Carlet, Dubrovin and Mertens from the relative quantum product. In genus zero, the primary flows indexed by positive contact orders form two descendant sequences of its orthogonally calibrated principal hierarchy.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.37202"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Nochka-Cartan theorem for divisors on projective varieties</title>
       <link>https://arxiv.org/abs/2612.27923</link>
