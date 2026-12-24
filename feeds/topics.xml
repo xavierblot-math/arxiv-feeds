@@ -4,23 +4,7 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 24 Dec 2026 13:18:41 +0000</lastBuildDate>
-    <item>
-      <title>Two conjectures on Lorentzian polynomial and balancing inequality for Witten r-spin numbers</title>
-      <link>https://arxiv.org/abs/2612.38730</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.38730</guid>
-      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
-      <author>Kefeng Liu, Kaige Wei, Hao Xu</author>
-      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Kaige Wei, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · math.AG, math.CO · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Inspired by Hashemi&amp;#x27;s work on tautological intersections, we conjecture that the exponential generating polynomials for mixed \(\psi\)-, \(\kappa\)- and \(\lambda\)-intersections with Witten&amp;#x27;s \(r\)-spin class are Lorentzian or identically zero. The balancing conjecture of Liu, Xu and Vakil asserts that replacing two descendant degrees \((p,q)\) by \((p+1,q-1)\) for \(q\ge p+2\) never decreases an \(r\)-spin intersection number, even for unequal spin labels. We prove both conjectures in several cases.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.38730"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bouchard--Eynard topological recursion: x-y duality and integrability</title>
-      <link>https://arxiv.org/abs/2612.39573</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39573</guid>
-      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
-      <author>N. K. Chidambaram, A. Hock</author>
-      <description>&lt;p&gt;&lt;b&gt;N. K. Chidambaram, A. Hock&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-KdV, topological recursion · math-ph, math.AG, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We consider the Bouchard--Eynard topological recursion, which is an extension of the Eynard--Orantin topological recursion to spectral curves with higher ramification points. Such spectral curves are constructed from elementary building blocks of genus zero spectral curves known as the admissible $(r,s)$ spectral curves. We extend the $x-y$ duality, recently discovered in the context of the Eynard--Orantin topological recursion, to the Bouchard--Eynard topological recursion. We prove that the $x-y$ dual to the Bouchard--Eynard topological recursion on the $(r,s)$ spectral curve is, up to a sign, the Bouchard--Eynard topological recursion on the $(r-s,s)$ curve. Consequently, by induction on $r$, we prove that the associated generating function of Bouchard--Eynard topological recursion correlators on the $(r,s)$ spectral curve is an $r$-KdV tau function. These tau functions are different from the ones produced by the recently defined generalised topological recursion of Alexandrov, Bychkov, Dunin-Barkowski, Kazarian and Shadrin.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.39573"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 22:31:20 +0000</lastBuildDate>
     <item>
       <title>A Unified Approach to Asymptotics Beyond All Orders: I. Renormalizing the Rainbow</title>
       <link>https://arxiv.org/abs/2612.38185</link>
@@ -28,6 +12,14 @@
       <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
       <author>Minhui Zhu, Nigel Goldenfeld</author>
       <description>&lt;p&gt;&lt;b&gt;Minhui Zhu, Nigel Goldenfeld&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: resurgence · math-ph, cond-mat.stat-mech, math.MP, nlin.PS · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop a unified perturbative renormalization group (RG) framework for asymptotics beyond all orders that generates its own asymptotic basis, tracks orders systematically across scales, and resums exponentially small corrections into high-accuracy uniform approximations. Using the Airy equation as a canonical toy example, we apply the same RG principle at three distinct stages of the large-$|z|$ asymptotic analysis, where the Stokes phenomenon emerges. First, we construct a singular perturbation problem from the small-parameter-free equation by expanding around a large length scale, from which perturbative RG automatically gives two exponential phase modes, the geometric prefactor $z^{-1/4}$ and the factorially divergent asymptotic series. Second, treating the residual after optimal truncation as a perturbation yields exact coupled RG amplitude equations for the Stokes coefficients across the complex plane, organizing their exponential hierarchy explicitly. Integrating the dominant angular coupling gives an explicit integral profile incorporating all algebraic orders across the Stokes layer, whose algebraic expansion recovers Berry&amp;#x27;s error-function smoothing and finite-$\rho$ corrections. Evaluating all couplings at the bare amplitudes recovers the first stage of hyperasymptotics in Dingle&amp;#x27;s terminants. Finally, we apply perturbative RG a third time to these amplitude equations, separating diagonal terms from cross-mode couplings to successively resum mode feedback to arbitrary exponential order at fixed truncation order $N$. The resulting uniform approximations converge to the Borel-resummed Airy solution of resurgence theory. More broadly, this unified approach connects distinct asymptotic methods within a single framework and extends naturally to ubiquitous asymptotics-beyond-all-orders problems across mathematics and physics, opening a path to new nonperturbative regimes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.38185"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Two conjectures on Lorentzian polynomial and balancing inequality for Witten r-spin numbers</title>
+      <link>https://arxiv.org/abs/2612.38730</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.38730</guid>
+      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
+      <author>Kefeng Liu, Kaige Wei, Hao Xu</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Kaige Wei, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · math.AG, math.CO · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Inspired by Hashemi&amp;#x27;s work on tautological intersections, we conjecture that the exponential generating polynomials for mixed \(\psi\)-, \(\kappa\)- and \(\lambda\)-intersections with Witten&amp;#x27;s \(r\)-spin class are Lorentzian or identically zero. The balancing conjecture of Liu, Xu and Vakil asserts that replacing two descendant degrees \((p,q)\) by \((p+1,q-1)\) for \(q\ge p+2\) never decreases an \(r\)-spin intersection number, even for unequal spin labels. We prove both conjectures in several cases.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.38730"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>A gravitational phase space realization of $L_{\Lambda}w_{1 + \infty}$</title>
@@ -44,6 +36,14 @@
       <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
       <author>I. L. Buchbinder, S. A. Fedoruk, A. P. Isaev, V. A. Krykhtin</author>
       <description>&lt;p&gt;&lt;b&gt;I. L. Buchbinder, S. A. Fedoruk, A. P. Isaev, V. A. Krykhtin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We present the Lagrangian formulation for the $4d$ massless and massive fields of higher half-integer spin in the framefork used BFV-BRST methods. Fock space is constructed using Weyl spinor operators. All state vectors employed are described by fields upon which irreducible Lorentz representations are realized. Gauge Lagrangians have been constructed whose mass shell corresponds exclusively to massless or massive fields of fixed spin (helicity). In the massive case, a conversion procedure is employed that involves the addition of extra operators and states, as well as the use of St\&amp;quot;{u}ckelberg fields.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.39383"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bouchard--Eynard topological recursion: x-y duality and integrability</title>
+      <link>https://arxiv.org/abs/2612.39573</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39573</guid>
+      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
+      <author>N. K. Chidambaram, A. Hock</author>
+      <description>&lt;p&gt;&lt;b&gt;N. K. Chidambaram, A. Hock&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-KdV, topological recursion · math-ph, math.AG, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We consider the Bouchard--Eynard topological recursion, which is an extension of the Eynard--Orantin topological recursion to spectral curves with higher ramification points. Such spectral curves are constructed from elementary building blocks of genus zero spectral curves known as the admissible $(r,s)$ spectral curves. We extend the $x-y$ duality, recently discovered in the context of the Eynard--Orantin topological recursion, to the Bouchard--Eynard topological recursion. We prove that the $x-y$ dual to the Bouchard--Eynard topological recursion on the $(r,s)$ spectral curve is, up to a sign, the Bouchard--Eynard topological recursion on the $(r-s,s)$ curve. Consequently, by induction on $r$, we prove that the associated generating function of Bouchard--Eynard topological recursion correlators on the $(r,s)$ spectral curve is an $r$-KdV tau function. These tau functions are different from the ones produced by the recently defined generalised topological recursion of Alexandrov, Bychkov, Dunin-Barkowski, Kazarian and Shadrin.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.39573"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Higher-Spin Charge Aspects beyond Self-Dual Yang-Mills</title>
