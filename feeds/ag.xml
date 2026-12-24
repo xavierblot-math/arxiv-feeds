@@ -4,7 +4,23 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 23 Dec 2026 22:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:18:41 +0000</lastBuildDate>
+    <item>
+      <title>All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds</title>
+      <link>https://arxiv.org/abs/2612.38690</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.38690</guid>
+      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
+      <author>Shuai Guo, Felix Janda, Yongbin Ruan</author>
+      <description>&lt;p&gt;&lt;b&gt;Shuai Guo, Felix Janda, Yongbin Ruan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Felix Janda, Shuai Guo, Yongbin Ruan · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. For every $g\geq 2$, the normalized Gromov-Witten and Fan-Jarvis-Ruan-Witten potentials are evaluations of the same polynomial $P_g$ in five generators determined by genus-zero B-model data. Using localization for the logarithmic gauged linear sigma model, we identify the contributions of the two theories graph by graph in a polynomial ring on nine generators. We then use the holomorphic anomaly equations to show that the four extra generators cancel in the non-equivariant limit of the full graph sum.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.38690"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Two conjectures on Lorentzian polynomial and balancing inequality for Witten r-spin numbers</title>
+      <link>https://arxiv.org/abs/2612.38730</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.38730</guid>
+      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
+      <author>Kefeng Liu, Kaige Wei, Hao Xu</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Kaige Wei, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG, math.CO · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Inspired by Hashemi&amp;#x27;s work on tautological intersections, we conjecture that the exponential generating polynomials for mixed \(\psi\)-, \(\kappa\)- and \(\lambda\)-intersections with Witten&amp;#x27;s \(r\)-spin class are Lorentzian or identically zero. The balancing conjecture of Liu, Xu and Vakil asserts that replacing two descendant degrees \((p,q)\) by \((p+1,q-1)\) for \(q\ge p+2\) never decreases an \(r\)-spin intersection number, even for unequal spin labels. We prove both conjectures in several cases.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.38730"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Poincar\'e Problem for Rational First Integrals</title>
       <link>https://arxiv.org/abs/2612.32200</link>

@@ -4,7 +4,15 @@
     <title>arXiv – Mathematical Physics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 23 Dec 2026 22:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:18:41 +0000</lastBuildDate>
+    <item>
+      <title>Bouchard--Eynard topological recursion: x-y duality and integrability</title>
+      <link>https://arxiv.org/abs/2612.39573</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39573</guid>
+      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
+      <author>N. K. Chidambaram, A. Hock</author>
+      <description>&lt;p&gt;&lt;b&gt;N. K. Chidambaram, A. Hock&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Nitin K. Chidambaram · math-ph, math.AG, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We consider the Bouchard--Eynard topological recursion, which is an extension of the Eynard--Orantin topological recursion to spectral curves with higher ramification points. Such spectral curves are constructed from elementary building blocks of genus zero spectral curves known as the admissible $(r,s)$ spectral curves. We extend the $x-y$ duality, recently discovered in the context of the Eynard--Orantin topological recursion, to the Bouchard--Eynard topological recursion. We prove that the $x-y$ dual to the Bouchard--Eynard topological recursion on the $(r,s)$ spectral curve is, up to a sign, the Bouchard--Eynard topological recursion on the $(r-s,s)$ curve. Consequently, by induction on $r$, we prove that the associated generating function of Bouchard--Eynard topological recursion correlators on the $(r,s)$ spectral curve is an $r$-KdV tau function. These tau functions are different from the ones produced by the recently defined generalised topological recursion of Alexandrov, Bychkov, Dunin-Barkowski, Kazarian and Shadrin.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.39573"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The double ramification hierarchy of the relative projective line and the 2D-Toda hierarchy</title>
       <link>https://arxiv.org/abs/2612.37202</link>

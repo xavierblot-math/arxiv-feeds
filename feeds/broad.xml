@@ -4,7 +4,31 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 23 Dec 2026 22:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:18:41 +0000</lastBuildDate>
+    <item>
+      <title>All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds</title>
+      <link>https://arxiv.org/abs/2612.38690</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.38690</guid>
+      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
+      <author>Shuai Guo, Felix Janda, Yongbin Ruan</author>
+      <description>&lt;p&gt;&lt;b&gt;Shuai Guo, Felix Janda, Yongbin Ruan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. For every $g\geq 2$, the normalized Gromov-Witten and Fan-Jarvis-Ruan-Witten potentials are evaluations of the same polynomial $P_g$ in five generators determined by genus-zero B-model data. Using localization for the logarithmic gauged linear sigma model, we identify the contributions of the two theories graph by graph in a polynomial ring on nine generators. We then use the holomorphic anomaly equations to show that the four extra generators cancel in the non-equivariant limit of the full graph sum.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.38690"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bouchard--Eynard topological recursion: x-y duality and integrability</title>
+      <link>https://arxiv.org/abs/2612.39573</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39573</guid>
+      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
+      <author>N. K. Chidambaram, A. Hock</author>
+      <description>&lt;p&gt;&lt;b&gt;N. K. Chidambaram, A. Hock&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, tau function · math-ph, math.AG, math.MP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We consider the Bouchard--Eynard topological recursion, which is an extension of the Eynard--Orantin topological recursion to spectral curves with higher ramification points. Such spectral curves are constructed from elementary building blocks of genus zero spectral curves known as the admissible $(r,s)$ spectral curves. We extend the $x-y$ duality, recently discovered in the context of the Eynard--Orantin topological recursion, to the Bouchard--Eynard topological recursion. We prove that the $x-y$ dual to the Bouchard--Eynard topological recursion on the $(r,s)$ spectral curve is, up to a sign, the Bouchard--Eynard topological recursion on the $(r-s,s)$ curve. Consequently, by induction on $r$, we prove that the associated generating function of Bouchard--Eynard topological recursion correlators on the $(r,s)$ spectral curve is an $r$-KdV tau function. These tau functions are different from the ones produced by the recently defined generalised topological recursion of Alexandrov, Bychkov, Dunin-Barkowski, Kazarian and Shadrin.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.39573"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Korteweg-de Vries dynamical systems on the universal space of hyperelliptic Jacobians</title>
+      <link>https://arxiv.org/abs/2612.39312</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39312</guid>
+      <pubDate>Thu, 24 Dec 2026 13:18:16 +0000</pubDate>
+      <author>E. Yu. Bunkova</author>
+      <description>&lt;p&gt;&lt;b&gt;E. Yu. Bunkova&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Korteweg-de Vries · nlin.SI, math.CV · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In our recent works we have found a set of explicitly defined polynomial dynamical systems that are closely related to the Korteweg-de Vries hierarchy. In this work we investigate the relation of these dynamical systems to dynamical systems on the universal space of hyperelliptic Jacobians introduced by V. M. Buchstaber, V. Z. Enolskii and D. V. Leikin in 1997. We find a direct connection, thus connecting the latter systems to the Korteweg-de Vries hierarchy. We also find a formula expressing the coefficients of the related hyperelliptic curve in our coordinates that is quite useful in calculations.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.39312"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Gromov-Witten invariants with weighted twisted stable maps</title>
       <link>https://arxiv.org/abs/2612.36009</link>

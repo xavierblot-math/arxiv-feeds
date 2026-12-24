@@ -1,9 +1,19 @@
-Last run: 2026-12-23 22:36 UTC
-Announcements downloaded: 425 (0 category feeds failed)
-New papers stored this run: 0
+Last run: 2026-12-24 13:18 UTC
+Announcements downloaded: 366 (0 category feeds failed)
+New papers stored this run: 8
 
-ag             |   97 items |   4 new this run
+ag             |   99 items |   2 new this run
 amplituhedron  |    8 items |   0 new this run
-broad          |  144 items |   5 new this run
-mathphys       |   39 items |   1 new this run
-topics         |  228 items |   7 new this run
+broad          |  147 items |   3 new this run
+mathphys       |   40 items |   1 new this run
+topics         |  234 items |   6 new this run
+
+Matched this run:
+  Felix Janda, Gromov-Witten, Shuai Guo, Yongbin Ruan | All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Fold
+  Kefeng Liu, r-spin                       | Two conjectures on Lorentzian polynomial and balancing inequality for 
+  KdV, Nitin K. Chidambaram, r-KdV, tau function, topological recursion | Bouchard--Eynard topological recursion: x-y duality and integrability
+  resurgence                               | A Unified Approach to Asymptotics Beyond All Orders: I. Renormalizing 
+  r-spin                                   | A gravitational phase space realization of $L_{\Lambda}w_{1 + \infty}$
+  r-spin                                   | On the BRST formulation of fermionic higher spin fields in four dimens
+  r-spin                                   | Higher-Spin Charge Aspects beyond Self-Dual Yang-Mills
+  Korteweg-de Vries                        | Korteweg-de Vries dynamical systems on the universal space of hyperell

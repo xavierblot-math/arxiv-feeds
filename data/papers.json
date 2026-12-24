@@ -11933,5 +11933,230 @@
   "seen": "2026-12-23T13:10:03.635671+00:00",
   "summary": "We show that a one-dimensional quantum spin chain with rapidly decaying interactions can undergo a thermal phase transition even when its Gibbs state is unique, its free-energy density is analytic and its correlations decay rapidly at every positive temperature. The transition is instead quantified by how much local expectation values are affected by conditioning on distant measurement outcomes, which we identify as the breakdown of the local topological quantum order (LTQO) condition for thermal states. For every $0<\\gamma<1$, we construct a 2-body translation-invariant Hamiltonian with interactions decaying as $e^{-s^\\gamma}$ for which LTQO breaks down below a constant temperature. This means that, in this regime, conditioning on a particular spin pattern makes an exponentially unlikely outcome almost certain at arbitrarily large distances, something impossible for classical one-dimensional Gibbs measures with the same interaction decay. We show that for translation-invariant spin chains with exponentially-decaying two-body interactions, LTQO holds at every positive temperature. At the same time, we also show that LTQO still holds at high temperatures, including all models with stretched-exponentially-decaying interactions. Our results thus reveal a qualitative distinction between exponential and sub-exponential long-range interactions exclusive to quantum Hamiltonians that is invisible to ordinary decay of correlations.",
   "title": "The Tails Matter: Thermal Phase Transitions in Quantum Spin Chains with Fast-Decaying Interactions"
+ },
+ "2612.38185": {
+  "announce": "new",
+  "authors": [
+   "Minhui Zhu",
+   "Nigel Goldenfeld"
+  ],
+  "cats": [
+   "math-ph",
+   "cond-mat.stat-mech",
+   "math.MP",
+   "nlin.PS"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.38185",
+  "link": "https://arxiv.org/abs/2612.38185",
+  "matched": [
+   "resurgence"
+  ],
+  "seen": "2026-12-24T13:18:16.760427+00:00",
+  "summary": "We develop a unified perturbative renormalization group (RG) framework for asymptotics beyond all orders that generates its own asymptotic basis, tracks orders systematically across scales, and resums exponentially small corrections into high-accuracy uniform approximations. Using the Airy equation as a canonical toy example, we apply the same RG principle at three distinct stages of the large-$|z|$ asymptotic analysis, where the Stokes phenomenon emerges. First, we construct a singular perturbation problem from the small-parameter-free equation by expanding around a large length scale, from which perturbative RG automatically gives two exponential phase modes, the geometric prefactor $z^{-1/4}$ and the factorially divergent asymptotic series. Second, treating the residual after optimal truncation as a perturbation yields exact coupled RG amplitude equations for the Stokes coefficients across the complex plane, organizing their exponential hierarchy explicitly. Integrating the dominant angular coupling gives an explicit integral profile incorporating all algebraic orders across the Stokes layer, whose algebraic expansion recovers Berry's error-function smoothing and finite-$\\rho$ corrections. Evaluating all couplings at the bare amplitudes recovers the first stage of hyperasymptotics in Dingle's terminants. Finally, we apply perturbative RG a third time to these amplitude equations, separating diagonal terms from cross-mode couplings to successively resum mode feedback to arbitrary exponential order at fixed truncation order $N$. The resulting uniform approximations converge to the Borel-resummed Airy solution of resurgence theory. More broadly, this unified approach connects distinct asymptotic methods within a single framework and extends naturally to ubiquitous asymptotics-beyond-all-orders problems across mathematics and physics, opening a path to new nonperturbative regimes.",
+  "title": "A Unified Approach to Asymptotics Beyond All Orders: I. Renormalizing the Rainbow"
+ },
+ "2612.38690": {
+  "announce": "cross",
+  "authors": [
+   "Shuai Guo",
+   "Felix Janda",
+   "Yongbin Ruan"
+  ],
+  "cats": [
+   "math.AG",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "ag": [
+    "Felix Janda",
+    "Shuai Guo",
+    "Yongbin Ruan"
+   ],
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.38690",
+  "link": "https://arxiv.org/abs/2612.38690",
+  "matched": [
+   "Felix Janda",
+   "Gromov-Witten",
+   "Shuai Guo",
+   "Yongbin Ruan"
+  ],
+  "seen": "2026-12-24T13:18:16.760427+00:00",
+  "summary": "We prove the polynomial form of the Landau-Ginzburg/Calabi-Yau correspondence for quintic threefolds. For every $g\\geq 2$, the normalized Gromov-Witten and Fan-Jarvis-Ruan-Witten potentials are evaluations of the same polynomial $P_g$ in five generators determined by genus-zero B-model data. Using localization for the logarithmic gauged linear sigma model, we identify the contributions of the two theories graph by graph in a polynomial ring on nine generators. We then use the holomorphic anomaly equations to show that the four extra generators cancel in the non-equivariant limit of the full graph sum.",
+  "title": "All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds"
+ },
+ "2612.38730": {
+  "announce": "cross",
+  "authors": [
+   "Kefeng Liu",
+   "Kaige Wei",
+   "Hao Xu"
+  ],
+  "cats": [
+   "math.AG",
+   "math.CO"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ],
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.38730",
+  "link": "https://arxiv.org/abs/2612.38730",
+  "matched": [
+   "Kefeng Liu",
+   "r-spin"
+  ],
+  "seen": "2026-12-24T13:18:16.760427+00:00",
+  "summary": "Inspired by Hashemi's work on tautological intersections, we conjecture that the exponential generating polynomials for mixed \\(\\psi\\)-, \\(\\kappa\\)- and \\(\\lambda\\)-intersections with Witten's \\(r\\)-spin class are Lorentzian or identically zero. The balancing conjecture of Liu, Xu and Vakil asserts that replacing two descendant degrees \\((p,q)\\) by \\((p+1,q-1)\\) for \\(q\\ge p+2\\) never decreases an \\(r\\)-spin intersection number, even for unequal spin labels. We prove both conjectures in several cases.",
+  "title": "Two conjectures on Lorentzian polynomial and balancing inequality for Witten r-spin numbers"
+ },
+ "2612.39140": {
+  "announce": "new",
+  "authors": [
+   "Lorenzo Di Giacomo",
+   "Mait\\'a Micol",
+   "Daniele Pranzetti",
+   "Ana-Maria Raclariu"
+  ],
+  "cats": [
+   "hep-th",
+   "gr-qc"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.39140",
+  "link": "https://arxiv.org/abs/2612.39140",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-24T13:18:16.760427+00:00",
+  "summary": "We construct an infinite tower of generalized gravitational detector observables, or charges, in four-dimensional (4d) asymptotically (anti-)de Sitter spacetimes which satisfy the $L_\\Lambda w_{1+\\infty}$ algebra on a restricted chiral gravitational phase space parametrized by a boundary fluctuating metric and its canonically conjugate component of the holographic stress tensor. We explain the relation between these classical observables and Weyl tensor components, whose dynamics is governed by a hierarchy of recursive differential equations arising from the Newman-Penrose equations to all orders in an asymptotic expansion and quadratic order in perturbations. The charges arise as solutions to this hierarchy to quadratic order in gravitational perturbations and linear order in $\\Lambda$. We show that they transform as primaries of dimension $\\Delta=3$ and positive integer spin $s$ with respect to the common $\\mathfrak{so}(3,1)$ subalgebra of the 4d (A)dS isometry algebras. We establish a representation theorem for the higher-spin symmetry action on the gravitational phase space which implies that the charges obey the $L_\\Lambda w_{1+\\infty}$ algebra. Finally, we derive a bulk-boundary dictionary relating the charges to non-local moments of the holographic stress tensor and explain their relation to the cosmological deformation of the 2d (celestial) graviton OPE identified by Taylor and Zhu.",
+  "title": "A gravitational phase space realization of $L_{\\Lambda}w_{1 + \\infty}$"
+ },
+ "2612.39312": {
+  "announce": "new",
+  "authors": [
+   "E. Yu. Bunkova"
+  ],
+  "cats": [
+   "nlin.SI",
+   "math.CV"
+  ],
+  "feeds": {
+   "broad": [
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.39312",
+  "link": "https://arxiv.org/abs/2612.39312",
+  "matched": [
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-24T13:18:16.760427+00:00",
+  "summary": "In our recent works we have found a set of explicitly defined polynomial dynamical systems that are closely related to the Korteweg-de Vries hierarchy. In this work we investigate the relation of these dynamical systems to dynamical systems on the universal space of hyperelliptic Jacobians introduced by V. M. Buchstaber, V. Z. Enolskii and D. V. Leikin in 1997. We find a direct connection, thus connecting the latter systems to the Korteweg-de Vries hierarchy. We also find a formula expressing the coefficients of the related hyperelliptic curve in our coordinates that is quite useful in calculations.",
+  "title": "Korteweg-de Vries dynamical systems on the universal space of hyperelliptic Jacobians"
+ },
+ "2612.39383": {
+  "announce": "new",
+  "authors": [
+   "I. L. Buchbinder",
+   "S. A. Fedoruk",
+   "A. P. Isaev",
+   "V. A. Krykhtin"
+  ],
+  "cats": [
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.39383",
+  "link": "https://arxiv.org/abs/2612.39383",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-24T13:18:16.760427+00:00",
+  "summary": "We present the Lagrangian formulation for the $4d$ massless and massive fields of higher half-integer spin in the framefork used BFV-BRST methods. Fock space is constructed using Weyl spinor operators. All state vectors employed are described by fields upon which irreducible Lorentz representations are realized. Gauge Lagrangians have been constructed whose mass shell corresponds exclusively to massless or massive fields of fixed spin (helicity). In the massive case, a conversion procedure is employed that involves the addition of extra operators and states, as well as the use of St\\\"{u}ckelberg fields.",
+  "title": "On the BRST formulation of fermionic higher spin fields in four dimensions"
+ },
+ "2612.39573": {
+  "announce": "cross",
+  "authors": [
+   "N. K. Chidambaram",
+   "A. Hock"
+  ],
+  "cats": [
+   "math-ph",
+   "math.AG",
+   "math.MP",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "tau function"
+   ],
+   "mathphys": [
+    "Nitin K. Chidambaram"
+   ],
+   "topics": [
+    "r-KdV",
+    "topological recursion"
+   ]
+  },
+  "id": "2612.39573",
+  "link": "https://arxiv.org/abs/2612.39573",
+  "matched": [
+   "KdV",
+   "Nitin K. Chidambaram",
+   "r-KdV",
+   "tau function",
+   "topological recursion"
+  ],
+  "seen": "2026-12-24T13:18:16.760427+00:00",
+  "summary": "We consider the Bouchard--Eynard topological recursion, which is an extension of the Eynard--Orantin topological recursion to spectral curves with higher ramification points. Such spectral curves are constructed from elementary building blocks of genus zero spectral curves known as the admissible $(r,s)$ spectral curves. We extend the $x-y$ duality, recently discovered in the context of the Eynard--Orantin topological recursion, to the Bouchard--Eynard topological recursion. We prove that the $x-y$ dual to the Bouchard--Eynard topological recursion on the $(r,s)$ spectral curve is, up to a sign, the Bouchard--Eynard topological recursion on the $(r-s,s)$ curve. Consequently, by induction on $r$, we prove that the associated generating function of Bouchard--Eynard topological recursion correlators on the $(r,s)$ spectral curve is an $r$-KdV tau function. These tau functions are different from the ones produced by the recently defined generalised topological recursion of Alexandrov, Bychkov, Dunin-Barkowski, Kazarian and Shadrin.",
+  "title": "Bouchard--Eynard topological recursion: x-y duality and integrability"
+ },
+ "2612.39705": {
+  "announce": "new",
+  "authors": [
+   "Nicolas Cresto",
+   "Laurent Freidel",
+   "Javier Peraza"
+  ],
+  "cats": [
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.39705",
+  "link": "https://arxiv.org/abs/2612.39705",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-24T13:18:16.760427+00:00",
+  "summary": "Four-dimensional Yang-Mills contains two integrable sectors, self-dual and anti-self-dual. Each sector possesses an infinite tower of symmetry charges labeled by a spin $s$. In this work, we propose a change of variables which generalizes the $S$-algebra symmetry charges when the two chiralities interact and simplifies the analysis and resolution of the YM equations of motion. In terms of these charges, the Yang-Mills equations acquire a triangular structure in the spin grading. This formulation naturally lends itself to a new type of perturbative expansion in two independent parameters, $g$ and $\\bar{g}$, associated with the two chiralities. The triangular structure of the equations allows us to organize the perturbative construction of the full theory as a succession of linear problems around its integrable sectors, in terms of $g,\\bar{g}$. In particular, in the limit $g\\to 0$, we reveal two charge aspects. One is associated with the $S$-algebra charge and the other with the ASD curvature. We prove that the bound in the degree in $\\bar{g}$ of the $S$-algebra charge aspects generalizes to all orders in the $g$-expansion. From this perspective, the new higher-spin variables provide a coordinate system in field space in which classical integrability becomes an organizing principle for their nonlinear dynamics.",
+  "title": "Higher-Spin Charge Aspects beyond Self-Dual Yang-Mills"
  }
 }
