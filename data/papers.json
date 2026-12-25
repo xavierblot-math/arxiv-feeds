@@ -12158,5 +12158,104 @@
   "seen": "2026-12-24T13:18:16.760427+00:00",
   "summary": "Four-dimensional Yang-Mills contains two integrable sectors, self-dual and anti-self-dual. Each sector possesses an infinite tower of symmetry charges labeled by a spin $s$. In this work, we propose a change of variables which generalizes the $S$-algebra symmetry charges when the two chiralities interact and simplifies the analysis and resolution of the YM equations of motion. In terms of these charges, the Yang-Mills equations acquire a triangular structure in the spin grading. This formulation naturally lends itself to a new type of perturbative expansion in two independent parameters, $g$ and $\\bar{g}$, associated with the two chiralities. The triangular structure of the equations allows us to organize the perturbative construction of the full theory as a succession of linear problems around its integrable sectors, in terms of $g,\\bar{g}$. In particular, in the limit $g\\to 0$, we reveal two charge aspects. One is associated with the $S$-algebra charge and the other with the ASD curvature. We prove that the bound in the degree in $\\bar{g}$ of the $S$-algebra charge aspects generalizes to all orders in the $g$-expansion. From this perspective, the new higher-spin variables provide a coordinate system in field space in which classical integrability becomes an organizing principle for their nonlinear dynamics.",
   "title": "Higher-Spin Charge Aspects beyond Self-Dual Yang-Mills"
+ },
+ "2612.39813": {
+  "announce": "new",
+  "authors": [
+   "Alexey Sharapov",
+   "Evgeny Skvortsov"
+  ],
+  "cats": [
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "r-spin"
+   ]
+  },
+  "id": "2612.39813",
+  "link": "https://arxiv.org/abs/2612.39813",
+  "matched": [
+   "r-spin"
+  ],
+  "seen": "2026-12-25T13:07:23.873900+00:00",
+  "summary": "We show that the vertices of chiral higher-spin gravity are related by shuffle identities that are similar to the Kleiss--Kuijf shuffle relations and imply an additional $C_\\infty$ structure on the underlying $A_\\infty$-algebra. Together with cyclicity, these relations leave just one independent vertex at each order in the interactions. We show that turning on the cosmological constant in the theory corresponds to an abelian Drinfeld twist and deforms the shuffle relations into their braided counterparts. In the dual description, the vertices are indicator functions of maximally concave polygons. The consistency conditions for the interactions then take a simple geometric form.",
+  "title": "Algebra and Geometry of Higher-Spin Interactions"
+ },
+ "2612.40466": {
+  "announce": "cross",
+  "authors": [
+   "Kohei Kanada",
+   "Tatsuhiro Misumi"
+  ],
+  "cats": [
+   "cond-mat.quant-gas",
+   "hep-th",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.40466",
+  "link": "https://arxiv.org/abs/2612.40466",
+  "matched": [
+   "resurgence"
+  ],
+  "seen": "2026-12-25T13:07:23.873900+00:00",
+  "summary": "We study the stationary states of the one-dimensional Gross-Pitaevskii equation in the linear trap $V=F|x|$ by use of resurgence theory and the exact WKB analysis. In the Thomas-Fermi limit the states with different numbers of nodes have the same leading-order density profile away from the dark solitons, and their tails outside the cloud, measured from the edge of each cloud, differ only by exponentially small amounts. We show how these small differences are amplified toward the trap center by a mode growing over the healing length, giving rise to dark solitons and determining the chemical potential $\\mu(N)$. In this trap the equation reduces to the second Painlev\\'e equation, and the expansion around the Thomas-Fermi profile is a divergent series in $\\hbar$, which forms a two-parameter transseries together with exponentially small terms. The parameters are fixed by the boundary condition at the trap center and the decay outside the cloud, the latter being expressed in terms of the Stokes multipliers of the associated linear problem. The sum over all powers of the growing mode gives the profile of the dark soliton. At fixed particle number, the leading correction to the chemical potential is of order $\\hbar^2$ for the ground state, while each dark soliton raises it by the same amount at order $\\hbar$. We determine the coefficient of $\\hbar^2$ analytically for $n\\leq2$ solitons and numerically for $3\\leq n\\leq5$. For $n=0$ and $n=1$ we obtain the $\\hbar$ expansion of $\\mu(N)$ to high orders and the leading exponentially small corrections. The same Stokes constant governs the factorial growth of the coefficients in both series. Finally we find six instability windows of the one-soliton state in the symmetric trap in the computed range, located at the crossings of the soliton oscillation with collective modes, while the same state above an atomic mirror is stable.",
+  "title": "Resurgence and exact WKB analysis for the Gross-Pitaevskii equation in a linear trap"
+ },
+ "2612.40500": {
+  "announce": "new",
+  "authors": [
+   "Yunfan He",
+   "Zhuoke Yang"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "Givental",
+    "cohomological field theory"
+   ]
+  },
+  "id": "2612.40500",
+  "link": "https://arxiv.org/abs/2612.40500",
+  "matched": [
+   "Givental",
+   "cohomological field theory"
+  ],
+  "seen": "2026-12-25T13:07:23.873900+00:00",
+  "summary": "We realize the descendant integrals of every semisimple cohomological field theory over $\\mathbb{C}$ with a flat unit as categorical enumerative invariants for all stable $(g,n)$ with $n\\geq 1$. Our construction starts from a product of Clifford algebras. A change of splitting of the noncommutative Hodge filtration implements the $R$-matrix action in Givental-Teleman reconstruction. Using the divisor equation of Shen and Tu, we show that varying the higher multiplications produces the translation required to preserve the flat unit.",
+  "title": "Categorical enumerative invariants and semisimple cohomological field theories"
+ },
+ "2612.41102": {
+  "announce": "new",
+  "authors": [
+   "Kefeng Liu",
+   "Ziran Liu",
+   "Shing-Tung Yau"
+  ],
+  "cats": [
+   "math.DG",
+   "hep-th"
+  ],
+  "feeds": {
+   "ag": [
+    "Kefeng Liu"
+   ]
+  },
+  "id": "2612.41102",
+  "link": "https://arxiv.org/abs/2612.41102",
+  "matched": [
+   "Kefeng Liu"
+  ],
+  "seen": "2026-12-25T13:07:23.873900+00:00",
+  "summary": "A closed connected Riemannian manifold $(M^m,g)$, $m\\ge2$, admits an isometric totally geodesic hypersurface embedding in a complete manifold of positive sectional curvature without boundary if and only if it has a connected cover of degree $1$ or $2$ diffeomorphic to $S^m$ on which the lifted metric can be joined to a round metric through positively curved metrics. For $n\\ge6$, the homotopy sphere $D^n\\cup_\\varphi(-D^n)$ admits a positively curved metric with a closed embedded totally geodesic hypersurface if and only if the unit round metric $q$ on $S^{n-1}$ can be joined to $\\varphi^*q$ through positively curved metrics. If $[\\varphi]\\ne0$ in $\\Theta_n$, every such path contains a metric with global pinching ratio at most $1/4-\\epsilon_n$, where $\\epsilon_n>0$ depends only on $n$. In the space of positively curved metrics on $S^6$ with global pinching ratio greater than $1/4-\\epsilon_7$, exactly $28$ path components contain round metrics.",
+  "title": "Totally Geodesic Hypersurfaces and Paths of Positively Curved Metrics"
  }
 }

@@ -4,7 +4,15 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:31:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:07:48 +0000</lastBuildDate>
+    <item>
+      <title>Totally Geodesic Hypersurfaces and Paths of Positively Curved Metrics</title>
+      <link>https://arxiv.org/abs/2612.41102</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41102</guid>
+      <pubDate>Fri, 25 Dec 2026 13:07:23 +0000</pubDate>
+      <author>Kefeng Liu, Ziran Liu, Shing-Tung Yau</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Ziran Liu, Shing-Tung Yau&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG, hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A closed connected Riemannian manifold $(M^m,g)$, $m\ge2$, admits an isometric totally geodesic hypersurface embedding in a complete manifold of positive sectional curvature without boundary if and only if it has a connected cover of degree $1$ or $2$ diffeomorphic to $S^m$ on which the lifted metric can be joined to a round metric through positively curved metrics. For $n\ge6$, the homotopy sphere $D^n\cup_\varphi(-D^n)$ admits a positively curved metric with a closed embedded totally geodesic hypersurface if and only if the unit round metric $q$ on $S^{n-1}$ can be joined to $\varphi^*q$ through positively curved metrics. If $[\varphi]\ne0$ in $\Theta_n$, every such path contains a metric with global pinching ratio at most $1/4-\epsilon_n$, where $\epsilon_n&amp;gt;0$ depends only on $n$. In the space of positively curved metrics on $S^6$ with global pinching ratio greater than $1/4-\epsilon_7$, exactly $28$ path components contain round metrics.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.41102"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds</title>
       <link>https://arxiv.org/abs/2612.38690</link>
