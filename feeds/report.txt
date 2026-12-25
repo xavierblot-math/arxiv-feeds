@@ -1,15 +1,9 @@
-Last run: 2026-12-25 13:07 UTC
+Last run: 2026-12-25 22:30 UTC
 Announcements downloaded: 310 (0 category feeds failed)
-New papers stored this run: 4
+New papers stored this run: 0
 
 ag             |  100 items |   1 new this run
 amplituhedron  |    8 items |   0 new this run
 broad          |  147 items |   0 new this run
 mathphys       |   40 items |   0 new this run
 topics         |  237 items |   3 new this run
-
-Matched this run:
-  Givental, cohomological field theory     | Categorical enumerative invariants and semisimple cohomological field 
-  resurgence                               | Resurgence and exact WKB analysis for the Gross-Pitaevskii equation in
-  r-spin                                   | Algebra and Geometry of Higher-Spin Interactions
-  Kefeng Liu                               | Totally Geodesic Hypersurfaces and Paths of Positively Curved Metrics

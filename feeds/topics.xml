@@ -4,14 +4,14 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Fri, 25 Dec 2026 13:07:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:30:42 +0000</lastBuildDate>
     <item>
-      <title>Categorical enumerative invariants and semisimple cohomological field theories</title>
-      <link>https://arxiv.org/abs/2612.40500</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.40500</guid>
+      <title>Algebra and Geometry of Higher-Spin Interactions</title>
+      <link>https://arxiv.org/abs/2612.39813</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39813</guid>
       <pubDate>Fri, 25 Dec 2026 13:07:23 +0000</pubDate>
-      <author>Yunfan He, Zhuoke Yang</author>
-      <description>&lt;p&gt;&lt;b&gt;Yunfan He, Zhuoke Yang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Givental, cohomological field theory · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We realize the descendant integrals of every semisimple cohomological field theory over $\mathbb{C}$ with a flat unit as categorical enumerative invariants for all stable $(g,n)$ with $n\geq 1$. Our construction starts from a product of Clifford algebras. A change of splitting of the noncommutative Hodge filtration implements the $R$-matrix action in Givental-Teleman reconstruction. Using the divisor equation of Shen and Tu, we show that varying the higher multiplications produces the translation required to preserve the flat unit.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.40500"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <author>Alexey Sharapov, Evgeny Skvortsov</author>
+      <description>&lt;p&gt;&lt;b&gt;Alexey Sharapov, Evgeny Skvortsov&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We show that the vertices of chiral higher-spin gravity are related by shuffle identities that are similar to the Kleiss--Kuijf shuffle relations and imply an additional $C_\infty$ structure on the underlying $A_\infty$-algebra. Together with cyclicity, these relations leave just one independent vertex at each order in the interactions. We show that turning on the cosmological constant in the theory corresponds to an abelian Drinfeld twist and deforms the shuffle relations into their braided counterparts. In the dual description, the vertices are indicator functions of maximally concave polygons. The consistency conditions for the interactions then take a simple geometric form.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.39813"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Resurgence and exact WKB analysis for the Gross-Pitaevskii equation in a linear trap</title>
@@ -22,12 +22,12 @@
       <description>&lt;p&gt;&lt;b&gt;Kohei Kanada, Tatsuhiro Misumi&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: resurgence · cond-mat.quant-gas, hep-th, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the stationary states of the one-dimensional Gross-Pitaevskii equation in the linear trap $V=F|x|$ by use of resurgence theory and the exact WKB analysis. In the Thomas-Fermi limit the states with different numbers of nodes have the same leading-order density profile away from the dark solitons, and their tails outside the cloud, measured from the edge of each cloud, differ only by exponentially small amounts. We show how these small differences are amplified toward the trap center by a mode growing over the healing length, giving rise to dark solitons and determining the chemical potential $\mu(N)$. In this trap the equation reduces to the second Painlev\&amp;#x27;e equation, and the expansion around the Thomas-Fermi profile is a divergent series in $\hbar$, which forms a two-parameter transseries together with exponentially small terms. The parameters are fixed by the boundary condition at the trap center and the decay outside the cloud, the latter being expressed in terms of the Stokes multipliers of the associated linear problem. The sum over all powers of the growing mode gives the profile of the dark soliton. At fixed particle number, the leading correction to the chemical potential is of order $\hbar^2$ for the ground state, while each dark soliton raises it by the same amount at order $\hbar$. We determine the coefficient of $\hbar^2$ analytically for $n\leq2$ solitons and numerically for $3\leq n\leq5$. For $n=0$ and $n=1$ we obtain the $\hbar$ expansion of $\mu(N)$ to high orders and the leading exponentially small corrections. The same Stokes constant governs the factorial growth of the coefficients in both series. Finally we find six instability windows of the one-soliton state in the symmetric trap in the computed range, located at the crossings of the soliton oscillation with collective modes, while the same state above an atomic mirror is stable.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.40466"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Algebra and Geometry of Higher-Spin Interactions</title>
-      <link>https://arxiv.org/abs/2612.39813</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39813</guid>
+      <title>Categorical enumerative invariants and semisimple cohomological field theories</title>
+      <link>https://arxiv.org/abs/2612.40500</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40500</guid>
       <pubDate>Fri, 25 Dec 2026 13:07:23 +0000</pubDate>
-      <author>Alexey Sharapov, Evgeny Skvortsov</author>
-      <description>&lt;p&gt;&lt;b&gt;Alexey Sharapov, Evgeny Skvortsov&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: r-spin · hep-th · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We show that the vertices of chiral higher-spin gravity are related by shuffle identities that are similar to the Kleiss--Kuijf shuffle relations and imply an additional $C_\infty$ structure on the underlying $A_\infty$-algebra. Together with cyclicity, these relations leave just one independent vertex at each order in the interactions. We show that turning on the cosmological constant in the theory corresponds to an abelian Drinfeld twist and deforms the shuffle relations into their braided counterparts. In the dual description, the vertices are indicator functions of maximally concave polygons. The consistency conditions for the interactions then take a simple geometric form.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.39813"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <author>Yunfan He, Zhuoke Yang</author>
+      <description>&lt;p&gt;&lt;b&gt;Yunfan He, Zhuoke Yang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Givental, cohomological field theory · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We realize the descendant integrals of every semisimple cohomological field theory over $\mathbb{C}$ with a flat unit as categorical enumerative invariants for all stable $(g,n)$ with $n\geq 1$. Our construction starts from a product of Clifford algebras. A change of splitting of the noncommutative Hodge filtration implements the $R$-matrix action in Givental-Teleman reconstruction. Using the divisor equation of Shen and Tu, we show that varying the higher multiplications produces the translation required to preserve the flat unit.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.40500"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>A Unified Approach to Asymptotics Beyond All Orders: I. Renormalizing the Rainbow</title>
