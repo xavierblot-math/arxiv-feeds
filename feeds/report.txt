@@ -1,9 +1,9 @@
-Last run: 2026-12-25 22:30 UTC
-Announcements downloaded: 310 (0 category feeds failed)
+Last run: 2026-12-26 12:29 UTC
+Announcements downloaded: 0 (0 category feeds failed)
 New papers stored this run: 0
 
-ag             |  100 items |   1 new this run
+ag             |  100 items |   0 new this run
 amplituhedron  |    8 items |   0 new this run
 broad          |  147 items |   0 new this run
 mathphys       |   40 items |   0 new this run
-topics         |  237 items |   3 new this run
+topics         |  237 items |   0 new this run
