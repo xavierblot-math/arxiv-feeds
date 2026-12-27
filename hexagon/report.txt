@@ -1,0 +1,8 @@
+Last run with changes: 2026-12-27 15:33 UTC
+Works read: 2400 (INCOMPLETE, will retry)
+New works stored: 2
+Items in the feed: 2 (store: 2)
+
+Matched this run (100 most recent at most):
+  2026-12-27 | Givental                                 | [IA] The Loop-Floer conjecture: the projective case
+  2026-12-26 | Gromov-Witten                            | [mixte] Degree-two Gopakumar--Vafa invariants of local curves in arbitrary gen

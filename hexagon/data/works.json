@@ -1,0 +1,57 @@
+{
+ "2612.08298": {
+  "arxiv": null,
+  "authors": [
+   "Yexu Xing"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.08298",
+  "link": "https://hexagonmath.org/abs/2612.08298v1",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "origin": "mixed",
+  "pages": 13,
+  "pdf": "https://hexagonmath.org/pdf/2612.08298v1",
+  "seen": "2026-12-26T09:25:19.036000+00:00",
+  "summary": "Building on the work of Ben Davison and Naoki Koseki, we compute the degree-two Maulik--Toda invariants of local curves in every base genus $g \\geq 2$. We fix a smooth projective curve $C$ and take the total space of a general rank-two bundle $N$ with determinant $\\omega_C$. Integrating the spectral-curve contributions over weighted Abel fibres gives the nearby term, including the contribution of reducible curves. Presenting $N$ with quotient line bundles of consecutive degrees then gives two parity identities that determine the full GV polynomial. It agrees with the local Gromov--Witten prediction of Bryan and Pandharipande. For special extension classes, the coefficient in GV genus $g$ can change sign.",
+  "title": "Degree-two Gopakumar--Vafa invariants of local curves in arbitrary genus",
+  "tools": [],
+  "understanding": "some"
+ },
+ "2612.08970": {
+  "arxiv": null,
+  "authors": [
+   "Nero Budur"
+  ],
+  "cats": [
+   "math.SG",
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "Givental"
+   ]
+  },
+  "id": "2612.08970",
+  "link": "https://hexagonmath.org/abs/2612.08970v1",
+  "matched": [
+   "Givental"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 77,
+  "pdf": "https://hexagonmath.org/pdf/2612.08970v1",
+  "seen": "2026-12-27T03:28:15.299000+00:00",
+  "summary": "We prove the Loop-Floer conjecture for projective varieties. For a smooth projective complex variety $M$ with a polarized simple normal crossings boundary $D$, the canonical deformation of the cup product constructed from formal loops in $M\\setminus D$ recovers the small quantum cohomology algebra of $M$ over the completed monoid algebra of effective numerical curve classes.\n\nWe give three applications to mirror symmetry. We prove a formal-loop analogue of Givental's prediction, recovering the small quantum connection in all divisor directions, the small $J$-function and all genus-zero two-point descendant invariants in nonzero curve classes from a single rotation-equivariant incidence operator.\n\nFor $M$ Fano with maximal anticanonical boundary $D$ and smooth loop mirror of the complement, we prove in arbitrary dimension a version of the Jacobian ring prediction of Gross, Hacking and Keel. Over the torus of boundary coefficients we identify small quantum cohomology with the Jacobian algebras of both the loop potential and the Gross--Siebert potential, matching each boundary divisor with the corresponding theta summand.\n\nFinally, under the same hypotheses, we prove the graded algebra prediction of Borman, Sheridan and Varolgunes\nfor the derived critical locus of the potential defined by symplectic caps. Using also the affine Loop-Floer comparison, we identify this potential with the loop potential up to an additive constant.",
+  "title": "The Loop-Floer conjecture: the projective case",
+  "tools": [],
+  "understanding": "some"
+ }
+}
