@@ -27,3 +27,12 @@ Virasoro | math.AG
 Virasoro constraint
 Virasoro conjecture
 Virasoro operator
+moduli of curves
+moduli space of curves
+moduli spaces of curves
+moduli stack of curves
+of stable curves
+pointed curves
+marked curves
+M_g,n | math.AG,math-ph
+Mbar_g,n | math.AG,math-ph
