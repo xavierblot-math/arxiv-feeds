@@ -793,5 +793,33 @@
   "title": "The Loop-Floer conjecture: the projective case",
   "tools": [],
   "understanding": "some"
+ },
+ "2612.09514": {
+  "arxiv": null,
+  "authors": [
+   "Zackary Loevseth"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "topological recursion"
+   ]
+  },
+  "id": "2612.09514",
+  "link": "https://hexagonmath.org/abs/2612.09514v1",
+  "matched": [
+   "topological recursion"
+  ],
+  "origin": "mixed",
+  "pages": 9,
+  "pdf": "https://hexagonmath.org/pdf/2612.09514v1",
+  "seen": "2026-12-27T18:09:37.453000+00:00",
+  "summary": "We give a computer-assisted proof of the balancing inequality for pure genus-zero Witten 6-spin descendants with arbitrary remaining insertions. In the normalization of Liu, Wei and Xu, the known inequalities for exponent gap at least three and signed label difference at most three leave one ordered label pair at order six. We prove the missing transfer from exponents $(p,p+2)$ to $(p+1,p+1)$ for labels $(4,0)$, uniformly in $p\\ge0$. Topological recursion reduces the problem to primary backgrounds; matrix derivative identities and a two-step parity-dependent cone establish coefficientwise positivity through finite exact polynomial certificates. The certificates are independently reproducible and impose no upper bound on the number of insertions. The result, together with the cited inequalities, establishes Conjecture 1.2 of Liu–Wei–Xu at genus zero and order six. Positive equality occurs at arbitrarily large codimension. No higher-genus, general-spin, or mixed-insertion assertion is made.",
+  "title": "Balancing genus-zero Witten 6-spin descendant numbers",
+  "tools": [],
+  "understanding": "all",
+  "withdrawn": false
  }
 }

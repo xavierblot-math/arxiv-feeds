@@ -4,7 +4,15 @@
     <title>Hexagon – Authors and keywords</title>
     <link>https://hexagonmath.org</link>
     <description>Hexagon works (personal feed)</description>
-    <lastBuildDate>Sun, 27 Dec 2026 16:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:07:14 +0000</lastBuildDate>
+    <item>
+      <title>[mixed] Balancing genus-zero Witten 6-spin descendant numbers</title>
+      <link>https://hexagonmath.org/abs/2612.09514v1</link>
+      <guid isPermaLink="false">hexagon:2612.09514</guid>
+      <pubDate>Sun, 27 Dec 2026 18:09:37 +0000</pubDate>
+      <author>Zackary Loevseth</author>
+      <description>&lt;p&gt;&lt;b&gt;Zackary Loevseth&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: full · 9 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: topological recursion · math.AG&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give a computer-assisted proof of the balancing inequality for pure genus-zero Witten 6-spin descendants with arbitrary remaining insertions. In the normalization of Liu, Wei and Xu, the known inequalities for exponent gap at least three and signed label difference at most three leave one ordered label pair at order six. We prove the missing transfer from exponents $(p,p+2)$ to $(p+1,p+1)$ for labels $(4,0)$, uniformly in $p\ge0$. Topological recursion reduces the problem to primary backgrounds; matrix derivative identities and a two-step parity-dependent cone establish coefficientwise positivity through finite exact polynomial certificates. The certificates are independently reproducible and impose no upper bound on the number of insertions. The result, together with the cited inequalities, establishes Conjecture 1.2 of Liu–Wei–Xu at genus zero and order six. Positive equality occurs at arbitrarily large codimension. No higher-genus, general-spin, or mixed-insertion assertion is made.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.09514v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.09514v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[AI] The Loop-Floer conjecture: the projective case</title>
       <link>https://hexagonmath.org/abs/2612.08970v1</link>
