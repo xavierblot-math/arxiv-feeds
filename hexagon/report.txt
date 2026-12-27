@@ -1,5 +1,30 @@
-Last run with changes: 2026-12-27 15:44 UTC
-Works read: 2400 (stopped by the site: KeyError('pdf'))
-Still to read: works before 2026-12-24 (the next run continues)
-New works stored: 0
-Items in the feed: 2 (store: 2)
+Last run with changes: 2026-12-27 15:55 UTC
+Works read: 9104
+Still to read: nothing
+New works stored: 23
+Items in the feed: 25 (store: 25)
+
+Matched this run (100 most recent at most):
+  2026-12-18 | marked curves                            | [AI] Uniqueness of the Moonshine Vertex Operator Algebra via Paired Correla
+  2026-12-18 | Gromov-Witten                            | [AI] The Loop-Floer conjecture
+  2026-12-18 | moduli space of curves                   | [mixed] Grothendieck–Katz Conjecture Proved in Every Rank for Generic Curves o
+  2026-12-18 | Gromov-Witten                            | [AI] Positive formulas for mixed quantum Schubert products and equivariant 
+  2026-12-17 | moduli spaces of curves                  | [AI] The algebraic geometry of Alexander Grothendieck and its development. 
+  2026-12-17 | Dawei Chen                               | [mixed] Rigid curves in projective space
+  2026-12-15 | Gromov-Witten                            | [AI] The Gromov–Witten/Donaldson–Thomas correspondence for primary insertio
+  2026-12-15 | Gromov-Witten                            | [AI] Hu's special correlator for even-dimensional intersections of two quad
+  2026-12-15 | Maximilian Schimpf                       | [AI] Failure of upper semicontinuity for Rouquier and diagonal dimensions
+  2026-12-15 | Gromov-Witten, Xin Wang                  | [AI] The Refined Conifold Gap for Local P^2
+  2026-12-14 | Maximilian Schimpf                       | [AI] Rouquier dimension of regular schemes
+  2026-12-13 | Nitin K. Chidambaram, Sergey Shadrin, Vi | [AI] The Borot-Eynard Conjecture for Twist and Odd Double Twist Knots
+  2026-12-11 | M_g,n                                    | [mixed] A Complete Classification of Kazhdan's Property (T) and Virtual First 
+  2026-12-11 | Hodge integral                           | [mixed] Effective Quantitative Oort–Torelli, Hyperelliptic, and Prym Unlikely 
+  2026-12-09 | Leo Herr                                 | [AI] Lapointe's positivity conjecture with one distinguished variable
+  2026-12-05 | moduli space of curves                   | [AI] Rationality Of The Moduli Space Of Curves Of Genus Nine
+  2026-11-30 | Thomas Lam                               | [mixed] The amplituhedron is a ball
+  2026-11-25 | Gromov-Witten                            | [AI] Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dede
+  2026-11-25 | resurgence                               | [AI] Resurgence of the squeezed Kerr oscillator: tunnel splittings, Kummer 
+  2026-11-23 | resurgence                               | [AI] Resurgence of the finite-$N$ Curie--Weiss model: metastability, the sp
+  2026-10-17 | M_g,n, of stable curves                  | [AI] The fifteenth cohomology of moduli spaces of stable curves
+  2026-09-30 | Lauren Williams                          | [human] Signed seeds and G-gradings on cluster algebras
+  2026-09-01 | Johannes Schmitt, moduli space of curves | [AI] Strict negativity and non-vanishing of Chen--Larson hypergeometric coe

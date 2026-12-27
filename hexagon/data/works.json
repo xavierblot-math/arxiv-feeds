@@ -1,4 +1,744 @@
 {
+ "2609.00001": {
+  "arxiv": null,
+  "authors": [
+   "Johannes Schmitt"
+  ],
+  "cats": [
+   "math.AG",
+   "cs.AI",
+   "math.AC"
+  ],
+  "feeds": {
+   "ag": [
+    "Johannes Schmitt"
+   ],
+   "topics": [
+    "moduli space of curves",
+    "tautological relation"
+   ]
+  },
+  "id": "2609.00001",
+  "link": "https://hexagonmath.org/abs/2609.00001v1",
+  "matched": [
+   "Johannes Schmitt",
+   "moduli space of curves",
+   "tautological relation"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 52,
+  "pdf": "https://hexagonmath.org/pdf/2609.00001v1",
+  "seen": "2026-09-01T13:22:34.635000+00:00",
+  "summary": "Chen and Larson study tautological classes on the strata of holomorphic\nabelian differentials, where they predict a vanishing result.  Using known\ntautological relations on the moduli space of curves, they reduce this\nprediction to the non-vanishing of certain coefficients of a quotient of\nhypergeometric generating series, treating the residue classes\n$g\\equiv0,2\\pmod3$ and $g\\equiv1\\pmod3$ through two separate series; they verify\nthe non-vanishing by computer for small genus.\n\nWe prove it in general: in both cases the relevant coefficient is non-vanishing\nfor every genus and every stratum, and in the first case it has, more strongly,\na uniform strict sign.  Along the way we correct an error in the Chen--Larson\nderivation of the $g\\equiv1\\pmod3$ series, where a constant of the underlying\nrelation of Ionel had inadvertently been changed.\n\nThe paper falls into two parts.  Part~I gives the mathematical proofs; Part~II\ndocuments the Lean~4 and Mathlib formalization --- whose only non-standard trust\nassumption is the compiler invoked by \\code{native\\_decide} for the large finite\ncomputations --- together with the long-horizon, multi-model generative-AI\nprocess that produced the proofs, exposed false intermediate routes, and\nuncovered the error in the printed Proposition~5.2 relation noted above.",
+  "title": "Strict negativity and non-vanishing of Chen--Larson hypergeometric coefficients",
+  "tools": [
+   "GPT-5.5 Pro",
+   "codex CLI",
+   "Claude Opus 4.8",
+   "Claude Fable 5"
+  ],
+  "understanding": null,
+  "withdrawn": false
+ },
+ "2609.00138": {
+  "arxiv": "2610.03612",
+  "authors": [
+   "Lauren Williams",
+   "Alan Yan"
+  ],
+  "cats": [
+   "math.CO",
+   "math.RA"
+  ],
+  "feeds": {
+   "amplituhedron": [
+    "Lauren Williams"
+   ]
+  },
+  "id": "2609.00138",
+  "link": "https://hexagonmath.org/abs/2609.00138v1",
+  "matched": [
+   "Lauren Williams"
+  ],
+  "origin": "human",
+  "pages": 47,
+  "pdf": "https://hexagonmath.org/pdf/2609.00138v1",
+  "seen": "2026-09-30T00:51:24.262000+00:00",
+  "summary": "The theory of cluster algebras is closely connected to the theory of total positivity; indeed, the desire to better understand total positivity was one of the main motivations for Fomin and Zelevinsky’s introduction of cluster algebras [FZ02]. In particular, any cluster variety whose coordinate ring has a cluster structure has a natural notion of positive part: the subset of the variety where all cluster variables are positive. In this paper, we explain that there are other signed cells contained in cluster varieties that are equally natural from a cluster-theoretic point of view. These come from signed seeds, which can be thought of as a Z/2Z-grading on cluster variables, and which were introduced in [EZLP+ 23] in the context of the amplituhedron. More generally, given any abelian group G, we introduce the notion of a G-graded seed for a cluster algebra, which is a way of assigning elements of G to each cluster variable which is compatible with the cluster structure. When G is the multiplicative group {−1, 1}, this recovers the above notion of signed seed; when G = C∗ , this recovers the notion of cluster automorphism group [GSV10] or cluster dilation group [NS26]; and when G = Zd , this recovers the notion of graded cluster algebra studied by Grabowski-Launois [GL14], Grabowski [Gra15] and Gekhtman-Shapiro-Vainshtein [GSV10, Section\n5.2] (which had previously appeared in special cases in work of Fomin-Zelevinsky [FZ07]). The examples we study include the space of square matrices, symmetric matrices, skew-symmetric matrices, positroid varieties, and amplituhedron tiles. We also connect this notion to tropical mutation when G = R or Z.",
+  "title": "Signed seeds and G-gradings on cluster algebras",
+  "tools": [],
+  "understanding": "all",
+  "withdrawn": false
+ },
+ "2610.00267": {
+  "arxiv": null,
+  "authors": [
+   "zeming sun",
+   "guoxiong gao",
+   "shurui liu"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "M_g,n",
+    "of stable curves"
+   ]
+  },
+  "id": "2610.00267",
+  "link": "https://hexagonmath.org/abs/2610.00267v2",
+  "matched": [
+   "M_g,n",
+   "of stable curves"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 124,
+  "pdf": "https://hexagonmath.org/pdf/2610.00267v2",
+  "seen": "2026-10-17T22:20:49.516000+00:00",
+  "summary": "We determine the fifteenth cohomology of the moduli stack of stable curves $\\overline{\\mathcal{M}}_{g,n}$\nin every genus $g$ and number of markings $n$, with its symmetric-group action, by providing explicit\nmultiplicity formulas for its simple constituents. We also prove the generalized Hodge conjecture in this case.\nThe main result of this paper was obtained using the Pharos system. The author has reviewed the arguments and developed an understanding of the proof. On the basis of this review, the author believes the paper to be correct.",
+  "title": "The fifteenth cohomology of moduli spaces of stable curves",
+  "tools": [
+   "ChatGPT GPT-6 Astra",
+   "Pharos"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2611.00950": {
+  "arxiv": null,
+  "authors": [
+   "Shankar Sivarajan"
+  ],
+  "cats": [
+   "math-ph",
+   "math.CA",
+   "math.CV"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2611.00950",
+  "link": "https://hexagonmath.org/abs/2611.00950v1",
+  "matched": [
+   "resurgence"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 12,
+  "pdf": "https://hexagonmath.org/pdf/2611.00950v1",
+  "seen": "2026-11-23T22:13:44.042000+00:00",
+  "summary": "We give a resurgent description of the Curie--Weiss (mean-field Ising) model at finite $N$ below the critical temperature in a magnetic field. We argue, modulo the standard identification of lateral thimble integrals with lateral Borel sums, that the partition function is the sum of exactly two sectors, the stable and the metastable phase. Each sector's $1/N$ series is factorially divergent, with its Borel singularity at its own free-energy barrier, and the two Stokes discontinuities cancel. As a result, the median Borel sums of the two series reproduce the exact partition function, which we confirm numerically to a relative error below $10^{-28}$ at $N=150$. Lateral resummation of the metastable series gives the imaginary part of the metastable free energy, with Langer's factor $\\tfrac12$ appearing as a half-thimble.\n\nAt distance $\\delta$ below the spinodal field, the metastable singularity approaches the origin as $\\tfrac{16}{3}\\delta^{3/2}/\\sqrt{\\Phi_0'''(x_s)}$, where $\\Phi_0(x)$ is the mean-field free-energy functional in the up-spin fraction $x$ and $x_s$ is the spinodal point. There we construct the two-point Chester--Friedman--Ursell uniform expansion, in which both lateral sums become $(\\Bi\\pm\\ii\\Ai)$ and $(\\Bi'\\pm\\ii\\Ai')$ combinations with contour-independent coefficients. Tested against an exact Hubbard--Stratonovich representation of the metastable sector, the sixth-order uniform expansion achieves a relative error below $7\\times10^{-20}$ at $N=3200$ across the tested values $\\zeta_{\\mathrm{lin}}\\in\\{0.5,1,2,3,5\\}$ of the linearized Airy variable.\n\nOn the imaginary-field axis, an anti-Stokes line, the resummed two-phase transseries reproduces the exact Lee--Yang zeros at $N=40$, with absolute errors below $2.5\\times10^{-18}$ for the zero nearest the real axis and below $3\\times10^{-28}$ for the four farthest ones. The zero at fixed filling $s=(k+\\tfrac12)\\pi/N$ has a divergent $1/N$ expansion. We determine its first two coefficients by integral inversion and in closed form, express the third in terms of the next Laplace coefficient, and compute the series through order $N^{-30}$. Pad\\'e poles of its Borel transform numerically approach the complex barrier action $\\mathcal{A}$, where $\\operatorname{Im}\\mathcal{A} = s$ by construction. Its Borel--Pad\\'e sum reproduces the exact zeros with absolute errors decreasing from $4\\times10^{-9}$ at $N=24$ to $2\\times10^{-34}$ at $N=328$; from $N\\approx200$ onward, truncation at order $N^{-30}$ is the limiting factor.",
+  "title": "Resurgence of the finite-$N$ Curie--Weiss model: metastability, the spinodal, and Lee--Yang zeros",
+  "tools": [],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2611.01004": {
+  "arxiv": null,
+  "authors": [
+   "Shankar Sivarajan"
+  ],
+  "cats": [
+   "math-ph",
+   "math.CA",
+   "quant-ph"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2611.01004",
+  "link": "https://hexagonmath.org/abs/2611.01004v1",
+  "matched": [
+   "resurgence"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 11,
+  "pdf": "https://hexagonmath.org/pdf/2611.01004v1",
+  "seen": "2026-11-25T01:02:48.114000+00:00",
+  "summary": "The squeezed (two-photon-driven) Kerr oscillator $H=a^{\\dagger2}a^2-\\epsilon_2(a^{\\dagger2}+a^2)-\\Delta a^\\dagger a$, in units of the Kerr constant, underlies the Kerr-cat qubit. Its two wells at $a=\\pm\\alpha$, $\\alpha^2=\\epsilon_2+\\Delta/2$, carry doublets of nearly degenerate cat states. We give the resurgent structure of these doublets at fixed detuning $\\Delta$ as $\\epsilon_2\\to\\infty$. The splitting of the $n$th doublet is\n\\[\nE_{\\mathrm{odd},n}-E_{\\mathrm{even},n}=\\frac{8\\epsilon_2(4\\epsilon_2)^{2n-\\Delta/2}\\,\\ee^{-2\\epsilon_2}}{n!\\,\\Gamma(n-\\Delta/2)}\\,\\big(1+O(\\epsilon_2^{-1})\\big).\n\\]\nIn the Bargmann representation, the factor $1/\\Gamma(n-\\Delta/2)$ is a Kummer connection coefficient, and its zeros are the known exact degeneracies at $\\Delta=2m\\ge 2n$. At fixed $\\Delta$ and leading order, the known large-detuning WKB formula is the same expression with $\\Gamma(1+\\Delta/2)$ replaced by its Stirling approximation. The Rayleigh--Schr\\\"odinger series of each level in $1/\\alpha^2$, computed exactly through order $150$, diverges as $\\Gamma(j+4n-\\Delta)4^{-j}$ with the prefactor fixed by the splitting, and converges at $\\Delta=2$ for $n=0$. The median Borel sum of the $n=0$ series reproduces the center of the exact ground doublet up to a real two-instanton term, which a quantization condition obtained from the same matching predicts at leading order. Finally, the corrections $1+k_1/\\epsilon_2+k_2/\\epsilon_2^2+\\cdots$ to the splitting obey a relation of Dunne--\\\"Unsal type with the perturbative energies: the predicted closed forms---for $k_1$ in $n$ and $\\Delta$ (checked for $n\\le2$ and at $(n,\\Delta)=(3,2)$), $k_2$ (checked for $n\\le2$), and $k_3$ (checked for $n=0$)---agree with the values extracted from exact splittings, including $k_2$ for $n=2$ and $k_3$ for $n=0$, which were not used to find the relation. With three correction terms, the formula agrees with exact diagonalization to a relative error below $2\\times10^{-5}$ for $-1\\le\\Delta\\le3$ at $\\epsilon_2\\ge10$ (including the limit at the exact zeros), and below $2\\times10^{-4}$ for $-1\\le\\Delta\\le11$ at $\\epsilon_2=30$.",
+  "title": "Resurgence of the squeezed Kerr oscillator: tunnel splittings, Kummer connection, and a perturbative/non-perturbative relation",
+  "tools": [],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2611.01018": {
+  "arxiv": null,
+  "authors": [
+   "Floris Alderliefste"
+  ],
+  "cats": [
+   "cs.CC",
+   "math.NT",
+   "math.AG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2611.01018",
+  "link": "https://hexagonmath.org/abs/2611.01018v2",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 16,
+  "pdf": "https://hexagonmath.org/pdf/2611.01018v2",
+  "seen": "2026-11-25T02:56:08.117000+00:00",
+  "summary": "In 1996 Koiran proved, assuming the generalized Riemann hypothesis (GRH), that deciding whether a system of polynomial equations with integer coefficients has a complex solution (Hilbert's Nullstellensatz, HN) is in the Arthur-Merlin class AM, hence in the second level of the polynomial hierarchy. GRH enters his proof through one estimate, a count of the primes modulo which an irreducible integer polynomial has a root. We show that this estimate, with exponent $7/8+\\varepsilon$ in place of $1/2$, follows in two lines from the effective Chebotarev theorem in B. Hu's preprint on the zero-free half-plane $\\Re s>7/8$, and that Koiran's proof then runs with primes of an explicit, polynomial bit length. Any zero-free half-plane $\\Re s>\\theta$, $\\theta<1$, common to all Dedekind zeta functions suffices, for instance $\\Re s>31/32$ of Cureton and Thorner: the estimate is then Frei, Sofos and Widmer's effective Chebotarev theorem, as Baldwin and Sivek used it for one polynomial in work on 3-manifold recognition, and the step to AM is Proposition 17.2 of our paper hexagon:2611.00987. So HN is in AM granted Hu's theorem or that of Cureton and Thorner. Both are unrefereed preprints of October 2026, and for both a Lean formalization is reported. Rojas and Zhu proved in 2018 that a far narrower zero-free region already puts the dimension problem, hence HN, in $\\mathrm P^{\\mathrm{NP}^{\\mathrm{NP}}}$. Through published reductions that use GRH only via Koiran's theorem, the dimension problem and the parametric Nullstellensatz are then in AM, vanishing of Schubert coefficients is in AM $\\cap$ coAM in types $A$-$D$, so it is not NP-hard unless the polynomial hierarchy collapses to its second level, nonvanishing of three-pointed Gromov-Witten invariants of genus zero of partial flag varieties is in AM, and homogeneous systems of parameters are constructible in $\\mathrm{FP}^{\\Sigma_2^{\\mathrm P}}$. We also reduce to the Nullstellensatz, with no hypothesis, four problems of geometric invariant theory for representations of connected reductive groups: whether a vector lies in the null cone, whether two orbit closures intersect, whether an orbit is not closed, and whether a point lies outside the moment polytope of a vector. Andrews, Garg and Schost placed HN in the counting hierarchy with no hypothesis, and by a theorem of Meiburg the four problems are in that class as well; granted a half-plane they are in AM, which is contained in it. For the intersection of orbit closures this bears on a question of Lysikov and Walter.",
+  "title": "Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran",
+  "tools": [
+   "GPT-6 Astra (ChatGPT Pro mode)",
+   "Claude Opus 5.5 (effort high and max)",
+   "Claude Fable 5.2 (effort max)"
+  ],
+  "understanding": "none",
+  "withdrawn": false
+ },
+ "2611.01514": {
+  "arxiv": null,
+  "authors": [
+   "Thomas Lam"
+  ],
+  "cats": [
+   "math.CO",
+   "math.GT"
+  ],
+  "feeds": {
+   "amplituhedron": [
+    "Thomas Lam"
+   ]
+  },
+  "id": "2611.01514",
+  "link": "https://hexagonmath.org/abs/2611.01514v2",
+  "matched": [
+   "Thomas Lam"
+  ],
+  "origin": "mixed",
+  "pages": 10,
+  "pdf": "https://hexagonmath.org/pdf/2611.01514v2",
+  "seen": "2026-11-30T22:45:49+00:00",
+  "summary": "We show that the tree amplituhedron for the physical case $m= 4$ is a closed ball.",
+  "title": "The amplituhedron is a ball",
+  "tools": [
+   "ChatGPT"
+  ],
+  "understanding": "all",
+  "withdrawn": false
+ },
+ "2612.00492": {
+  "arxiv": null,
+  "authors": [
+   "Vlado Vojdanovski"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "moduli space of curves"
+   ]
+  },
+  "id": "2612.00492",
+  "link": "https://hexagonmath.org/abs/2612.00492v1",
+  "matched": [
+   "moduli space of curves"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 8,
+  "pdf": "https://hexagonmath.org/pdf/2612.00492v1",
+  "seen": "2026-12-05T04:16:08+00:00",
+  "summary": "We prove that the coarse moduli space of smooth complex curves of genus nine is rational. Starting with Mukai’s realization by linear sections of the Lagrangian Grassmannian, we use the radical of an alternating form to reduce the quotient to four-dimensional subspaces of Sym2 C3 ⊕ Sym2(C3)∗. The two projections of such a subspace give a family of isomorphisms between rank-four bundles. A determinant twist and a Cayley transformation identify the moduli field with a purely transcendental extension of degree sixteen of an eight-dimensional finite-group invariant field. A permutation representation of S4 o C2 makes this latter field rational after adjoining eight variables, completing the proof.",
+  "title": "Rationality Of The Moduli Space Of Curves Of Genus Nine",
+  "tools": [],
+  "understanding": "all",
+  "withdrawn": false
+ },
+ "2612.00932": {
+  "arxiv": null,
+  "authors": [
+   "Milo Becthloff Weising",
+   "Leo Herr",
+   "Daniel Orr"
+  ],
+  "cats": [
+   "math.CO",
+   "math.AC",
+   "math.AG",
+   "math.QA",
+   "math.RT"
+  ],
+  "feeds": {
+   "ag": [
+    "Leo Herr"
+   ]
+  },
+  "id": "2612.00932",
+  "link": "https://hexagonmath.org/abs/2612.00932v1",
+  "matched": [
+   "Leo Herr"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 31,
+  "pdf": "https://hexagonmath.org/pdf/2612.00932v1",
+  "seen": "2026-12-09T14:15:28+00:00",
+  "summary": "We prove the one-distinguished-variable case of Lapointe's positivity conjecture. We identify the modified partially symmetric Macdonald polynomial with the graded character of a fiber of the bundle of marked colorings on a parabolic flag Hilbert scheme. We construct a parabolic Demazure flag on this fiber, so that Lapointe's coefficients are the graded multiplicities of its quotients. The proof uses a splitting theorem of Guo, Kang, Su and Xiong and a matrix factorization on the locus where the marked point lies in the support of the smaller subscheme.",
+  "title": "Lapointe's positivity conjecture with one distinguished variable",
+  "tools": [
+   "Claude Fable",
+   "Codex",
+   "SageMath",
+   "Macaulay2"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.01220": {
+  "arxiv": null,
+  "authors": [
+   "Dave Goel"
+  ],
+  "cats": [
+   "math.AG",
+   "math.NT"
+  ],
+  "feeds": {
+   "topics": [
+    "Hodge integral"
+   ]
+  },
+  "id": "2612.01220",
+  "link": "https://hexagonmath.org/abs/2612.01220v2",
+  "matched": [
+   "Hodge integral"
+  ],
+  "origin": "mixed",
+  "pages": 26,
+  "pdf": "https://hexagonmath.org/pdf/2612.01220v2",
+  "seen": "2026-12-11T08:15:40+00:00",
+  "summary": "Based on the pure Shimura Zilber–Pink and height theorems announced in December 2026 by Alpöge and an anonymous collaborator (whose statements are public while proofs await release), we prove explicit computable bounds for special subvarieties and atypical intersections in A_g. Instantiating the formalism on sp_{2g}(Z) via compact-factor centroid stripping, arithmetic rigidity descent to level 3, and non-asymptotic Hodge-integral and Negativity-Lemma degree bounds, we obtain explicit genus-only bounds on the number, complexity, and witnessed endomorphism-suborder discriminants of all maximal special and optimal subvarieties in T_g-bar (g ≥ 4), H_g-bar (g ≥ 3), and P_g-bar (g ≥ 6), on CM discriminants of isolated CM points, and on canonical polarized isotypic splitting degrees at 0-dimensional optimal points and Hodge-generic points of positive-dimensional optimal subvarieties, alongside uniform subpolynomial counts, polynomial splitting bounds for k-parameter families over K containing ζ, and integer-size coordinate height bounds.",
+  "title": "Effective Quantitative Oort–Torelli, Hyperelliptic, and Prym Unlikely Intersections",
+  "tools": [],
+  "understanding": "none",
+  "withdrawn": false
+ },
+ "2612.01223": {
+  "arxiv": null,
+  "authors": [
+   "Wenchang Yang"
+  ],
+  "cats": [
+   "math.GT",
+   "math.AG",
+   "math.GR"
+  ],
+  "feeds": {
+   "topics": [
+    "M_g,n"
+   ]
+  },
+  "id": "2612.01223",
+  "link": "https://hexagonmath.org/abs/2612.01223v1",
+  "matched": [
+   "M_g,n"
+  ],
+  "origin": "mixed",
+  "pages": 44,
+  "pdf": "https://hexagonmath.org/pdf/2612.01223v1",
+  "seen": "2026-12-11T09:15:37+00:00",
+  "summary": "Let $\\operatorname{Mod}(\\Sigma_{g,n})$ be the mapping class group of a closed oriented surface of genus $g$ with $n$ marked points. We completely classify when $\\operatorname{Mod}(\\Sigma_{g,n})$ has Kazhdan's property (T) and when its virtual first Betti number vanishes: for $g\\ge 1$ and $n\\ge 0$, both hold if and only if $g\\ge 5$. In particular, Ivanov's conjecture and the Putman–Wieland conjecture hold for all $g\\ge 5$ and $n\\ge 0$.\n\nFor $g\\ge 5$, we show that every closed finite-energy holomorphic $1$-form on $\\mathcal{M}_{g,n}$ with values in a unitary local system vanishes, via test curves on $\\overline{\\mathcal{M}}_{g,n}$ and Keel's Atiyah-class obstruction on a curve of genus $g-3$. Conversely, we construct finite-index normal subgroups of $\\operatorname{Mod}(\\Sigma_4)$ and $\\operatorname{Mod}(\\Sigma_3)$ with first Betti number at least $162$ and $12$, respectively, using an $81$-dimensional Heisenberg-type affine representation and theta gradients on Kondō's ball quotient.",
+  "title": "A Complete Classification of Kazhdan's Property (T) and Virtual First Betti Numbers for Mapping Class Groups",
+  "tools": [],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.01810": {
+  "arxiv": null,
+  "authors": [
+   "Vincent Bouchard",
+   "Nitin Kumar Chidambaram",
+   "Alexander Hock",
+   "Sergey Shadrin"
+  ],
+  "cats": [
+   "math-ph",
+   "math.AG",
+   "math.GT",
+   "math.MP"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Nitin K. Chidambaram",
+    "Sergey Shadrin",
+    "Vincent Bouchard"
+   ],
+   "topics": [
+    "topological recursion"
+   ]
+  },
+  "id": "2612.01810",
+  "link": "https://hexagonmath.org/abs/2612.01810v1",
+  "matched": [
+   "Nitin K. Chidambaram",
+   "Sergey Shadrin",
+   "Vincent Bouchard",
+   "topological recursion"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 139,
+  "pdf": "https://hexagonmath.org/pdf/2612.01810v1",
+  "seen": "2026-12-13T22:45:41+00:00",
+  "summary": "Borot and Eynard conjectured that the $q$-difference equation of the coloured Jones polynomials of a knot annihilates the non-perturbative topological-recursion wave function of its A-polynomial curve $C$. We make this conjecture precise for hyperbolic knots under stated hypotheses, and we prove it, in this form, for two infinite families of two-bridge knots. The central tool is a quotient theorem, which holds for any compact Riemann surface with functions $x,y$ and an involution $\\iota$ such that $\\iota^*x=x^{-1}$ and $\\iota^*y=y^{-1}$, and for a quotient $C'=C/\\iota$ of any genus. Under genericity assumptions on the ramification, non-perturbative topological recursion on $C$, at a theta characteristic lifted from $C'$, pushes forward to non-perturbative topological recursion on $C'$ with $c=x+x^{-1}$ and $y'=\\log y/(x-x^{-1})$. The proof rests on a uniqueness theorem for determinantal solutions of the loop equations, and it extends to Bessel vertices at double poles of $c$. For knots, $\\iota$ is the Weyl involution and $C'$ is birational to the geometric component of the $\\text{PSL}_2(\\mathbb{C})$ character variety. We define a base divisor $D_K$ on $C'$ from the adjoint Reidemeister torsion, which also fixes the theta characteristic, and state the conjecture on $C'$; by the quotient theorem it is equivalent to the statement on $C$. We then prove the conjecture for the hyperbolic twist knots $K_p=J(2,2p)$, $p\\ne0,1$, and for the double twist knots $K(2,p)=J(3,2p)$, $p\\ne0,\\pm1$ ($6_2$, $7_3$, $8_2$, $\\dots$), which we call odd double twist knots. For both families the character variety is rational and is the critical curve of a multiple sum for the coloured Jones polynomial (Masbaum; Lovejoy--Osburn), and we show that the formal saddle-point expansion of this sum is the genus-zero wave function. For $K(2,p)$ this needs Bessel vertices at the double poles of $c$, and a Bessel normal form for the saddle-point expansion at these points. The identification of the base divisor with $D_K$ uses a finite exact computation. All statements concern formal series in $\\hbar$; the asymptotic expansion of the coloured Jones polynomials themselves is not addressed.",
+  "title": "The Borot-Eynard Conjecture for Twist and Odd Double Twist Knots",
+  "tools": [
+   "Claude Opus 5.5",
+   "Claude Fable 5.2",
+   "ChatGPT Astra 6.2",
+   "ChatGPT Astra 6.3"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.01889": {
+  "arxiv": null,
+  "authors": [
+   "Maximilian Schimpf",
+   "Xianyu Hu"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Maximilian Schimpf"
+   ]
+  },
+  "id": "2612.01889",
+  "link": "https://hexagonmath.org/abs/2612.01889v1",
+  "matched": [
+   "Maximilian Schimpf"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 27,
+  "pdf": "https://hexagonmath.org/pdf/2612.01889v1",
+  "seen": "2026-12-14T14:01:16+00:00",
+  "summary": "We propose a proof that the Rouquier dimension of a regular separated scheme of\nfinite type over a field equals its Krull dimension. The proof uses a cyclic trace on a possibly\nsingular compactification. For an arbitrary regular Noetherian scheme of finite dimension $d$,\nwe obtain the upper bound $d^2 + 2d$ and construct integral separated examples with an ample\nline bundle attaining this bound in every positive dimension.",
+  "title": "Rouquier dimension of regular schemes",
+  "tools": [
+   "ChatGPT 6.3 Astra Pro"
+  ],
+  "understanding": "none",
+  "withdrawn": false
+ },
+ "2612.02205": {
+  "arxiv": null,
+  "authors": [
+   "xin wang"
+  ],
+  "cats": [
+   "math.AG",
+   "math.MP"
+  ],
+  "feeds": {
+   "ag": [
+    "Xin Wang"
+   ],
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.02205",
+  "link": "https://hexagonmath.org/abs/2612.02205v1",
+  "matched": [
+   "Gromov-Witten",
+   "Xin Wang"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 29,
+  "pdf": "https://hexagonmath.org/pdf/2612.02205v1",
+  "seen": "2026-12-15T04:16:33+00:00",
+  "summary": "We prove the conifold gap for the connected, unmarked, positive-degree refined Gromov--Witten potentials of local \\(\\PP^2\\). For independent formal equivariant weights \\(a,b\\) and total genus \\(g\\ge2\\), the entire polar part in the conifold polarization is \\(\\beta_{2g-2}(a,b)T^{2-2g}\\), where \\(T\\) is the rescaled vanishing period and \\(\\beta_{2g-2}\\) is the Barnes double Gamma coefficient. The remainder is holomorphic in every refined sector, including those with both refinement indices positive. At infinitely many weight ratios, we cut the stable graphs and express their potentially singular contributions in terms of cubic Hodge potentials. Order bounds and an integer-time vanishing theorem leave the time-constant term as the only possible source of poles. An exact period identity and the cubic Hodge coefficient formula identify its contribution with the Barnes term. Polynomial interpolation gives the result for independent weights.",
+  "title": "The Refined Conifold Gap for Local P^2",
+  "tools": [],
+  "understanding": "all",
+  "withdrawn": false
+ },
+ "2612.02244": {
+  "arxiv": null,
+  "authors": [
+   "Maximilian Schimpf",
+   "Xianyu Hu"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Maximilian Schimpf"
+   ]
+  },
+  "id": "2612.02244",
+  "link": "https://hexagonmath.org/abs/2612.02244v1",
+  "matched": [
+   "Maximilian Schimpf"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 7,
+  "pdf": "https://hexagonmath.org/pdf/2612.02244v1",
+  "seen": "2026-12-15T05:46:16+00:00",
+  "summary": "For each $n\\geq 2$ we construct a smooth proper family of ordinary algebras\nover the affine line in which both the Rouquier dimension and the diagonal\ndimension drop from $n$ to $1$ at the origin. We rescale multiplication on\nthe radical of the Beilinson algebra of $\\PP^n$. The resulting family admits\na geometric realization as the right orthogonal to a relative exceptional\ncollection of line bundles. For a drop from $2$ to $1$ we also give a direct\nconstruction on threefolds, using a rank-two bundle on $\\PP^1\\times\\PP^1$.",
+  "title": "Failure of upper semicontinuity for Rouquier and diagonal dimensions",
+  "tools": [
+   "Codex 6.3 Astra Pro"
+  ],
+  "understanding": "none",
+  "withdrawn": false
+ },
+ "2612.02387": {
+  "arxiv": null,
+  "authors": [
+   "Christopher D. Long"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.02387",
+  "link": "https://hexagonmath.org/abs/2612.02387v1",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 10,
+  "pdf": "https://hexagonmath.org/pdf/2612.02387v1",
+  "seen": "2026-12-15T16:45:28+00:00",
+  "summary": "Let $X$ be a smooth intersection of two quadrics of dimension $2n$ over the complex numbers. We prove that the genus-zero, degree-$n$ Gromov–Witten invariant with one insertion of each of Hu's $2n+3$ primitive coordinate classes is $(-1)^n/2$. The proof gives a recursion that changes the sign when the dimension increases by two. We repeat a ruling difference in a degeneration to two quadrics and use an integral class of degree one to fix the sign of the specialization. A second degeneration and torus localization reduce the calculation to a single exceptional fiber and a descendant integral in dimension $2n-2$.",
+  "title": "Hu's special correlator for even-dimensional intersections of two quadrics",
+  "tools": [],
+  "understanding": "none",
+  "withdrawn": false
+ },
+ "2612.02543": {
+  "arxiv": null,
+  "authors": [
+   "Qiyuan Gu"
+  ],
+  "cats": [
+   "math.AG",
+   "math.SG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.02543",
+  "link": "https://hexagonmath.org/abs/2612.02543v3",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 36,
+  "pdf": "https://hexagonmath.org/pdf/2612.02543v3",
+  "seen": "2026-12-15T23:15:34+00:00",
+  "summary": "We prove the Gromov–Witten/Donaldson–Thomas correspondence of Maulik, Nekrasov, Okounkov and Pandharipande for primary insertions on every smooth projective complex threefold. For every nonzero curve class the reduced ideal sheaf series is the Laurent expansion of a rational function of \\(q\\). After normalization the substitution \\(-q=e^{\\mathrm{i}u}\\) gives the Gromov–Witten series. More generally, we prove that the same relation holds between the pushforwards of the virtual classes to the space of one-cycles, as conjectured by Maulik, Oblomkov, Okounkov and Pandharipande. We prove the corresponding statements for stable pairs and, using results of Doan, Ionel, Walpuski and Zinger, the Gopakumar–Vafa form of the stable pair invariants conjectured by Pandharipande and Thomas. The proof has two main steps. We deform the complex structure near the supports of the cycles. For every nonzero curve class, the image of each cohomology class on the cycle space in the Grothendieck group of one-cycles has a representative supported on cycles whose components all have nonnegative first Chern number. We also construct reduced Donaldson–Thomas invariants for compactly supported classes on spaces of cycles in open threefolds, by canceling the points away from the curve before virtual integration. These results reduce the correspondence to the anti-diagonal equivariant theory of local curves.",
+  "title": "The Gromov–Witten/Donaldson–Thomas correspondence for primary insertions on smooth projective threefolds",
+  "tools": [
+   "ChatGPT GPT-6.3 Astra",
+   "Claude Opus 5.5",
+   "Lean 4"
+  ],
+  "understanding": "none",
+  "withdrawn": false
+ },
+ "2612.03006": {
+  "arxiv": null,
+  "authors": [
+   "Floris Alderliefste"
+  ],
+  "cats": [
+   "math.NT",
+   "math.GR",
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "moduli spaces of curves"
+   ]
+  },
+  "id": "2612.03006",
+  "link": "https://hexagonmath.org/abs/2612.03006v1",
+  "matched": [
+   "moduli spaces of curves"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 992,
+  "pdf": "https://hexagonmath.org/pdf/2612.03006v1",
+  "seen": "2026-12-17T19:05:35.560000+00:00",
+  "summary": "Book III, Tome A of a series that develops the algebraic geometry in Alexander Grothendieck's manuscripts; Book III takes its title from his Long March through Galois Theory (1981). This tome treats the profinite Grothendieck-Teichmüller group $\\widehat{\\mathrm{GT}}$ and its action on the fundamental groups of the tower of moduli spaces of curves. Among its results: the arithmetic subgroup realizes the full joint rational Kummer and based pro-two images of $\\widehat{\\mathrm{GT}}$; Willwacher's characteristic-two theorem yields integral graded Ihara freeness and the marked free product $C_2*_{\\mathrm{pro}\\text{-}2}\\mathbb{Z}_2$; in the integral homogeneous lattice of degree $2r+1$, for $r\\geq1$, the depth-one coefficient ideal is $2^{2r-2-v_2(r)}\\mathbb{Z}_2$; Schreier's method, the Lochak-Schneps braid normalization, Ihara's Kummer cocycle and Kronecker-Weber give explicit arithmetic quotients, finite-cover congruences and a cup-product-plus-Bockstein primitive; Magnus coefficients, Lazard Lie rings and Artin substitutions prove relative abelian vanishing for the class-four and class-five actions, and quadratic restriction to the arithmetic kernel is surjective; and every element of $\\widehat{\\mathrm{GT}}$ satisfies Nakamura's relation IV, which answers Lochak's question whether that relation is redundant, using theorems of Herfort-Ribes, Maclachlan-Harvey and Boggi-Zalesskii. The full relative abelian factor $R/\\overline{[G,R](R\\cap H)}$ remains open: its vanishing is not proved. A section New findings lists the results with the pages of their proofs.",
+  "title": "The algebraic geometry of Alexander Grothendieck and its development. Book III, Tome A: The Long March through Galois Theory. Teichmüller groupoids, the Grothendieck-Teichmüller group and the Galois action on the tower",
+  "tools": [
+   "GPT-6 Astra (ChatGPT Pro mode)",
+   "Claude Fable 5.2 (effort max)",
+   "Claude Opus 5.5 (effort max and high)"
+  ],
+  "understanding": "none",
+  "withdrawn": false
+ },
+ "2612.03283": {
+  "arxiv": null,
+  "authors": [
+   "Dawei Chen"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Dawei Chen"
+   ]
+  },
+  "id": "2612.03283",
+  "link": "https://hexagonmath.org/abs/2612.03283v1",
+  "matched": [
+   "Dawei Chen"
+  ],
+  "origin": "mixed",
+  "pages": 14,
+  "pdf": "https://hexagonmath.org/pdf/2612.03283v1",
+  "seen": "2026-12-17T08:30:31+00:00",
+  "summary": "We study the theta embeddings of the modular curves $X(29)$, $X(31)$ and $X(37)$ in $\\mathbb{P}^{13}$, $\\mathbb{P}^{14}$ and $\\mathbb{P}^{17}$, respectively. In each case we show that every first-order embedded deformation is induced by a projective transformation. This answers a question of Harris and Morrison on the existence of rigid curves of positive genus. The curves together with their hyperplane bundles give reduced isolated points of universal Brill--Noether loci of pairs, answering a question of Pflueger.",
+  "title": "Rigid curves in projective space",
+  "tools": [
+   "ChatGPT Sol 6.2",
+   "Codex Astra 6.3"
+  ],
+  "understanding": "all",
+  "withdrawn": false
+ },
+ "2612.03557": {
+  "arxiv": null,
+  "authors": [
+   "Matthew Jason Samuel"
+  ],
+  "cats": [
+   "math.CO",
+   "math.AG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.03557",
+  "link": "https://hexagonmath.org/abs/2612.03557v2",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 9,
+  "pdf": "https://hexagonmath.org/pdf/2612.03557v2",
+  "seen": "2026-12-18T00:18:18+00:00",
+  "summary": "We give positive formulas for mixed products of quantum double Schubert polynomials, degree by degree. When the two parameter alphabets agree, the coefficients are genus-zero, three-point equivariant Gromov–Witten invariants. The Peterson–Woodward comparison extends both formulas from complete to partial flags in type A. In the mixed case each summand is a product of distinct differences $y_i-z_j$; in the equivariant case it is a product of distinct roots $y_i-y_j$ with $i>j$. The multiplicities count standard monomials. Both rules use minors of a polynomial matrix $C(s)$ and of the product $MC(1)$. The quantum degree bounds the column degrees of $C(s)$, and the free entries of $M$ index the factors.",
+  "title": "Positive formulas for mixed quantum Schubert products and equivariant Gromov–Witten invariants of partial flag varieties",
+  "tools": [],
+  "understanding": "all",
+  "withdrawn": false
+ },
+ "2612.03669": {
+  "arxiv": null,
+  "authors": [
+   "Dave Goel"
+  ],
+  "cats": [
+   "math.AG",
+   "math.GT"
+  ],
+  "feeds": {
+   "topics": [
+    "moduli space of curves"
+   ]
+  },
+  "id": "2612.03669",
+  "link": "https://hexagonmath.org/abs/2612.03669v2",
+  "matched": [
+   "moduli space of curves"
+  ],
+  "origin": "mixed",
+  "pages": 16,
+  "pdf": "https://hexagonmath.org/pdf/2612.03669v2",
+  "seen": "2026-12-18T06:38:10+00:00",
+  "summary": "We prove the Grothendieck–Katz p-curvature conjecture in every rank r on the generic curve of genus g at least 8r², with arbitrarily many generic punctures. Every algebraic connection of rank r with vanishing p-curvature at almost all primes becomes trivial on a finite étale cover. We impose no hypothesis of semisimplicity, rigidity or geometric origin. This settles the large-genus problem posed by Litt and complements the rank-two theorem of Patel, Shankar and Whang. The same conclusion holds in this range for generic smooth complete intersection curves of every multidegree and generic members of nonhyperelliptic ample linear systems on smooth projective toric surfaces. These families need not dominate the moduli space of curves. We prove that a semisimple complex representation of a surface group in this range has finite image if its traces on nonseparating simple loops form a finite set. Even the loops of winding number zero for any fixed finite spin structure suffice. The key is to recover the entire character from these traces by replacing crossings with disjoint arcs in auxiliary handles. This connects Shankar's theorem on vanishing cycles with the finite-orbit theorem of Landesman and Litt.",
+  "title": "Grothendieck–Katz Conjecture Proved in Every Rank for Generic Curves of Large Genus",
+  "tools": [],
+  "understanding": "none",
+  "withdrawn": false
+ },
+ "2612.03789": {
+  "arxiv": null,
+  "authors": [
+   "Nero Budur"
+  ],
+  "cats": [
+   "math.AG",
+   "math.SG"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ]
+  },
+  "id": "2612.03789",
+  "link": "https://hexagonmath.org/abs/2612.03789v1",
+  "matched": [
+   "Gromov-Witten"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 70,
+  "pdf": "https://hexagonmath.org/pdf/2612.03789v1",
+  "seen": "2026-12-18T07:13:17+00:00",
+  "summary": "We prove the Loop-Floer conjecture formulated in \"Loops and mirrors\". For every smooth complex affine variety of positive dimension, we identify loop cohomology and symplectic cohomology as filtered BV algebras over the rationals. This gives an algebraic description of symplectic cohomology in terms of formal loops, with fusion corresponding to the pair-of-pants\nproduct and source rotation to the Floer BV operator. As a consequence, for positive log Calabi–Yau pairs with maximal boundary, we prove the Gross–Siebert conjecture identifying degree-zero symplectic cohomology with their theta algebra after setting all curve monomials equal to one. We also realize the Frobenius structure prediction of Gross, Hacking and Keel in symplectic cohomology. In the resulting theta basis, logarithmic Gromov–Witten descendants compute the coefficient of the unit in pair-of-pants products. When the compactification is Fano, we recover its regularized quantum period.",
+  "title": "The Loop-Floer conjecture",
+  "tools": [],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.03938": {
+  "arxiv": null,
+  "authors": [
+   "Andrew Riesen"
+  ],
+  "cats": [
+   "math.QA"
+  ],
+  "feeds": {
+   "topics": [
+    "marked curves"
+   ]
+  },
+  "id": "2612.03938",
+  "link": "https://hexagonmath.org/abs/2612.03938v1",
+  "matched": [
+   "marked curves"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 54,
+  "pdf": "https://hexagonmath.org/pdf/2612.03938v1",
+  "seen": "2026-12-18T15:13:23+00:00",
+  "summary": "We prove that every strongly rational holomorphic vertex operator algebra of central charge $24$ with vanishing weight-one space is isomorphic to the Moonshine module. By a theorem of Abe, Lam and Yamada, it suffices to find two orthogonal Ising vectors. On each marked curve we pair the correlation tensor of the given algebra with its counterpart in Moonshine. By controlling the span of these pairs in genus at most nine, we transfer the first nine moments of a finite orbit of Ising vectors in Moonshine to the given algebra before we know whether it contains even one Ising vector. An exchange identity on ten inputs lets us extend the resulting functional to all polynomials and deduce that the Ising equations have solutions. A polynomial of degree seven in the scaled inner product detects two solutions with zero inner product. We then prove that the corresponding Ising vectors are orthogonal.",
+  "title": "Uniqueness of the Moonshine Vertex Operator Algebra via Paired Correlations on Marked Curves",
+  "tools": [],
+  "understanding": "none",
+  "withdrawn": false
+ },
  "2612.08298": {
   "arxiv": null,
   "authors": [
