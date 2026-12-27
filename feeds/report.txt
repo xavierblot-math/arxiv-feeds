@@ -1,7 +1,6 @@
-Last run: 2026-12-27 14:59 UTC
+Last run: 2026-12-27 15:11 UTC
 Announcements downloaded: 0 (0 category feeds failed)
 New papers stored this run: 0
-Cleaned: 42 stored matches removed
 Missed days still to catch up: none
 
 ag             |   62 items |   0 new this run
