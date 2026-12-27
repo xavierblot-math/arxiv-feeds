@@ -2,11 +2,15 @@ name: Update arXiv feeds
 
 on:
   schedule:
-    - cron: "0 6,18 * * *"   # twice a day, 06:00 and 18:00 UTC
-  workflow_dispatch:        # allows a manual "Run workflow" button
+    - cron: "23 */2 * * *"   # every 2 hours, away from the busy start of the hour
+  workflow_dispatch:         # allows a manual "Run workflow" button
 
 permissions:
   contents: write
+
+concurrency:                 # never two runs at the same time
+  group: update-feeds
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -14,6 +18,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # always start from the latest files, even if the run is late
       - name: Build feeds
         run: python3 -u fetch_feeds.py
       - name: Commit feeds
