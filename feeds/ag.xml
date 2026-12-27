@@ -4,7 +4,15 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 27 Dec 2026 14:40:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:50:19 +0000</lastBuildDate>
+    <item>
+      <title>Strongly Positively Curved Homotopy Spheres from Quaternionic Gluing</title>
+      <link>https://arxiv.org/abs/2612.01142</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.01142</guid>
+      <pubDate>Sun, 27 Dec 2026 14:35:36 +0000</pubDate>
+      <author>Kefeng Liu, Ziran Liu, Shing-Tung Yau</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Ziran Liu, Shing-Tung Yau&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG, hep-th · new · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct strongly positively curved metrics on homotopy spheres. The construction applies to compatible quaternionic attaching maps and combines estimates for the modified curvature operator of connection metrics with a gluing theorem preserving strict lower bounds. It realizes the rank-three Milnor--Novikov plumbing image and all homotopy spheres in dimensions seven, eight, and thirteen; in dimensions nine and ten it realizes exactly the classes with vanishing real Dirac index. It also gives an order-two fifteen-sphere and an order-three twenty-three-sphere that do not bound parallelizable manifolds.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.01142"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The asymptotic slopes of $\bar{M}_g$ and $\bar{A}_g$</title>
       <link>https://arxiv.org/abs/2612.02343</link>
@@ -12,14 +20,6 @@
       <pubDate>Sun, 27 Dec 2026 14:35:36 +0000</pubDate>
       <author>Benjamin Bakker, Samuel Grushevsky</author>
       <description>&lt;p&gt;&lt;b&gt;Benjamin Bakker, Samuel Grushevsky&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Samuel Grushevsky · math.AG · new · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the slope of the cone of effective divisors on $\bar{M}_g$ has order $(\log g)^{-2}$, and in particular goes to zero, as $g\to \infty$. For the upper bound, we bound the volumes of divisors $s\lambda-\delta$ using Mirzakhani&amp;#x27;s asymptotics of Weil--Petersson volumes. For the lower bound, we use asymptotic bounds on the moduli of embedded annuli in Riemann surfaces due to Buser--Sarnak to produce analytic test curves via plumbing, and use them to test the pseudo-effectivity of $s\lambda-\delta $. We also improve the known lower bounds for the effective slope of $\bar{A}_g$ stemming from the works of Siegel, Freitag, and Eichler. This shows that the effective slope of $\bar{A}_g$ goes to zero as $g^{-1}$, as $g\to\infty$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.02343"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Invariance of log pluricanonical jump loci in families of compact Kähler manifolds</title>
-      <link>https://arxiv.org/abs/2612.02420</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.02420</guid>
-      <pubDate>Sun, 27 Dec 2026 14:35:36 +0000</pubDate>
-      <author>Zhengyu Hu, Kefeng Liu</author>
-      <description>&lt;p&gt;&lt;b&gt;Zhengyu Hu, Kefeng Liu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG · new · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $p\colon\mathcal X\to S$ be a smooth proper family of connected compact Kähler manifolds $X_t$ over a connected complex manifold. Let $\mathcal B$ be a relative simple normal crossings $\mathbb R$-boundary on $\mathcal X$. For an integer $m\ge1$, let $\mathcal D$ be a line bundle of class $m(K_{\mathcal X/S}+\mathcal B)$ in $\operatorname{Pic}(\mathcal X)\otimes\mathbb R$. For $k\ge1$, let $V_k(t)$ consist of the unitary characters of $X_t$ whose flat line bundles $P$ satisfy $h^0(X_t,\mathcal D_t\otimes P)\ge k$, where $\mathcal D_t=\mathcal D|_{X_t}$. We prove that parallel transport along any path from $s$ to $t$ carries $V_k(s)$ onto $V_k(t)$. Moreover, each $V_k(t)$ is a finite union of translates of complex subtori of $\operatorname{Pic}^0(X_t)$ by torsion characters.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.02420"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory</title>
@@ -30,12 +30,12 @@
       <description>&lt;p&gt;&lt;b&gt;Dawei Chen, Jingyin Huang, Yu Qiu, Fei Yu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Dawei Chen · math.GT, math.AG · cross · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the principal stratum of holomorphic Abelian differentials is not an orbifold $K(\pi, 1)$ for every $g \ge 3$. We provide two proofs using Abel--Jacobi coverings and Smith theory, respectively. We also show that, for $g \ge 7$, its orbifold fundamental group has infinite-dimensional rational homology in degree $2g - 2$, hence is not of type $\operatorname{FP}_{2g - 2}(\mathbb Q)$. Moreover, the principal strata have $2$-torsion in infinitely many higher homotopy groups. Further applications give non-aspherical Abelian and quadratic strata, stability spaces, and discriminant complements of Gorenstein curve singularities. In particular, our results provide counterexamples to the Kontsevich--Zorich conjecture on strata of Abelian differentials and K. Saito&amp;#x27;s conjecture on deformations of complete intersection singularities.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.02401"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Strongly Positively Curved Homotopy Spheres from Quaternionic Gluing</title>
-      <link>https://arxiv.org/abs/2612.01142</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.01142</guid>
+      <title>Invariance of log pluricanonical jump loci in families of compact Kähler manifolds</title>
+      <link>https://arxiv.org/abs/2612.02420</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02420</guid>
       <pubDate>Sun, 27 Dec 2026 14:35:36 +0000</pubDate>
-      <author>Kefeng Liu, Ziran Liu, Shing-Tung Yau</author>
-      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Ziran Liu, Shing-Tung Yau&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.DG, hep-th · new · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct strongly positively curved metrics on homotopy spheres. The construction applies to compatible quaternionic attaching maps and combines estimates for the modified curvature operator of connection metrics with a gluing theorem preserving strict lower bounds. It realizes the rank-three Milnor--Novikov plumbing image and all homotopy spheres in dimensions seven, eight, and thirteen; in dimensions nine and ten it realizes exactly the classes with vanishing real Dirac index. It also gives an order-two fifteen-sphere and an order-three twenty-three-sphere that do not bound parallelizable manifolds.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.01142"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <author>Zhengyu Hu, Kefeng Liu</author>
+      <description>&lt;p&gt;&lt;b&gt;Zhengyu Hu, Kefeng Liu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Kefeng Liu · math.AG · new · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $p\colon\mathcal X\to S$ be a smooth proper family of connected compact Kähler manifolds $X_t$ over a connected complex manifold. Let $\mathcal B$ be a relative simple normal crossings $\mathbb R$-boundary on $\mathcal X$. For an integer $m\ge1$, let $\mathcal D$ be a line bundle of class $m(K_{\mathcal X/S}+\mathcal B)$ in $\operatorname{Pic}(\mathcal X)\otimes\mathbb R$. For $k\ge1$, let $V_k(t)$ consist of the unitary characters of $X_t$ whose flat line bundles $P$ satisfy $h^0(X_t,\mathcal D_t\otimes P)\ge k$, where $\mathcal D_t=\mathcal D|_{X_t}$. We prove that parallel transport along any path from $s$ to $t$ carries $V_k(s)$ onto $V_k(t)$. Moreover, each $V_k(t)$ is a finite union of translates of complex subtori of $\operatorname{Pic}^0(X_t)$ by torsion characters.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.02420"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Totally Geodesic Hypersurfaces and Paths of Positively Curved Metrics</title>

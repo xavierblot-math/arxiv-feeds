@@ -1,24 +1,11 @@
-Last run: 2026-12-27 14:35 UTC
+Last run: 2026-12-27 14:49 UTC
 Announcements downloaded: 0 (0 category feeds failed)
-New papers stored this run: 10
-Caught up: 2026-11-27 (0 announcements)
-Caught up: 2026-12-02 (354 announcements)
+New papers stored this run: 0
+Cleaned: 153 wrong keyword matches removed
 Missed days still to catch up: none
 
-ag             |  104 items |   4 new this run
+ag             |  104 items |   0 new this run
 amplituhedron  |    8 items |   0 new this run
-broad          |  150 items |   3 new this run
-mathphys       |   41 items |   1 new this run
-topics         |  241 items |   4 new this run
-
-Matched this run:
-  tau function                             | Riemann-Hilbert problems for flopping contractions
-  Samuel Grushevsky                        | The asymptotic slopes of $\bar{M}_g$ and $\bar{A}_g$
-  Kefeng Liu                               | Invariance of log pluricanonical jump loci in families of compact Kähl
-  Giulio Ruzza, Marco Bertola              | Integrable kernels on Riemann surfaces, Riemann-Hilbert problems, and 
-  Dawei Chen                               | Non-asphericity of strata of Abelian differentials: fundamental groups
-  r-spin                                   | All colored Motzkin chains are gapped for any area weight t<1
-  KdV, KdV hierarchy, Korteweg-de Vries    | Cosmological spectroscopy: from KdV invariants to universal bounds on 
-  KdV, quantum KdV                         | Jordan blocks of quantum KdV from resonant BLZ polynomials at $c=-2$
-  Kefeng Liu                               | Strongly Positively Curved Homotopy Spheres from Quaternionic Gluing
-  r-spin                                   | Separating the strong field from the mass in gravitational-wave scatte
+broad          |  150 items |   0 new this run
+mathphys       |   41 items |   0 new this run
+topics         |   91 items |   0 new this run
