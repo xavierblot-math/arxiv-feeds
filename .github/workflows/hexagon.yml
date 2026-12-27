@@ -1,0 +1,36 @@
+name: Update Hexagon feed
+
+on:
+  schedule:
+    - cron: "53 */2 * * *"   # every 2 hours, 30 minutes after the arXiv feeds
+  workflow_dispatch:         # allows a manual "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:                 # never two runs at the same time
+  group: update-hexagon
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # always start from the latest files, even if the run is late
+      - name: Build Hexagon feed
+        run: python3 -B -u hexagon/fetch_hexagon.py
+      - name: Commit feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hexagon
+          git diff --cached --quiet || git commit -m "Update Hexagon feed"
+          # try again if the arXiv workflow pushes at the same moment
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
