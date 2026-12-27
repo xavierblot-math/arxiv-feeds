@@ -130,30 +130,6 @@
   "summary": "We prove that the negative $r$-spin tautological relations of Chidambaram--Garcia-Failde--Giacchetto are a consequence of Pixton's $3$-spin relations, for every $r\\ge2$, and deduce that they hold in the tautological Chow ring of $\\overline{\\mathcal{M}}_{g,n}$. In particular, our result for $r=2$ implies that Kazarian--Norbury $K$-relations hold in Chow. The proof factors through two essential parts. The first part shows that the tautological relations arising from Chiodo's class imply the negative $r$-spin relations. This requires an intricate study of limiting behavior of the Givental--Teleman graph contributions. In the second part, we show that the Chiodo relations are a consequence of Pixton's $3$-spin relations as an application of a generalization of Janda's work on tautological relations from CohFTs.",
   "title": "From $3$-spin to Negative $r$-spin: Limits of Cohomological Field Theories and Tautological Relations"
  },
- "2609.37309": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Xueyuan Wan"
-  ],
-  "cats": [
-   "math.DG",
-   "math.CV"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2609.37309",
-  "link": "https://arxiv.org/abs/2609.37309",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-09-30T18:13:06.121723+00:00",
-  "summary": "We construct slope-stable ample rank-two vector bundles on every Hirzebruch surface $\\mathbb{F}_e$ that admit no smooth strongly pseudoconvex Finsler metric with semipositive Kobayashi curvature. These examples give a negative answer to Kobayashi's problem. The same bundles give counterexamples to the smooth strongly pseudoconvex Finsler formulation of Fulton's problem and to the Hartshorne--Schneider conjecture on the convexity of complements. For $e=1$, these counterexamples have a simply connected Fano base that is not a product.",
-  "title": "Stable ample vector bundles without semipositive Kobayashi curvature"
- },
  "2609.37421": {
   "announce": "new",
   "authors": [
@@ -704,30 +680,6 @@
   "summary": "A combination of recent results of Canning--Larson--Payne--Willwacher and Payne--Willwacher is that the motivic Euler characteristic of the moduli space $M_{g,n}$ of nonsingular curves with $n$ markings is polynomial in the Tate motive if and only if $g=0$ or $3g+2n<25$. In the cases when $g\\geq 1$ and $3g+2n<25$, there are $32$ pairs $(g,n)$ where the motivic Euler characteristic has been computed. We compute the motivic Euler characteristic for $9$ more pairs, leaving only $6$ pairs where the motivic Euler characteristic is polynomial but unknown. In genus $4$, we moreover compute the answer when $n=7$, i.e.~the first non-polynomial case.",
   "title": "Motivic Euler characteristics of moduli spaces of curves"
  },
- "2610.10410": {
-  "announce": "new",
-  "authors": [
-   "Zhengyu Hu",
-   "Kefeng Liu",
-   "Xueyuan Wan"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2610.10410",
-  "link": "https://arxiv.org/abs/2610.10410",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-10-08T06:15:55.016533+00:00",
-  "summary": "We prove that every compact connected positive quaternionic--K\\\"ahler manifold of real dimension $4n$ with $n\\ge2$ is isometric to a Wolf space after rescaling the metric by a positive constant. This proves the LeBrun--Salamon conjecture. The proof uses transverse rational curves and the contact structure of the twistor space.",
-  "title": "Transverse rational curves and the LeBrun--Salamon conjecture"
- },
  "2610.10821": {
   "announce": "new",
   "authors": [
@@ -1111,29 +1063,6 @@
   "seen": "2026-10-14T06:26:35.687893+00:00",
   "summary": "We study spectral G\\aa rding elliptic equations on compact K\\\"ahler manifolds. Smooth solvability is equivalent to the existence of a smooth representative in the admissible domain. The concavity theorem for ideal G\\aa rding polynomials gives a fixed concave formulation to which Sz\\'ekelyhidi's second-order argument applies in every degree $2\\le d\\le n$, extending Lin's top-degree solvability theorem. Combined with the numerical criteria of Fu--Li--Zhang--Zhang and Chen--Nie--Xu, this yields a Nakai--Moishezon type criterion for solvability on compact K\\\"ahler manifolds. A solution converts the local ideal G\\aa rding structure into a global Lorentzian structure. Its mixed derivatives give a strict nonlinear Hodge--Riemann hierarchy from the degree of the equation down to degree two, and the homogenization of the intersection polynomial is Lorentzian in nef class directions. Numerical criteria then produce explicit Hodge--Riemann classes, Lefschetz isomorphisms in bidegree $(1,1)$, and weighted Hodge-index inequalities.",
   "title": "Spectral G\\aa rding Elliptic Equations"
- },
- "2610.16697": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Liangdi Zhang"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2610.16697",
-  "link": "https://arxiv.org/abs/2610.16697",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-10-14T06:26:35.687893+00:00",
-  "summary": "For polarized manifolds, we show that semistability for the quantized Mabuchi energy at one fixed finite parameter is equivalent to uniform K-stability and to unique existence of constant scalar curvature K\\\"ahler (cscK) metrics. We obtain sharp comparisons between quantized Mabuchi slopes at different parameters and with the ordinary Mabuchi slope. In the presence of automorphisms, we give an equivariant criterion using torus twists under the vanishing of the Futaki character. The estimates also hold for finite-energy geodesic rays in compact K\\\"ahler classes. On a fixed ruled surface with discrete automorphism group, we construct cscK polarizations with unbounded critical parameters. Their ratios to the $\\alpha$-invariant are also unbounded.",
-  "title": "Sharp parameter gaps for quantized Mabuchi energies and cscK metrics"
  },
  "2610.16818": {
   "announce": "new",
@@ -2174,30 +2103,6 @@
   "summary": "For the first Painlev\\'e equation, we relate three nonlinear Stokes maps associated with a full turn around infinity to modular transformations of the two-parameter tau function through the identity $\\boldsymbol S_\\pi\\circ\\boldsymbol S_0\\circ \\boldsymbol S_{-\\pi}=\\mathsf S\\circ\\mathsf T$. Here the subscripts label Borel directions, while $\\mathsf S$ and $\\mathsf T$ denote the modular generators. Working under the analytic assumptions of the topological recursion and exact WKB constructions, we compare Stokes multipliers of the associated isomonodromy system while tracking the homology basis of its elliptic spectral curve under rotations of the independent variable. For the sectors considered, we identify the known parameter transformation induced by an $8\\pi/5$ rotation with the modular $T$-action and derive a new explicit parameter relation realizing the $S$-action for a $2\\pi/5$ rotation. We also determine the multiplicative factors in the corresponding tau-function relations, including their normalization constants. Together, these results give an explicit realization of single-valuedness after one full turn around infinity for both the Painlev\\'e transcendent and its tau function, with the tau-function prefactors cancelling by Abel's five-term identity for the Rogers dilogarithm.",
   "title": "Resurgence and Modularity in the First Painlev\\'e Equation"
  },
- "2610.38736": {
-  "announce": "new",
-  "authors": [
-   "Zhengyu Hu",
-   "Kefeng Liu",
-   "Xueyuan Wan"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2610.38736",
-  "link": "https://arxiv.org/abs/2610.38736",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-10-30T12:12:46.178835+00:00",
-  "summary": "We prove that every smooth complex projective contact Fano manifold is homogeneous under its connected contact automorphism group. The argument extends and simplifies the incidence method of our earlier proof of the LeBrun--Salamon conjecture. After the classical reductions, balanced transverse rational maps through every point yield tangent sections extending across the nodal boundary. These establish irreducibility and nonlinearity of the general variety of minimal rational tangents associated with contact lines, enabling Hwang's descent theorem to produce global vector fields generating the tangent bundle. Consequences include very ampleness of the contact line bundle, embeddedness of every balanced rational map, K\\\"ahler--Einstein existence, K-polystability, and the LeBrun--Salamon conjecture.",
-  "title": "Transverse rational curves and the homogeneity of contact Fano manifolds"
- },
  "2610.39127": {
   "announce": "new",
   "authors": [
@@ -2553,29 +2458,6 @@
   "summary": "We study correlators of the Jacobi Unitary Ensemble $\\mathbf J(p,q,\\alpha,\\beta,N)$ of Hermitian matrices with spectrum in an arbitrary real interval $[p,q]$. For $(p,q)=(0,1)$, Gisonni, Grava and Ruzza expressed the large-$N$ expansion of the correlators $\\langle\\prod_j \\mathrm{tr}\\,X^{\\lambda_j}\\rangle$ through triple monotone Hurwitz numbers. We extend this genus expansion to arbitrary $p,q$ with $\\alpha/N$ and $\\beta/N$ fixed. Using the Frobenius characteristic map and the idempotent basis of the center of $\\mathbb C[\\mathfrak S_n]$, we also obtain an explicit formula for the Schur--Selberg type integral $\\int_{(p,q)^N}\\chi_\\lambda(x)\\,\\Delta^2(x)\\prod_a (q-x_a)^\\beta (x_a-p)^\\alpha\\,\\mathrm{d}^Nx$ in terms of irreducible characters of the symmetric group and content products. As consequences, we describe the zero-mean ensemble, and we recover, term by term in the genus expansion, the polygon-gluing formula for the Gaussian Unitary Ensemble in the limit $c_A=c_B\\to\\infty$. Structurally, passing from $[0,1]$ to $[p,q]$ leaves the hypergeometric weight of the associated 2D Toda tau function unchanged and only changes the specialization of its second set of times.",
   "title": "Correlators of the Jacobi Unitary Ensemble on a General Interval and Hurwitz Numbers"
  },
- "2611.03536": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Hao Xu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.03536",
-  "link": "https://arxiv.org/abs/2611.03536",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-11-03T13:41:43.763362+00:00",
-  "summary": "We give a proof of a folklore conjecture that a compact K\\\"ahler manifold with the same scalar Laplace spectrum as complex projective space equipped with the Fubini--Study metric is holomorphically isometric to it. More generally, we prove that the spectrum of the Hodge Laplacian in any one fixed degree $p$ determines $\\CP^n$ up to holomorphic isometry among compact connected K\\\"ahler manifolds, for every fixed pair of integers $(p,n)$ with $0\\leq p\\leq n$. Equality of a single Hodge spectrum first forces periodic geodesic flow and the integral cohomology ring of complex projective space. The ordinary first heat coefficient then identifies the total scalar curvature except on a Pell sequence of pairs. For those pairs, a clean wave-trace argument, a Krawtchouk estimate, and a mod-two projective-bundle obstruction determine the geodesic return holonomy. A canonical K\\\"ahler involution recovers a weighted first heat coefficient which is nonzero throughout the exceptional sequence. The Kobayashi--Ochiai theorem and a fixed-class second-heat-coefficient calculation complete the argument.",
-  "title": "A proof of the spectral rigidity for complex projective space"
- },
  "2611.03750": {
   "announce": "new",
   "authors": [
@@ -2623,29 +2505,6 @@
   "seen": "2026-11-04T13:50:29.612692+00:00",
   "summary": "The Thermodynamic Bethe Ansatz (TBA) procedure developed by Yang-Yang provides the free energy functional to be minimized via a variational problem. Their result not only gives the correct thermodynamics, but it also sets the framework for Generalized Hydrodynamics. Originally developed for quantum systems, this procedure has been recently successfully applied to (integrable) classical particle systems. However, this has never been done for classical field theories: no classical derivation has consistently accounted for solitons, breathers, radiation (dispersive modes), and their mutual interactions. We here derive the TBA equations for the Toda chain directly from its inverse scattering transform. This results in solitonic modes interacting with radiation, extending the soliton gas picture. We provide numerical verification of our equations against well established TBA equations in terms of particle modes. We expect the same procedure should apply to KdV, and pure radiative models as defocusing NLS and Sinh-Gordon, while we discuss current limitations in other models such as focusing NLS (and Ablowitz-Ladik) and Sine-Gordon.",
   "title": "Thermodynamic Bethe Ansatz for the Toda chain from inverse scattering transform"
- },
- "2611.04471": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Yang Shen"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.04471",
-  "link": "https://arxiv.org/abs/2611.04471",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-11-04T13:50:29.612692+00:00",
-  "summary": "We prove the algebraicity of period images in arithmetic quotients without using o-minimality. The proof uses infinitesimal neighborhoods and formal algebraization to recover the images and the maps from their algebraic sources. Hodge positivity and an algebraic ampleness criterion yield the Griffiths polarization and quasi-projectivity. For lifted images, we construct Stein neighborhoods and holomorphic matrix realizations of the Hodge filtration. On closed horizontal subspaces, we bound canonical Bergman density below by the Hodge volume form. We compare the Bergman and Griffiths--Schmid metrics near one-parameter boundaries with nontrivial unipotent monodromy and nondegenerate graded period maps, and in all directions near general one- and two-node quintic threefolds. A period surface arising from abelian threefolds shows that the upper metric comparison fails in general.",
-  "title": "Algebraicity, Hodge Gradings, and the Geometry of Period Images"
  },
  "2611.04636": {
   "announce": "new",
@@ -2738,29 +2597,6 @@
   "seen": "2026-11-05T14:03:33.975017+00:00",
   "summary": "Because of the fermion doubling problem, it has been a longstanding challenge to describe a lattice algorithm for studying four-dimensional gauge theories coupled to chiral fermions. Recently, an algorithm to do so has been described by Craig, extending partial results in the previous literature. Here we describe a variant of this algorithm, based on interpolating a lattice gauge field over the continuum (as in Craig's work) and coupling the interpolated gauge field to continuum chiral fermions. The same variant was also proposed recently by Hsu. In any dimension and for any anomaly-free representation, this approach can be implemented on a computer in principle, but not in practice by Monte Carlo methods because the chiral fermion path integral is not positive.",
   "title": "A Note On Lattice Definition of Gauge Theories With Chiral Fermions"
- },
- "2611.05067": {
-  "announce": "new",
-  "authors": [
-   "Ming Li",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.05067",
-  "link": "https://arxiv.org/abs/2611.05067",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-11-04T13:50:29.612692+00:00",
-  "summary": "Let $M$ be a smooth manifold of dimension $n\\ge4$, and let $F$ be a smooth, strongly convex Landsberg metric, regular on the entire slit tangent bundle. We prove that $F$ is Berwald if, at each fixed base point, the Minkowski norm is real-analytic on the entire slit tangent space. The proof rests on two analytic rigidity theorems for a single Minkowski space. The first asserts that, in dimension at least $3$, a real-analytic Minkowski norm whose Hessian metric is flat is induced by an inner product. The second asserts that, in dimension at least $4$, the Hessian metric of a real-analytic Minkowski norm is flat if the entire indicatrix carries a nonzero smooth symmetric quartic form satisfying a twisted Codazzi equation. The quartic form need not be real-analytic, and the second theorem is proved independently of the first. Applying these results to the angular Berwald quartic form shows that the metric is Riemannian on the open set of base points on whose fibres the Berwald curvature is not identically zero. Since every Riemannian metric is Berwald, this set must be empty. No analytic structure, compactness or completeness of the base manifold is assumed, and the metric need not be reversible.",
-  "title": "Fibrewise Real-Analytic Landsberg Metrics in Dimension at Least Four Are Berwald"
  },
  "2611.05216": {
   "announce": "cross",
@@ -3343,30 +3179,6 @@
   "summary": "Which complex classical paths contribute to a real-time Feynman path integral? Picard-Lefschetz theory answers this question with the intersection numbers of the thimbles, which are notoriously hard to compute in infinite dimensions. We show that resurgence provides a practical alternative. We compute the asymptotic series of the real and complex classical paths to high order, with Feynman diagrams and with a transport recursion for the cumulants, and read off the adjacency of the classical paths from the divergent tails of the series with Borel-Pad\\'e methods. The South-East rule then turns adjacency into relevance. For a particle meeting a Rosen-Morse barrier, we identify the relevant complex classical paths in front of and behind the barrier, including the complex path that carries quantum tunnelling, follow ordinary and higher-order Stokes phenomena as the final point moves, and verify the predictions with the exact propagator. The resummed series reproduce the propagator with exponential accuracy. Finally, we outline how the expansion extends to relativistic path integrals governed by a Hamiltonian constraint.",
   "title": "Real-Time Path Integral Resurgence: Which Classical Path Contributes?"
  },
- "2611.12744": {
-  "announce": "new",
-  "authors": [
-   "Zhengyu Hu",
-   "Kefeng Liu",
-   "Yang Shen"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.12744",
-  "link": "https://arxiv.org/abs/2611.12744",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-11-10T14:24:47.875481+00:00",
-  "summary": "We give proofs of Hodge semiampleness and b-semiampleness without using o-minimality. We establish a geometric semiampleness criterion for line bundles on proper algebraic spaces. Let $(X,D)$ be a log smooth pair with $X$ a proper algebraic space. For an integral polarizable pure variation of Calabi--Yau type on $X\\setminus D$ with unipotent local monodromy, let $L$ be its extended highest Hodge line. If $L$ is numerically integrable and has torsion combinatorial monodromy, then $L$ is semiample. We also prove semiampleness of extended Griffiths lines. We construct normal projective period compactifications on which a positive power of the Griffiths line extends to an ample line bundle. As an application, we prove that the moduli b-divisor $\\mathbf{M}$ of a projective lc-trivial fibration over a normal algebraic variety is b-semiample, provided that the generic boundary is effective. Suppose further that the geometric generic pair is klt and its boundary is big, with nonzero coefficients in a fixed finite set $I\\subset(0,1)\\cap\\mathbb{Q}$. Then $c\\mathbf{M}$ is b-Cartier and b-free for an integer $c>0$ depending only on the relative dimension and $I$. We extend b-semiampleness to analogous projective fibrations over normal complex analytic bases, assuming a global relative polarization and an invertible log pluricanonical sheaf pulled back from the base.",
-  "title": "Semiampleness of Hodge line bundles and b-semiampleness of the moduli part"
- },
  "2611.13108": {
   "announce": "new",
   "authors": [
@@ -3585,29 +3397,6 @@
   "seen": "2026-11-13T13:58:33.582090+00:00",
   "summary": "We study the long-time asymptotics of the solution of the Cauchy problem for the defocusing Hirota equation with real step-like initial data. Because of the term $\\alpha(q_{xx}-2|q|^2q)$, the backgrounds rotate in time, and the symmetry $k\\mapsto-k$ of the associated Riemann--Hilbert problem is lost. As a consequence, the branch points $\\pm c_l$ and $\\pm c_r$ become soft edges along different critical lines. We consider the two transition regions in which the edge $-c_r$, respectively $c_l$, becomes soft, namely the $t^{-2/3}$-neighbourhoods of the lines $x/t=-6\\beta c_r^2+2\\alpha c_r$ and $x/t=-6\\beta c_l^2-2\\alpha c_l$. By the Deift--Zhou nonlinear steepest descent method, we show that in both regions the leading correction to the rotating background is of order $t^{-1/3}$ and is a phase correction, in contrast with the order $t^{-2/3}$ known for the defocusing mKdV equation. In the first region, the correction is given by an integral of a solution of the Painlev\\'e XXXIV equation. In the second region, the relevant Painlev\\'e XXXIV model problem reduces to Airy functions, and the correction is a phase shift which is quadratic in $x/t$ and independent of the initial data; in addition, a stationary point of the phase function produces a contribution of order $t^{-1/2}$, which is expressed through parabolic cylinder functions.",
   "title": "Painlev\\'e XXXIV asymptotics for the defocusing Hirota equation with step-like initial data in transition regions"
- },
- "2611.15319": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Liangdi Zhang"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.15319",
-  "link": "https://arxiv.org/abs/2611.15319",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-11-13T13:58:33.582090+00:00",
-  "summary": "On the Fermat quartic K3 surface and the Fermat quintic threefold, we construct K\\\"ahler metrics from explicit rational polynomial potentials and bound their differences from the Ricci-flat metrics in integral tensor norms. For specified compact families of smooth quartic and quintic hypersurfaces near the Fermat hypersurfaces, we give a terminating algorithm that constructs polynomial K\\\"ahler metrics with prescribed pointwise bounds on their differences from the Ricci-flat metrics and on their Ricci forms. The resulting metrics converge to the Ricci-flat metrics in every $C^r$ norm, uniformly in the parameter.",
-  "title": "Polynomial approximations to Calabi--Yau metrics on quartic K3 surfaces and quintic threefolds"
  },
  "2611.15480": {
   "announce": "new",
@@ -3857,30 +3646,6 @@
   "seen": "2026-11-17T15:33:07.975153+00:00",
   "summary": "The propagation of nonlinear long extensional waves in a compressible hyperelastic layer with irregular free surfaces is studied within the framework of finite elasticity. The free surfaces are traction-free and symmetric with respect to the middle plane, and their irregularity changes the local thickness of the layer by a finite amount over distances long compared with the wavelength. In a distinguished limit in which weak nonlinearity, dispersion and the irregularity of the free surfaces appear at the same order, a multiple-scales analysis of the two-dimensional boundary-value problem leads to a Korteweg--de Vries equation with variable coefficients for the longitudinal strain. The irregularity acts on the wave only through the traction-free boundary conditions and changes the balance between nonlinearity and dispersion along the layer. After normalisation, the combined effect of the material and of the geometry is carried by a single variable nonlinear coefficient, whose sign decides whether compressive or tensile solitary waves exist. For special choices of the surface irregularity, the evolution equation reduces to forms known to be integrable, namely the Korteweg--de Vries and cylindrical Korteweg--de Vries equations. For periodically irregular layers of iron and copper and for model materials, numerical solutions show that a localized pulse propagates as a solitary wave, splits into a train of solitary waves or disperses into an oscillatory wave train, depending on the material, while the irregularity of the free surfaces redistributes the amplitudes of the emerging solitary waves.",
   "title": "Nonlinear long extensional waves in an elastic layer with irregular free surfaces"
- },
- "2611.19186": {
-  "announce": "cross",
-  "authors": [
-   "Kefeng Liu",
-   "Liangdi Zhang"
-  ],
-  "cats": [
-   "math.SP",
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.19186",
-  "link": "https://arxiv.org/abs/2611.19186",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-11-17T15:33:07.975153+00:00",
-  "summary": "We construct thin planar domains on which the Dirichlet and the Neumann P\\'olya inequalities both hold strictly. For the neighborhoods of a given finite connected embedded polygonal graph (branches and cycles are allowed) there is a single radius threshold below which both inequalities hold for every eigenvalue index. We also show that every nonempty bounded connected open set in the plane can be approximated, in measure and in the Hausdorff distance, by smooth simply connected domains satisfying both inequalities. Along the same sequence, the first Dirichlet eigenvalue tends to infinity, while each Neumann eigenvalue of fixed positive index tends to zero. In the special case of rectangular frames our estimates lead to explicit sufficient conditions, with no restriction on the aspect ratio.",
-  "title": "P\\'olya inequalities on thin planar networks"
  },
  "2611.19450": {
   "announce": "cross",
@@ -4285,29 +4050,6 @@
   "summary": "We extend Dubrovin's construction of a superpotential from Frobenius manifolds to biflat F-manifolds. The key step in this extension is choosing a flat coordinate of one of the connections studied in [11] and invert this coordinate with respect to the spectral parameter and the construction does not require an invariant metric. Suppose that the manifold has dimension n and that the superpotential admits a holomorphic continuation to n simple critical points with distinct critical values. These values give canonical coordinates, and the residue formulas recover both the product and the flat connection from the superpotential alone. Conversely, under suitable nondegeneracy conditions, a solution of the superpotential equations for a given product defines a biflat F-manifold. For $B_n$ and $G(m,1,n)$ we obtain the whole family of biflat structures from a polynomial superpotential by varying a twisted primary differential. For $G(m,m,n)$ we obtain the natural biflat structure from a Laurent superpotential. Keeping the Laurent polynomial fixed and varying the primary differential gives a new family of flat F-manifolds depending on one parameter. We use the superpotential and the poles of the dual product along the reflecting hyperplanes to prove the conjecture we formulated in [8] for irreducible Coxeter groups and in [10] for well generated complex reflection groups. The conjecture concerns biflat F-structures whose dual connection has the form studied by Dunkl and Kohno. When the reflecting hyperplanes form a single orbit, we identify the biflat structure associated with the flat structure of [24,25,27]. We obtain the remaining families from the polynomial construction for $G(m,1,n)$ and an explicit computation for $F_4$. In every case the first flat structure extends polynomially to the whole quotient, and the biflat structure is defined on the complement of the reflection discriminant.",
   "title": "Superpotentials for F-manifolds and bi-flat F-structures on the orbit spaces of reflection groups"
  },
- "2611.30212": {
-  "announce": "new",
-  "authors": [
-   "Ming Li",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.30212",
-  "link": "https://arxiv.org/abs/2611.30212",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-11-24T17:00:20.234040+00:00",
-  "summary": "We construct families of smooth, strongly convex, non-Berwald Landsberg metrics of zero flag curvature on open subsets of the plane. Each metric is regular in every nonzero tangent direction and is nonreversible. The indicatrices are obtained from the inverse differential of a periodically forced oscillator. The construction is indexed by smooth balanced periodic seeds satisfying a simple characteristic condition at a nonzero initial value. It includes single-frequency seeds of every even frequency at least four, mixtures of interacting frequencies, and seed neighborhoods of arbitrarily large finite dimension within the balanced class. A normalized profile of the canonical Cartan invariant distinguishes fixed seed orbits at sufficiently small amplitudes. In particular, the construction yields countably infinitely many pairwise locally nonhomothetic metrics. The analytic problem is to make the actual return map equal to the identity on an open set of nonzero initial values. We show that exact return on a fixed open set forces three balance equations on the seed. Under a positive drift condition a finite formal approximation gives an arbitrarily high prescribed power of a small amplitude in the return error. We normalize the complete two-branch linearized operator and reduce its scalar part to a real transport direction. A local inverse, followed by an exact correction of the full vector remainder, yields estimates with a fixed loss of derivatives. A smoothing iteration then eliminates the actual return error on a fixed open set of positive radius while retaining the seed as the leading nonlinearity.",
-  "title": "Families of regular non-Berwald Landsberg surfaces"
- },
  "2611.30433": {
   "announce": "cross",
   "authors": [
@@ -4519,29 +4261,6 @@
   "seen": "2026-11-26T16:27:59.812699+00:00",
   "summary": "The main goal of this paper is to study the extension of genus-one BCOV type mirror symmetry for smooth projective varieties with vanishing $c_1(X)$. We show that the naive generalization of the expectation that one can encode genus one Gromov-Witten invariants in the BCOV invariant of the mirror family cannot hold in this setup. We show this by completing the study of these invariants for surfaces. Progress had been made recently by Oberdieck's proof of the Klemm-Mari\\~no conjecture for Enriques surfaces, which can be combined with computations of equivariant analytic torsion by Yoshikawa. We also perform the analogous study for bielliptic surfaces. Both of these cases present a sign issue not present in the known trivial canonical bundle cases, which we show implies that the mirror symmetry predictions cannot hold for varieties with torsion canonical bundle, even up to sign.",
   "title": "Genus one mirror symmetry and surfaces with trivial first Chern class"
- },
- "2611.34933": {
-  "announce": "new",
-  "authors": [
-   "Zhengyu Hu",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.34933",
-  "link": "https://arxiv.org/abs/2611.34933",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-11-26T16:27:59.812699+00:00",
-  "summary": "Let $(X_t,B_t)$ be a smooth proper family of pairs with K\\\"ahler fibres, where the boundary has relative simple normal crossings and real coefficients in $[0,1)$. We show that for every $m\\ge1$, every section of $mK_{X_t}+\\lfloor mB_t\\rfloor$ extends locally over the base. In particular, the log plurigenera are locally constant, and for $B_t=0$ we obtain the deformation invariance of the plurigenera $P_m(X_t)$. Since the total space need not be K\\\"ahler, we run the minimal model program on the central fibre, using the work of Hacon-Wang and Hacon-Xie, and extend its steps over a disc. The obstruction to lifting a jet vanishes along the fixed part determined by the final model, and so it is square-integrable for the weight in the extension theorem of Cao-P\\u{a}un. As an application, if the adjoint is pseudoeffective on one fibre, then the pair has a relative good minimal model near each point of the base and a relative canonical model over the whole base.",
-  "title": "Invariance of log plurigenera in families of compact K\\\"ahler manifolds"
  },
  "2611.35500": {
   "announce": "cross",
@@ -5203,54 +4922,6 @@
   "summary": "In this paper, we investigate long-time asymptotics of the defocusing modified Korteweg--de Vries equation with a finite-genus algebro-geometric background by utilizing the nonlinear steepest descent analysis. With the critical lines, we divide the $(x,t)$-half plane into four types of asymptotic regions $\\mathcal{T}_{\\mathrm{I}}$--$\\mathcal{T}_{\\mathrm{IV}}$ for both even and odd genus, as well as an additional central transition region $\\mathcal{T}_{\\mathrm{0}}$ for odd genus. Among them, the regions $\\mathcal{T}_{\\mathrm{III}}$ and $\\mathcal{T}_{\\mathrm{IV}}$ are the Zakharov-Manakov region and the fast decaying region, respectively. While in two transition regions $\\mathcal{T}_{\\mathrm{I}}$ and $\\mathcal{T}_{\\mathrm{II}}$ where the two symmetric saddle points approach their respective branch points, the long-time asymptotics can be expressed in terms of the solution of a Painlev\\'e XXXIV model. In the transition $\\mathcal{T}_{\\mathrm{0}}$ where the two real saddle points coalesce at the originfor odd genus, the long-time asymptotics can be described by the Painlev\\'e II transcendent.",
   "title": "Long-time asymptotic behavior of the defocusing mKdV equation with a finite-genus algebro-geometric background"
  },
- "2611.38819": {
-  "announce": "cross",
-  "authors": [
-   "Kefeng Liu",
-   "Wei Xia",
-   "Hao Xu"
-  ],
-  "cats": [
-   "math.AG",
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.38819",
-  "link": "https://arxiv.org/abs/2611.38819",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-02T01:20:06.346135+00:00",
-  "summary": "There exist exotic complex structures on $\\mathbb{CP}^{6}$. We obtain them from the family of complex six-spheres constructed by Alp\\\"oge, for which Engel gives a self-contained proof. For every complex threefold diffeomorphic to $S^6$, we give an explicit smooth model for its Hilbert square and exceptional divisor as the pair $(\\mathbb{CP}^6,Q^5)$. The sixfold has primitive first Chern class, whereas the first Chern class of standard $\\mathbb{CP}^{6}$ is seven times the hyperplane class. We show that the resulting complex structure is not tamed by any symplectic form, and that under a numerical condition the Hilbert square determines its underlying complex threefold. We relate this construction to rigidity theorems for projective space and study its higher-dimensional analogues.",
-  "title": "Exotic complex structure on $\\mathbb{CP}^{6}$"
- },
- "2611.38927": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Hao Xu"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.38927",
-  "link": "https://arxiv.org/abs/2611.38927",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-02T01:20:06.346135+00:00",
-  "summary": "We prove K-stability, and hence the existence of K\\\"ahler--Einstein metrics, for all smooth quartic Fano hypersurfaces.",
-  "title": "Kahler-Einstein metrics on quartic hypersurfaces"
- },
  "2611.39230": {
   "announce": "new",
   "authors": [
@@ -5301,30 +4972,6 @@
   "summary": "We study the Hamiltonian flow of horizontal length on closed Legendrian curves in three-dimensional Sasakian space forms. In the Heisenberg group, the contact volume induces a symplectic form for the classical planar filament flow on curves of zero signed area. Throughout the Sasakian family, the Tanaka--Webster curvature satisfies the focusing modified Korteweg--de Vries equation up to a translation in arclength. We characterize the periodic curvature profiles that give closed curves moving by ambient isometries in the Heisenberg group, and construct two families in the universal cover of the real special linear group of degree two. In both spaces the projected curve must close, and its horizontal lift then closes precisely when the signed area vanishes. In the Heisenberg group the zero-area locus is a single real-analytic graph joining the translating figure-eight to the small-amplitude limit. Every rational rotation number strictly between zero and one occurs as the turn per curvature period of a closed rotating curve. In the hyperbolic model we obtain a real-analytic family of closed curves moved by boosts and, for each such rational turn, closed rotating curves at all sufficiently large curvature scales. In both models, for every rational turn sufficiently close to a full turn from below, a lifted rotation sweeps out an embedded torus, at sufficiently large curvature scales in the hyperbolic model.",
   "title": "Hamiltonian Legendrian Curve Flows in Sasakian 3-Space Forms: mKdV equations and pseudo-Hermitian Geometry"
  },
- "2611.39656": {
-  "announce": "new",
-  "authors": [
-   "Benling Li",
-   "Kefeng Liu",
-   "Liangdi Zhang"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.39656",
-  "link": "https://arxiv.org/abs/2611.39656",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-02T01:20:06.346135+00:00",
-  "summary": "In the regular case, Hilbert's fourth problem asks for the classification of projectively flat Finsler metrics. For constant flag curvature, the local classification determines the metric from the restrictions of the metric and its projective factor to one tangent fibre; in nonpositive curvature this is unconditional, while in positive curvature it requires the metric to admit a complex extension. We remove this requirement: smooth solutions are automatically real analytic, and smooth data admit a local solution exactly when real analytic. Hence the metric and its projective factor on one fibre determine every solution on any connected coordinate domain, with no completeness assumption. Without completeness we also determine the maximal connected base domain on which the equivalent scalar equation has a smooth solution in every nonzero direction; it is convex, explicit, and contains the strong-convexity locus. For equal Randers data we compute this locus in every dimension: at and beyond a critical parameter it consists of two convex components. For general data, however, a component of the locus need not be convex in dimensions at least three; we give a Hilbert-metric example.",
-  "title": "One-fibre determination and maximal domains for projectively flat Finsler metrics"
- },
  "2611.40070": {
   "announce": "new",
   "authors": [
@@ -5373,29 +5020,6 @@
   "seen": "2026-12-02T01:20:06.346135+00:00",
   "summary": "We express genus zero logarithmic Gromov-Witten invariants of a smooth pair $(X, D)$ in terms of logarithmic Gromov--Witten invariants of the corresponding projective bundle \\(P=\\mathbb P_X(\\mathcal O_X(-D)\\oplus\\mathcal O_X)\\) and one of the relative markings becomes an interior marking. This may be considered as a logarithmic version of the main result of Wang--You \\cite{WY} without a nefness assumption on $D$. As a corollary, we also have a log--orbifold correspondence for these invariants of the projective bundle \\(P\\) when $D$ is nef.",
   "title": "Gromov--Witten Theory of Smooth Pairs via Projective Bundles"
- },
- "2611.41013": {
-  "announce": "new",
-  "authors": [
-   "Zhengyu Hu",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2611.41013",
-  "link": "https://arxiv.org/abs/2611.41013",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-02T01:20:06.346135+00:00",
-  "summary": "The good divisorial Zariski decomposition (GZD) asserts that if $(X,B)$ is a log smooth compact K\\\"ahler pair with boundary $\\mathbb{Q}$-divisor $B$ and $K_X+B$ is pseudoeffective, then on some modification $\\mu\\colon W\\to X$ the divisorial Zariski decomposition $\\mu^*(K_X+B)\\sim_{\\mathbb{Q}} P+N$ has semiample positive part $P$. This was proved by OpenAI in a preprint. Assuming (GZD), we prove that a log canonical pair $(X,B)$ on a normal compact K\\\"ahler space has a good minimal model or a Mori fibre space. We also prove that any minimal model program for $K_X+B$ with K\\\"ahler scaling terminates if $(X,B)$ is a divisorial log terminal pair and $X$ is globally strongly $\\mathbb{Q}$-factorial. In both results the boundary $B$ may have real coefficients.",
-  "title": "Good minimal models and termination with scaling for compact K\\\"ahler pairs"
  },
  "2611.41362": {
   "announce": "cross",
@@ -5508,33 +5132,6 @@
   "summary": "We extend the theory of integrable operators of Its--Izergin--Korepin--Slavnov type to contours embedded in a compact Riemann surface, $\\mathcal R$, replacing the genus-zero scalar Cauchy kernel by the matrix Cauchy kernel associated with the Tyurin data of a framed vector bundle on $\\mathcal R$. We then formulate a Riemann--Hilbert problem whose unique solvability is equivalent to the invertibility of the operator; the resolvent operator is again integrable and its kernel is expressed in terms of the solution to the Riemann--Hilbert problem and the matrix Cauchy kernel of an associated vector bundle. In contrast with the genus-zero case, existence of a solution to the Riemann--Hilbert problem does not imply uniqueness, and the geometric origin of this phenomenon is the non-vanishing of the first cohomology group of the associated bundle. We finally derive variational formulæ for the corresponding Fredholm determinant in terms of the Riemann--Hilbert solution, the associated Fay connections, and variations of the Tyurin data.",
   "title": "Integrable kernels on Riemann surfaces, Riemann-Hilbert problems, and Fredholm determinants"
  },
- "2612.01142": {
-  "announce": "new",
-  "announced": "2026-12-02",
-  "authors": [
-   "Kefeng Liu",
-   "Ziran Liu",
-   "Shing-Tung Yau"
-  ],
-  "cats": [
-   "math.DG",
-   "hep-th"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.01142",
-  "late": true,
-  "link": "https://arxiv.org/abs/2612.01142",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-27T14:35:36.868496+00:00",
-  "summary": "We construct strongly positively curved metrics on homotopy spheres. The construction applies to compatible quaternionic attaching maps and combines estimates for the modified curvature operator of connection metrics with a gluing theorem preserving strict lower bounds. It realizes the rank-three Milnor--Novikov plumbing image and all homotopy spheres in dimensions seven, eight, and thirteen; in dimensions nine and ten it realizes exactly the classes with vanishing real Dirac index. It also gives an order-two fifteen-sphere and an order-three twenty-three-sphere that do not bound parallelizable manifolds.",
-  "title": "Strongly Positively Curved Homotopy Spheres from Quaternionic Gluing"
- },
  "2612.01447": {
   "announce": "cross",
   "announced": "2026-12-02",
@@ -5643,31 +5240,6 @@
   "summary": "We prove that the principal stratum of holomorphic Abelian differentials is not an orbifold $K(\\pi, 1)$ for every $g \\ge 3$. We provide two proofs using Abel--Jacobi coverings and Smith theory, respectively. We also show that, for $g \\ge 7$, its orbifold fundamental group has infinite-dimensional rational homology in degree $2g - 2$, hence is not of type $\\operatorname{FP}_{2g - 2}(\\mathbb Q)$. Moreover, the principal strata have $2$-torsion in infinitely many higher homotopy groups. Further applications give non-aspherical Abelian and quadratic strata, stability spaces, and discriminant complements of Gorenstein curve singularities. In particular, our results provide counterexamples to the Kontsevich--Zorich conjecture on strata of Abelian differentials and K. Saito's conjecture on deformations of complete intersection singularities.",
   "title": "Non-asphericity of strata of Abelian differentials: fundamental groups and Smith theory"
  },
- "2612.02420": {
-  "announce": "new",
-  "announced": "2026-12-02",
-  "authors": [
-   "Zhengyu Hu",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.02420",
-  "late": true,
-  "link": "https://arxiv.org/abs/2612.02420",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-27T14:35:36.868496+00:00",
-  "summary": "Let $p\\colon\\mathcal X\\to S$ be a smooth proper family of connected compact Kähler manifolds $X_t$ over a connected complex manifold. Let $\\mathcal B$ be a relative simple normal crossings $\\mathbb R$-boundary on $\\mathcal X$. For an integer $m\\ge1$, let $\\mathcal D$ be a line bundle of class $m(K_{\\mathcal X/S}+\\mathcal B)$ in $\\operatorname{Pic}(\\mathcal X)\\otimes\\mathbb R$. For $k\\ge1$, let $V_k(t)$ consist of the unitary characters of $X_t$ whose flat line bundles $P$ satisfy $h^0(X_t,\\mathcal D_t\\otimes P)\\ge k$, where $\\mathcal D_t=\\mathcal D|_{X_t}$. We prove that parallel transport along any path from $s$ to $t$ carries $V_k(s)$ onto $V_k(t)$. Moreover, each $V_k(t)$ is a finite union of translates of complex subtori of $\\operatorname{Pic}^0(X_t)$ by torsion characters.",
-  "title": "Invariance of log pluricanonical jump loci in families of compact Kähler manifolds"
- },
  "2612.02662": {
   "announce": "new",
   "authors": [
@@ -5721,53 +5293,6 @@
   "summary": "We develop a numerical method for computing the long-time evolution of soliton gas solutions of the Korteweg--de Vries and focusing modified Korteweg--de Vries equations, including gases superimposed with additional solitons. Such solutions are characterized by Riemann--Hilbert problems on a number of disjoint intervals for which the appropriate steepest descent deformations depend on a parameter $\\xi=\\frac{x}{4t}$. The key ingredients to the method are the numerical construction of a $g$-function whose jump contour varies with $\\xi$ and a two-stage solution procedure that first eliminates jump conditions amenable to specialized bases and frames, then treats the remainder. For the Korteweg--de Vries equation, a residue condition at the origin must additionally be imposed. The method does not require extended-precision arithmetic or time-stepping, and we demonstrate accuracy through $t=10^6$.",
   "title": "Long-time computations of KdV and mKdV soliton gases"
  },
- "2612.02969": {
-  "announce": "new",
-  "authors": [
-   "Ming Li",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.02969",
-  "link": "https://arxiv.org/abs/2612.02969",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-03T06:20:12.547488+00:00",
-  "summary": "Let \\(F\\) be a forward complete regular Landsberg metric of dimension \\(n\\ge3\\). We prove that \\(F\\) is Berwald if, along some sequence of radii tending to infinity, the Holmes--Thompson volume of a forward ball about a fixed centre grows sublinearly in its radius. This gives rigidity for finite total volume and, in particular, for closed manifolds. If \\(F\\) is non-Berwald, we find an end such that, in every neighbourhood of that end, the volume inside a forward ball grows at least linearly with its radius. We also obtain a lower bound for the volume of every sufficiently distant shell in terms of its thickness. For each \\(p>0\\), the contact integral of \\(|c|^p\\) over the unit vectors based in such a shell of radii \\(r<R\\) is bounded below by a positive multiple of \\(R^{p+1}-r^{p+1}\\), where \\(c\\) is the trace of the vertical Hessian of \\(\\log\\det(g_{ij})\\) with respect to the fundamental tensor. The proof uses the linearity of the curvature fields and a scalar identity along geodesics. In dimensions \\(n\\ge4\\) the linearity argument uses our earlier rank analysis of the angular Berwald quartic. We also give criteria involving geodesic recurrence and, for \\(n\\ge4\\), curvature symmetry and analyticity of a single tangent norm. For \\(n\\ge3\\), the Berwald tensor vanishes at each point where the tangent norm is Euclidean.",
-  "title": "The Angular Berwald Quartic and Volume Growth on Landsberg Manifolds"
- },
- "2612.03005": {
-  "announce": "new",
-  "authors": [
-   "Ming Li",
-   "Kefeng Liu",
-   "Cong Xu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.03005",
-  "link": "https://arxiv.org/abs/2612.03005",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-03T06:20:12.547488+00:00",
-  "summary": "We construct an elliptic differential graded Lie algebra of right primitive forms for deformations of flat torsion-free connections. Smooth families on a closed affine manifold admit local Kuranishi representatives depending smoothly on the parameters. At a compact Euclidean affine structure the obstruction map is exactly quadratic, and its real zero set gives the local marked deformation space. At such a structure, all sufficiently small deformations are geodesically complete precisely when the first Betti number vanishes. In dimension three we compute the equations for all eight real holonomy representations.",
-  "title": "Right Primitive Cohomology and Deformation of Affine Manifolds"
- },
  "2612.03012": {
   "announce": "cross",
   "authors": [
@@ -5792,55 +5317,6 @@
   "seen": "2026-12-03T06:20:12.547488+00:00",
   "summary": "We establish the stable Harbourne conjecture for radical ideals in arbitrary Noetherian regular rings. In fact, we show that the resurgence of every proper radical ideal of big height at least two in a regular ring is strictly less than its big height. We also prove a strengthened uniform containment for homogeneous radical ideals in characteristic zero, establishing, in particular, the Harbourne--Huneke containment in big height two.",
   "title": "Stable Harbourne conjecture and expected resurgence"
- },
- "2612.03214": {
-  "announce": "new",
-  "authors": [
-   "Fei Han",
-   "Ping Li",
-   "Kefeng Liu",
-   "Yang Shen"
-  ],
-  "cats": [
-   "math.DG",
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.03214",
-  "link": "https://arxiv.org/abs/2612.03214",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-03T06:20:12.547488+00:00",
-  "summary": "We construct semifree circle actions on two simply connected projective threefolds $X$ and $X_-$, one with trivial canonical bundle and holonomy $\\SU(3)$, the other with ample canonical bundle. Among simply connected projective $n$-folds with trivial canonical bundle, examples with a nontrivial smooth circle action exist precisely for $n=3$ and for $n\\ge5$. When the canonical bundle is ample, the corresponding range is $n\\ge3$. On a compact Ricci-flat K\\\"ahler manifold whose simply connected factor has nonzero $\\Ahat$-genus, the largest effective torus has dimension $b_1$. On a projective $n$-fold of maximal Albanese dimension and Kodaira dimension $\\kappa$, an effective torus has dimension at most $2(n-\\kappa)$. Finally, we exclude effective $\\SU(2)$ actions on Calabi--Yau manifolds of complex dimension at most five and on threefolds with ample canonical bundle under one of three sufficient conditions. On every product $X^a\\times X_-^b$ with $a+b>0$, every compact connected Lie group acting smoothly and effectively is a torus.",
-  "title": "Compact Lie group actions on Calabi--Yau and canonically polarized manifolds"
- },
- "2612.03350": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Yang Shen"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.03350",
-  "link": "https://arxiv.org/abs/2612.03350",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-03T06:20:12.547488+00:00",
-  "summary": "For a proper holomorphic submersion with connected base and fibres, we prove that if one fibre is K\\\"ahler with vanishing real first Chern class, then every fibre belongs to Fujiki's class $\\mathcal{C}$. For any Beauville--Bogomolov cover of the K\\\"ahler fibre, every other fibre admits a finite \\'etale cover of the same degree with a corresponding product decomposition. The torus factor remains a torus, the strict Calabi--Yau factors are Moishezon with trivial canonical bundle, and the symplectic factors are bimeromorphic to irreducible holomorphic symplectic manifolds of the original deformation types. We also prove that, when all fibres belong to $\\mathcal{C}$ and one is K\\\"ahler, the K\\\"ahler locus is dense. Outside a countable union of complex submanifolds of positive codimension in open subsets of the base, all fibres are K\\\"ahler and $(1,1)$-projected Gauss--Manin transport identifies their K\\\"ahler cones. If some K\\\"ahler fibre has $h^{2,0}=0$, every fibre is Moishezon and the non-K\\\"ahler locus is closed analytic. On the full component of the space of complex structures modulo isotopy containing a given irreducible hyperk\\\"ahler structure, the period map identifies the Hausdorff quotient with the period domain.",
-  "title": "Families of compact complex manifolds with a K\\\"ahler fibre"
  },
  "2612.03537": {
   "announce": "new",
@@ -6278,29 +5754,6 @@
   "summary": "We study Hurwitz numbers of the complex reflection groups $G(m,p,n)$, which count factorizations into reflections of prescribed types. Unlike for the wreath products $G(m,1,n)$, conjugacy classes split in $G(m,p,n)$. We decompose the centre of the group algebra of $G(m,p,n)$ into eigenspaces of the cyclic symmetry permuting split classes, and identify each eigenspace with part of the centre of a smaller wreath product, on which multiplication by reflections acts by rescaled cut-and-join operators. We deduce cut-and-join equations for the generating function of the Hurwitz numbers. For $G(m,m,n)$ we also give a model in terms of ribbon decompositions.",
   "title": "Cut-and-join equations for $G(m,p,n)$"
  },
- "2612.09860": {
-  "announce": "new",
-  "authors": [
-   "Ming Li",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.09860",
-  "link": "https://arxiv.org/abs/2612.09860",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-08T17:43:01.526649+00:00",
-  "summary": "We give finite differentiability conditions under which a strongly convex Landsberg energy is Berwald. Write \\(\\rc^{a,r}\\) for continuous derivatives through total order \\(r\\), with at most \\(a\\) base derivatives. On an arbitrary \\(n\\)-manifold, \\(n\\ge4\\), the class \\(\\rc^{3,5}\\cap\\rc^{1,n+1}\\) suffices. In dimension four this is \\(\\rc^{3,5}\\), which also suffices in higher dimensions if the horizontal curvature vanishes over every base point with nonquadratic spray. On a closed base, \\(\\rc^{2,4}\\) suffices in dimension three and, in dimension four, for reversible metrics or nontransitive indicatrices. A weak geodesic transport identity also allows measure-valued second base derivatives. For transitive indicatrices on any base, a volume-product bound (\\(n\\ge3\\)) or a quadratic hyperplane restriction (\\(n\\ge4\\)) on a dense set of fibres suffices at order \\(\\rc^{1,4}\\). At this order in dimension \\(n\\ge4\\), analyticity on a dense set of fibres suffices. On a connected base one nonquadratic analytic fibre suffices.",
-  "title": "The Landsberg--Berwald problem at finite regularity"
- },
  "2612.10307": {
   "announce": "cross",
   "authors": [
@@ -6385,30 +5838,6 @@
   "seen": "2026-12-08T17:43:01.526649+00:00",
   "summary": "In this paper, we construct affine and toroidal bosonic hierarchies from level $-1$ charged-boson representations of affine Lie algebra $\\widehat{\\mathfrak{sl}}_n$ and toroidal Lie algebra $\\mathfrak{sl}^{\\mathrm{tor}}_n$. For each partition $[n_1,\\ldots,n_N]$, relabelling the charged-boson modes yields their multicomponent forms. Applying multicomponent Friedan--Martinec--Shenker bosonization, we derive explicit Hirota bilinear equations. For affine orbit vectors $\\tau_j$ with $|j|\\leq n$, we establish a reduction of the time variables in the associated scalar tau functions. Under stated time assumptions, we derive low-order nonautonomous equations, including the cylindrical KdV and Painlev\\'e XXXIV equations. We also construct explicit affine and toroidal tau-function solutions from group orbits.",
   "title": "Multicomponent bosonic hierarchies associated with affine and toroidal Lie algebras of type $A$"
- },
- "2612.11047": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Yang Shen",
-   "Liangdi Zhang"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.11047",
-  "link": "https://arxiv.org/abs/2612.11047",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-08T17:43:01.526649+00:00",
-  "summary": "We construct finite-time Chern-Ricci flows showing that collapsing complex subvarieties need not detect curvature singularities. On every smooth Fano manifold of complex dimension at least two, the singular set can be nonanalytic while every positive-dimensional subvariety has positive limiting volume. On a fixed projective threefold, we construct a family of flows with prescribed collapsing rational fibers, the same singular set, and the same volume form at each time. We determine which initial metrics in this family are Gauduchon and which fibers collapse under their flows.",
-  "title": "Singular sets and collapsing subvarieties in the Chern-Ricci flow"
  },
  "2612.11623": {
   "announce": "new",
@@ -6510,31 +5939,6 @@
   "summary": "We present elliptic seed and soliton solutions for the continuous and discrete elliptic KdV system, introduced in 2003. The latter is a coupled partial difference system on the quad lattice in terms of three fields $u,s,w$, which is integrable in the sense of multidimensional consistency, Lax pair, and multi-soliton solutions. However it is not in the ABS list of scalar multi-affine quad equations, as it essentially involves more than one component of the dependent variables. We also present the seed solutions for the corresponding continuous and semi-discrete equations, and derive the associated one-soliton solutions. We discuss possible relations with the Q4 (Adler's) equation in the ABS list.",
   "title": "Elliptic seed and soliton solutions of the discrete and continuous elliptic KdV systems"
  },
- "2612.12971": {
-  "announce": "cross",
-  "authors": [
-   "Fuquan Fang",
-   "Kefeng Liu",
-   "Liangdi Zhang"
-  ],
-  "cats": [
-   "math.GT",
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.12971",
-  "link": "https://arxiv.org/abs/2612.12971",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-09T20:00:22.638643+00:00",
-  "summary": "Every homotopy $7$-sphere, half of the $992$ oriented homotopy $11$-spheres, and every one-sided quaternionic homotopy sphere in dimension $4b+3$, $b\\geq 3$, admit strongly positively curved metrics in infinitely many path-connected components of the positive scalar curvature moduli space. Their conformal classes lie in infinitely many noncompact components of the moduli space of conformal classes with nonnegative Yamabe constant. On each of these seven- and eleven-dimensional spheres, the $s$-invariant of Kreck and Stolz has the same range on our metrics as on all positive scalar curvature metrics. In dimension twenty-three the construction covers at least $45\\,263\\,264$ oriented smooth types.",
-  "title": "Infinitely many components of moduli spaces of positively curved metrics on homotopy spheres"
- },
  "2612.13638": {
   "announce": "new",
   "authors": [
@@ -6582,54 +5986,6 @@
   "seen": "2026-12-10T21:59:24.099651+00:00",
   "summary": "We describe the Hitchin fibration for $\\mathcal{O}(t)$-twisted Higgs bundles on the complex projective line in any rank $r$, degree $d$, and twist $t\\geq 0$. For $t>0$, the Hitchin map is projective and flat, with connected Cohen--Macaulay fibres. In rank two and odd degree, we identify the relative Hilbert scheme of $t-1$ points on the spectral curves with the blow-up of the moduli space along a determinantal splitting locus. At $t=3$ the centre is a section, and the blow-up commutes with base change on the Hitchin base. In coprime degree we construct a birational Grassmannian model in all ranks. For positive twist and coprime degree, we identify the irreducible components of the nilpotent cone as closures of repelling strata of stable line-bundle chains. We count them by their kernel degrees and, in rank two, determine their generic multiplicities. From the point count of Mozgovoy and O'Gorman we derive the ordinary Poincar\\'e polynomial and its independence of the coprime degree. At $t=0$ the space is $\\mathbb{A}^r$ if $r\\mid d$ and empty otherwise. Finally, we link the results and perspectives here to closely related problems in algebraic geometry, number theory, and physics. For $n=t+2\\geq 3$ punctures, we compare fixed-residue Hitchin maps with relative character varieties. We identify smooth rank-two hyperpolygon fibres with theta complements for suitable weights. The Hitchin coefficients are scalar modular forms, their fixed-residue variations are cusp forms, and Higgs forms are Dolbeault counterparts of vector-valued modular forms. For simple ramification away from the punctures, we compute period variations along the cusp-form directions by twisted topological recursion. At five punctures with weights $1/4$ and $3/4$, evaluation of weight-two Higgs forms detects the Abel blow-up centre on the smooth strongly parabolic locus.",
   "title": "The Hitchin fibration for twisted Higgs bundles over the projective line"
- },
- "2612.14664": {
-  "announce": "new",
-  "authors": [
-   "Haojie Chen",
-   "Kefeng Liu",
-   "Xiaolan Nie"
-  ],
-  "cats": [
-   "math.DG",
-   "math.CV"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.14664",
-  "link": "https://arxiv.org/abs/2612.14664",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-10T21:59:24.099651+00:00",
-  "summary": "We study equality at a point in the Schwarz lemmas of Yau, Royden, and Ni for holomorphic maps between K\\\"ahler manifolds. In the trace estimates we determine the rank and the induced metric on the local image. In Ni's metric estimate, when the source curvature bound is negative, equality of the two Hermitian forms at one point forces a totally geodesic homothetic immersion. We give a uniform trace gap on a fixed compact source and describe the directions of equality on a complex hyperbolic ball. Examples show the role of the K\\\"ahler hypothesis. Finally, we integrate the Schwarz calculation to give an intersection inequality with a correction from the divisorial zeros of the maximal minors of the differential.",
-  "title": "Rigidity for Schwarz lemmas on K\\\"ahler manifolds"
- },
- "2612.14765": {
-  "announce": "new",
-  "authors": [
-   "Ming Li",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.14765",
-  "link": "https://arxiv.org/abs/2612.14765",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-10T21:59:24.099651+00:00",
-  "summary": "Let \\(g=D^2E\\) be the positive definite, flat Hessian metric of a Minkowski energy in dimension \\(n\\ge3\\). We prove that \\(E\\) is quadratic if \\(E\\in C^3\\cap W^{4,2}_{\\loc}\\) for \\(n=3\\), or if \\(E\\in C^4\\cap W^{5,p}_{\\loc}\\) for \\(n\\ge4\\) and some \\(p>3/2\\). The higher-dimensional proof uses fifth weak derivatives only near the corank-three part of the boundary of the angular cubic's high-rank set. If this part has \\(\\sigma\\)-finite \\((n-2)\\)-dimensional Hausdorff measure, \\(C^4\\) suffices.",
-  "title": "Flat Hessian metrics of Minkowski norms at finite regularity"
  },
  "2612.14975": {
   "announce": "new",
@@ -6878,30 +6234,6 @@
   "summary": "Let $Y=Y(u,a_{1},a_{2})$ be the Claude-Alp\\\"oge-Engel complex threefold which is diffeomorphic to $S^{6}$, the six-sphere. We show that the genus $g$ Gromov-Witten invariants of $Y$ are well defined as pairings against natural elements defined by $Y$ in the Pardon algebra of enumeration problems. The associated genus $g$ potential function $F_{Y}^{g}$ depends on five parameters $q_{0},q_{1},Q_{1},Q_{2},Q_{3}$, and we provide an explicit formula for $F_{Y}^{g}$ and the associated partition function $Z_{Y}=\\exp\\left(\\sum_{g=0}^{\\infty}F_{Y}^{g}\\lambda^{2g-2}\\right)$ in terms of modular forms. Namely, we prove that $$ Z_{Y}=\\frac{\\eta(q_{0}^{3})}{\\eta(q_{0})^{3}}\\cdot\\frac{\\eta(q_{1}^{4})}{\\eta(q_{1}^{2})\\eta(q_{1})^{2}}\\cdot\\prod_{\\mathbf{\\underline{d}}>\\mathbf{\\underline{0}}}\\prod_{k\\in\\mathbb{Z}}\\left(1-p^{k}Q^{\\mathbf{\\underline{d}}}\\right)^{-c(||\\mathbf{\\underline{d}}||,k)} $$ where $p=e^{i\\lambda}$, $Q^{\\mathbf{\\underline{d}}}=Q_{1}^{d_{1}}Q_{2}^{d_{2}}Q_{3}^{d_{3}}$, $\\eta(q)$ is the Dedekind eta function, $||\\mathbf{\\underline{d}}||$ is a natural quadratic form, and $c(a,k)$ are the coefficients of an explicit ratio of theta functions. The potential functions $F^{g}_{Y}$ for $g\\geq 2$ only depend on $Q_{1},Q_{2},Q_{3}$ and (after including the constant term) are meromorphic Siegel modular forms of genus 2 and weight $2g-2$. This is the first complete explicit computation of the Gromov-Witten partition function of a compact $c_{1}=0$ threefold whose theory is nontrivial outside genus one.",
   "title": "The complete Gromov-Witten partition function of $S^6$"
  },
- "2612.19579": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Hao Xu"
-  ],
-  "cats": [
-   "math.DG",
-   "math.GT"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.19579",
-  "link": "https://arxiv.org/abs/2612.19579",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-16T01:56:21.391736+00:00",
-  "summary": "We construct metrics of strictly positive sectional curvature on the standard product \\(S^6\\times S^6\\) by adapting the method Li and Petersen used for \\(S^7\\times S^7\\). We prove an additional estimate in one real normal direction to control sectional curvature throughout the twelve-dimensional product. All these metrics share a totally geodesic copy of \\(S^3\\times S^3\\), and each attains its minimum sectional curvature only on planes tangent to this submanifold. We also ask whether \\(S^6\\) and \\(S^6\\times S^6\\) admit metrics of positive sectional curvature compatible with their complex structures.",
-  "title": "Positive sectional curvature on $S^6\\times S^6$"
- },
  "2612.19743": {
   "announce": "new",
   "authors": [
@@ -6956,29 +6288,6 @@
   "summary": "We prove that every smooth complex projective rationally connected threefold admits a nonzero genus-zero Gromov--Witten invariant with two point insertions and only even primary insertions. The argument shows that the vanishing of all such invariants forces the existence of a constant totally isotropic ideal in big quantum cohomology. Using Iritani's decomposition theorem for the quantum connection of a blowup, we transport these ideals to suitable birational models. The minimal model program and positive enumerative counts on these models then give a contradiction.",
   "title": "Two-Point Gromov--Witten Nonvanishing on Rationally Connected Threefolds"
  },
- "2612.20058": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Hao Xu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.20058",
-  "link": "https://arxiv.org/abs/2612.20058",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-16T01:56:21.391736+00:00",
-  "summary": "We construct a real-analytic metric of strictly positive sectional curvature on the standard product \\(S^6\\times S^7\\). The spheres \\(S^6\\) and \\(S^7\\) consist of the unit imaginary octonions and all unit octonions, respectively. Their quaternionic counterparts are \\(S^2\\) and \\(S^3\\). This pattern strongly suggests the following conjecture. For integers \\(1\\le a\\le b\\), the standard product \\(S^a\\times S^b\\) admits a Riemannian metric of strictly positive sectional curvature if and only if \\[ (a,b)\\in\\{(2,2),(2,3),(3,3),(6,6),(6,7),(7,7)\\}. \\] Our construction supplies the last of these six examples. If the conjecture holds, the list is exhaustive.",
-  "title": "Positive sectional curvature on \\(S^6\\times S^7\\)"
- },
  "2612.20337": {
   "announce": "new",
   "authors": [
@@ -7001,29 +6310,6 @@
   "seen": "2026-12-16T01:56:21.391736+00:00",
   "summary": "We compute several examples of virtual fundamental classes on specific KSBA moduli spaces over $\\CC$. The calculation provides strong evidence for the construction of virtual fundamental classes using moduli stack of lci covers in \\cite{J1}.",
   "title": "Explicit virtual fundamental classes on KSBA moduli spaces of stable surfaces"
- },
- "2612.20476": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Yang Shen"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.20476",
-  "link": "https://arxiv.org/abs/2612.20476",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-16T01:56:21.391736+00:00",
-  "summary": "We prove the conjecture of Deng and Tsimerman that period maps arising from polarized integral variations of pure Hodge structure on smooth quasi-projective varieties admit projective completions by nilpotent orbits. Every Deng--Tsimerman completion maps birationally to the Baily--Borel compactification of the open Stein factor. For suitable subdivisions of the monodromy cones, the comparison map is a blowup along a boundary ideal. We construct a relatively ample boundary divisor by expressing logarithmic derivatives of Lefschetz determinants as trace pairings. The same pairings determine the slopes of a rational piecewise linear function and give positive curvature where extensions between adjacent weights vary. For a fixed nilpotent orbit, the reduced limits of two nested nonzero faces lie in the same real orbit precisely when the corresponding Lefschetz determinants have equal degree. In a family of Calabi--Yau threefolds, changing one diagonal of a subdivision destroys projectivity while leaving the reduced limit flag over the cusp unchanged.",
-  "title": "Projective completions of period maps by nilpotent orbits"
  },
  "2612.20536": {
   "announce": "new",
@@ -7155,30 +6441,6 @@
   "seen": "2026-12-16T01:56:21.391736+00:00",
   "summary": "We study the Gromov-Witten theory of the banana Calabi-Yau threefold graded by degree over the base of the Abelian surface fibration $\\pi : X_{\\text{Ban}} \\to \\mathbb{P}^{1}$. In the case of genus zero and base degree one we get an explicit formula for the Gromov-Witten potential in terms of a multiplicative lift of the quasi-Jacobi form $\\phi_{0,1} - E_{2}\\phi_{-2,1}$ as well as a Siegel-Jacobi theta series for the $E_{8}$ lattice. The proof involves establishing a connection to the open Gromov-Witten invariants (with boundary on a Lagrangian torus) of a local toric model of a neighbourhood of a singular fiber in the threefold. Moreover, in every genus and base degree for which the Gromov-Witten potentials are defined, we prove that they satisfy the elliptic transformation law of a Siegel-Jacobi form for the $E_{8}$ lattice.",
   "title": "Gromov-Witten Theory of the Banana Manifold in Base Degree One"
- },
- "2612.21822": {
-  "announce": "new",
-  "authors": [
-   "K. Liu",
-   "K. Liu",
-   "L. Zhang"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.21822",
-  "link": "https://arxiv.org/abs/2612.21822",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-16T01:56:21.391736+00:00",
-  "summary": "We construct real-analytic metrics of positive sectional curvature on $\\mathbb{RP}^2\\times\\mathbb{S}^2$ for which both coordinate projections are Riemannian submersions. Each nearby pair of smooth base metrics is realized by a path of positively curved metrics representing uncountably many classes up to diffeomorphism and scale. As a consequence, the only closed connected four-manifolds that split as products of positive-dimensional manifolds and admit positive sectional curvature are $\\mathbb{S}^2\\times\\mathbb{S}^2$ and $\\mathbb{RP}^2\\times\\mathbb{S}^2$.",
-  "title": "Positive sectional curvature on $\\mathbb{RP}^2\\times\\mathbb{S}^2$"
  },
  "2612.22673": {
   "announce": "new",
@@ -7343,30 +6605,6 @@
   "summary": "We prove a large deviation principle for the occupation measure of the stationary Airy line ensemble, in the scaling in which the lines have a deterministic limiting density. The rate function is an explicit local action of the density and the current of the lines, a kinetic energy plus a cubic pressure. The proof treats the lines as a diffusion with small noise. When the lines are labelled by the mass above them, the driving Brownian motions are normalized increments of a Brownian sheet, and the main probabilistic step is a hydrodynamic limit for the lines when the sheet is shifted by a square-integrable control. In our path integral formula (arXiv:2611.31500), the solution of the Kadomtsev-Petviashvili II equation with dispersion $\\varepsilon$ is given by twice the second derivative in $r$ of the free energy of this occupation measure in a potential built from the initial data, and the large deviation principle gives the limit of this free energy as $\\varepsilon\\to0$. For smooth compactly supported initial data we obtain the weak limits of the solution and of its square, and the limit of the square exceeds the square of the limit by a nonnegative defect measure. For a parabolic shock we determine the region where the defect measure is positive. For the Korteweg-de Vries equation the same limits hold for all real $L^2(\\mathbb{R})$ initial data. For bounded compactly supported data we also obtain spectral formulas. We express the limits through the variational problem of Lax and Levermore when the data are nonpositive and through a modified spectral problem when the data take both signs, and for a positive bump the limit is expressed through the variational problem of Venakides.",
   "title": "Hydrodynamic Large Deviations for the Airy Lines and the Zero Dispersion Limit of the Kadomtsev-Petviashvili Equation"
  },
- "2612.23989": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Hao Xu",
-   "Yanhui Zhi"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.23989",
-  "link": "https://arxiv.org/abs/2612.23989",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-16T16:44:20.736622+00:00",
-  "summary": "For each fixed $0\\le p\\le n$, we prove that the ordinary Hodge spectrum on $p$-forms determines the round real projective space $\\mathbb{RP}^{n}$ among closed connected Riemannian manifolds. The competitor may be nonorientable. This paper continues the first two authors' work on the spectral rigidity of $\\mathbb{CP}^{n}$. A key difficulty in treating $\\mathbb{RP}^{n}$ is that the identities relating curvature integrals to Chern classes on K\\\"ahler manifolds are unavailable in the general Riemannian setting.",
-  "title": "Real projective space is determined by the spectrum on forms of any one degree"
- },
  "2612.24020": {
   "announce": "cross",
   "authors": [
@@ -7495,54 +6733,6 @@
   "seen": "2026-12-16T16:44:20.736622+00:00",
   "summary": "We propose a proof of the Virasoro constraints for a smooth proper Deligne--Mumford stack with projective coarse moduli space. Moving a nonstacky marking on the source of a stable map gives a section of a twisted tangent complex. Its residues on tails and bridges give the changes of insertions and the nodal invariants, respectively. We explain how the Hodge grading and the age enter the formula and compute the genus one constant independently by Riemann--Roch on inertia.",
   "title": "Virasoro constraints in orbifold Gromov--Witten theory"
- },
- "2612.25064": {
-  "announce": "new",
-  "authors": [
-   "Zhengyu Hu",
-   "Kefeng Liu",
-   "Yang Shen"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.25064",
-  "link": "https://arxiv.org/abs/2612.25064",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-16T16:44:20.736622+00:00",
-  "summary": "For a complex projective canonical variety $Y$ with $K_Y\\sim0$, we bound in terms of $\\dim Y$ the rank of the rational Hodge substructure generated by the top form on a smooth projective resolution. The induction does not use uniform Iitaka degrees in lower dimensions. Let $f:(X,B)\\to Z$ be a contraction whose geometric generic pair is effective log canonical (lc). Fix a degree-$m$ presentation $K_X+B+m^{-1}\\operatorname{div}\\psi=f^*D_Z$ with moduli b-divisor $\\mathbf{M}_f$. We prove that $p\\mathbf{M}_f$ is b-Cartier for some $p>0$ depending only on $m$ and the dimension of a minimal source. If $X$ and $Z$ are projective, then $p\\mathbf{M}_f\\sim0$ whenever $\\mathbf{M}_f$ is numerically trivial or a minimal source is a point. For projective lc pairs with pseudo-effective log canonical divisor and coefficients in a fixed rational set satisfying the descending chain condition (DCC), we prove effective nonvanishing, uniform Iitaka degrees and the DCC for Iitaka volumes in fixed dimension. Over $\\mathbb{C}$ it suffices to bound the dimension of a stratum dominating the Iitaka base on a good divisorial log terminal minimal model. In fixed dimension, with boundary and polarization coefficients in a fixed rational DCC set, we bound the indices of projective semi-log-canonical (slc) log Calabi-Yau pairs and prove Birkar's boundedness conjecture for slc stable minimal models with fixed volume polynomial.",
-  "title": "Uniform indices and effective Iitaka fibrations"
- },
- "2612.25116": {
-  "announce": "new",
-  "authors": [
-   "Zhengyu Hu",
-   "Yunkai Ji",
-   "Kefeng Liu"
-  ],
-  "cats": [
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.25116",
-  "link": "https://arxiv.org/abs/2612.25116",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-16T16:44:20.736622+00:00",
-  "summary": "We give a short proof of the good minimal model theorem over $\\mathbb{C}$, combining OpenAI's nonvanishing argument with the Cao-P\\u{a}un extension theorem for dlt pairs. A log canonical pair $(X,B)$ with an $\\mathbb{R}$-boundary, projective over a quasi-projective variety $Z$, has a good minimal model over $Z$ if $K_X+B$ is pseudo-effective over $Z$. For smooth projective varieties $X$ with $K_X$ pseudo-effective, we deduce pluricanonical nonvanishing from the existence of good minimal models in lower dimensions. If $\\kappa(X)=-\\infty$, ordinary jets on a projective bundle over $X\\times X$ give divisors on $X$ whose multiplicities exceed a volume bound.",
-  "title": "Log abundance via pluricanonical nonvanishing"
  },
  "2612.25496": {
   "announce": "new",
@@ -7692,33 +6882,6 @@
   "seen": "2026-12-17T12:26:52.695383+00:00",
   "summary": "We introduce decorated quiver varieties as holomorphic Poisson manifolds obtained by reducing stable representations of doubled quivers along invariant embedded complex submanifolds, and describe their underlying real Poisson structures via reduction along $1$-shifted coisotropics. We determine the monodromy groups of all decorated quiver varieties in terms of coadjoint stabilizers and the boundary maps of principal bundles over their symplectic leaves, and exhibit a non-integrable decorated quiver variety of type $D_4$ arising from a determinantal decoration. For affine families of central levels, we express the monodromy groups through tautological Chern classes and show that integrability is equivalent to their pointwise discreteness, a condition that is not sufficient for general Poisson manifolds. In particular, the universal Poisson deformation of the minimal resolution of a Kleinian singularity is integrable, although its restriction to a line of levels is integrable only under an arithmetic condition on the line. Varying the line gives a smooth algebraic family of holomorphic Poisson manifolds whose set of integrable parameters is not constructible. We also construct regular Poisson structures on the spaces of closures of the characteristic leaves of the coisotropic constraints and show that their integrability is equivalent to that of the reduced families when the latter are locally trivial fibrations over convex bases. Finally, reducing by the centre of the projective gauge group yields shifted presentations with vanishing Lie algebroid cohomology in degrees one and two, from which we construct formal star products on the underlying real Poisson manifolds.",
   "title": "Integrability and quantization of decorated quiver varieties"
- },
- "2612.27066": {
-  "announce": "new",
-  "authors": [
-   "Fei Han",
-   "Ruizhi Huang",
-   "Kefeng Liu",
-   "Xueyuan Wan"
-  ],
-  "cats": [
-   "math.DG",
-   "math.AT",
-   "math.GT"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.27066",
-  "link": "https://arxiv.org/abs/2612.27066",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-17T12:26:52.695383+00:00",
-  "summary": "We prove the Farrell-Zdravkovska-Yau conjecture that every closed almost flat manifold of positive dimension bounds a compact smooth manifold.",
-  "title": "Almost flat manifolds bound"
  },
  "2612.27129": {
   "announce": "new",
@@ -8006,30 +7169,6 @@
   "summary": "We study Chow--Lam forms and Hurwitz--Lam forms of positroid varieties. Our results give universal formulae for boundary hypersurfaces of positroid tiles, a problem at the heart of the study of the amplituhedron. We express our formulae in terms of SL(m)-web invariants, and use the connection between webs and the dual canonical basis to resolve cases of a conjecture of one of us. Our main tool is a variant of the graph Laplacian whose kernel encodes vector-relation configurations.",
   "title": "Spectral discriminants and webs"
  },
- "2612.30040": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Siyi Wang",
-   "Hao Xu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.30040",
-  "link": "https://arxiv.org/abs/2612.30040",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-21T14:21:04.226379+00:00",
-  "summary": "We construct real analytic metrics of strongly positive curvature on the Cayley plane $\\mathbb{C}\\mathrm{aP}^{2}=F_4/\\operatorname{Spin}(9)$. This answers a question of Bettiol and Mendes.",
-  "title": "Strongly positive curvature on the Cayley plane"
- },
  "2612.30596": {
   "announce": "new",
   "authors": [
@@ -8153,55 +7292,6 @@
   "summary": "We introduce an axiomatic notion of a cohomology theory on derived stacks, which we call an $S$-theory. For each $S$-theory and each smooth projective variety $X$ we construct an associative, graded-commutative product on the descendant space $S^*(X\\times BG_m)$ completed over the Novikov ring of $X$. The construction uses only the induced operations on cohomology groups and applies, in particular, to ordinary rational cohomology, periodized algebraic $K_0$ and theories arising from suitably oriented $K(n)$-local ring spectra. The quantum multiplication on the descendant space is built from correspondences incorporating chains of rational curves as in the work of Givental and Lee on quantum $K$ theory. More novel are the kernels against which we push-pull - they are built from certain natural classes associated to tuples of line bundles, determined canonically for any $S$ theory, and applied here to node smoothing lines at gluing points on a chain. An idempotent lifting argument then gives quantum $S$-cohomology, a unital deformation of $S^*(X)$ with an invariant pairing. Under additional hypotheses we express the product in terms of three-point descendant correlators and a symmetric propagator determined by the formal group law and two-point correlators.",
   "title": "A framework for quantum generalized cohomology Part I. The quantum product"
  },
- "2612.32132": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Hao Xu",
-   "Yanhui Zhi"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.32132",
-  "link": "https://arxiv.org/abs/2612.32132",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-22T13:32:42.012656+00:00",
-  "summary": "We construct metrics of strictly positive sectional curvature on the product of two quaternionic projective planes. Both coordinate projections are Riemannian submersions onto the same base. After rescaling, the base metric approaches the standard symmetric metric. The product has real dimension $16$, the largest known to us for a product of two closed manifolds of positive dimension admitting strictly positive sectional curvature.",
-  "title": "Positive sectional curvature on $\\mathbb{HP}^2\\times\\mathbb{HP}^2$"
- },
- "2612.32200": {
-  "announce": "cross",
-  "authors": [
-   "Bo Huang",
-   "Kefeng Liu",
-   "Liangdi Zhang"
-  ],
-  "cats": [
-   "math.DS",
-   "math.AG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.32200",
-  "link": "https://arxiv.org/abs/2612.32200",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-23T13:10:03.635671+00:00",
-  "summary": "We give an algorithm to decide whether a plane foliation defined over the algebraic numbers admits a rational first integral. For pencils of large primitive degree, a multisection inequality bounds the degree of the twelfth power of an integrating factor. The decision uses two bounded searches, one for a first integral and the other, if needed, for this twelfth power. At most one candidate is tested for a logarithmic or elliptic pullback on a cyclic cover of degree at most six. In the affirmative case, the degree of a first integral found directly or obtained by descent bounds a final search for a primitive first integral. We also compute its degree and the geometric genus of its general fiber. The decision procedure extends to smooth projective surfaces.",
-  "title": "The Poincar\\'e Problem for Rational First Integrals"
- },
  "2612.33045": {
   "announce": "new",
   "authors": [
@@ -8250,80 +7340,6 @@
   "seen": "2026-12-22T13:32:42.012656+00:00",
   "summary": "We study moduli spaces of coherent sheaves on an elliptic curve $C$ equipped with a pair of filtrations with semistable factors of ascending slope. They arise naturally as spaces of generalised monodromy data for $q$-difference connections. They also parameterise what we call boomerangs: filtrations of the zero object in $D^b\\mathrm{Coh}(C)$ with semistable factors of ascending phase. Our main result relates moduli spaces of boomerangs with certain fixed numerical types to complements of embeddings of $C$ as an anti-canonical divisor in a del Pezzo surface.",
   "title": "Boomerangs, elliptic curves and del Pezzo surfaces"
- },
- "2612.33113": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Siyi Wang",
-   "Hao Xu"
-  ],
-  "cats": [
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.33113",
-  "link": "https://arxiv.org/abs/2612.33113",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-22T13:32:42.012656+00:00",
-  "summary": "We construct a real analytic metric of strictly positive sectional curvature on $S^4\\times\\mathbb{CP}^3$ for which both coordinate projections are Riemannian submersions. The twistor map from the second factor to a four-sphere is also a Riemannian submersion. The same total space thus fibers over four-spheres with fibers $\\mathbb{CP}^3$ and $S^4\\times S^2$. To our knowledge, this is the first construction of positive sectional curvature on a product of two simply connected compact rank-one symmetric spaces of different types.",
-  "title": "Positive sectional curvature on $S^4\\times\\mathbb{CP}^3$"
- },
- "2612.33126": {
-  "announce": "cross",
-  "authors": [
-   "Kefeng Liu",
-   "Liangdi Zhang",
-   "Shiming Zhang"
-  ],
-  "cats": [
-   "math.AG",
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.33126",
-  "link": "https://arxiv.org/abs/2612.33126",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-22T13:32:42.012656+00:00",
-  "summary": "We give a curvature proof of Vojta's logarithmic $1+\\eps$ height inequality for curves over complex function fields, with no bound on the degree of the point.For $0<\\eps\\le1$ the additive constant in the normalized inequality is $O(\\eps^{-1})$. If $q$ denotes the sum of the discriminant and the truncated counting function, corrected for the zeros of the differential, this gives $h\\le q+O(\\sqrt{1+\\max\\{q,0\\}})$.The correction is intrinsic to the horizontal curve on the given model. The estimates hold on normal projective models and are uniform in the weights of a fixed collection of divisors on a smooth model.",
-  "title": "A curvature proof of Vojta's geometric height inequality"
- },
- "2612.33129": {
-  "announce": "cross",
-  "authors": [
-   "Kefeng Liu",
-   "Liangdi Zhang",
-   "Shiming Zhang"
-  ],
-  "cats": [
-   "math.AG",
-   "math.DG"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.33129",
-  "link": "https://arxiv.org/abs/2612.33129",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-22T13:32:42.012656+00:00",
-  "summary": "For a polarized variation of Hodge structure of weight one over a curve, we express the Arakelov defect as a ramification term and a curvature integral. The integral vanishes precisely when the lifted period map takes values in a diagonal disk in Siegel space.For semistable families of curves, we compute the slope defect for differentials with prescribed poles along marked sections.",
-  "title": "Ramification of period maps and slope defects of marked fibrations"
  },
  "2612.34707": {
   "announce": "new",
@@ -8874,30 +7890,5 @@
   "seen": "2026-12-25T13:07:23.873900+00:00",
   "summary": "We realize the descendant integrals of every semisimple cohomological field theory over $\\mathbb{C}$ with a flat unit as categorical enumerative invariants for all stable $(g,n)$ with $n\\geq 1$. Our construction starts from a product of Clifford algebras. A change of splitting of the noncommutative Hodge filtration implements the $R$-matrix action in Givental-Teleman reconstruction. Using the divisor equation of Shen and Tu, we show that varying the higher multiplications produces the translation required to preserve the flat unit.",
   "title": "Categorical enumerative invariants and semisimple cohomological field theories"
- },
- "2612.41102": {
-  "announce": "new",
-  "authors": [
-   "Kefeng Liu",
-   "Ziran Liu",
-   "Shing-Tung Yau"
-  ],
-  "cats": [
-   "math.DG",
-   "hep-th"
-  ],
-  "feeds": {
-   "ag": [
-    "Kefeng Liu"
-   ]
-  },
-  "id": "2612.41102",
-  "link": "https://arxiv.org/abs/2612.41102",
-  "matched": [
-   "Kefeng Liu"
-  ],
-  "seen": "2026-12-25T13:07:23.873900+00:00",
-  "summary": "A closed connected Riemannian manifold $(M^m,g)$, $m\\ge2$, admits an isometric totally geodesic hypersurface embedding in a complete manifold of positive sectional curvature without boundary if and only if it has a connected cover of degree $1$ or $2$ diffeomorphic to $S^m$ on which the lifted metric can be joined to a round metric through positively curved metrics. For $n\\ge6$, the homotopy sphere $D^n\\cup_\\varphi(-D^n)$ admits a positively curved metric with a closed embedded totally geodesic hypersurface if and only if the unit round metric $q$ on $S^{n-1}$ can be joined to $\\varphi^*q$ through positively curved metrics. If $[\\varphi]\\ne0$ in $\\Theta_n$, every such path contains a metric with global pinching ratio at most $1/4-\\epsilon_n$, where $\\epsilon_n>0$ depends only on $n$. In the space of positively curved metrics on $S^6$ with global pinching ratio greater than $1/4-\\epsilon_7$, exactly $28$ path components contain round metrics.",
-  "title": "Totally Geodesic Hypersurfaces and Paths of Positively Curved Metrics"
  }
 }

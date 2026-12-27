@@ -1,10 +1,10 @@
-Last run: 2026-12-27 14:49 UTC
+Last run: 2026-12-27 14:59 UTC
 Announcements downloaded: 0 (0 category feeds failed)
 New papers stored this run: 0
-Cleaned: 153 wrong keyword matches removed
+Cleaned: 42 stored matches removed
 Missed days still to catch up: none
 
-ag             |  104 items |   0 new this run
+ag             |   62 items |   0 new this run
 amplituhedron  |    8 items |   0 new this run
 broad          |  150 items |   0 new this run
 mathphys       |   41 items |   0 new this run
