@@ -23,3 +23,7 @@ r-KdV
 quantum KdV
 resurgence | math.AG,math-ph
 star product | math.QA,math-ph,math.AG
+Virasoro | math.AG
+Virasoro constraint
+Virasoro conjecture
+Virasoro operator
