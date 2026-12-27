@@ -5,7 +5,9 @@ Personal arXiv feeds, built from arXiv's daily announcement RSS (v3).
 Every run downloads the daily announcement feed of each category in
 CATEGORIES (one request each, from rss.arxiv.org), keeps "new" and "cross"
 announcements, and matches every announced paper against:
-  - authors/<feed>.txt : "Full name | (ignored) | optional categories"
+  - authors/<feed>.txt : "Full name | (ignored) | optional categories
+                          | optional keywords, separated by commas"
+    (with keywords, a paper is kept only if it contains at least one of them)
   - keywords/<feed>.txt: "expression | optional categories"
 Matches are added to data/papers.json (the store, which accumulates over
 time), and feeds/<feed>.xml is rebuilt from the store at every run.
@@ -134,7 +136,8 @@ def keyword_matches(expression, text):
 
 
 def read_lines(path, kind):
-    """Read an authors/ or keywords/ file -> [(label, categories), ...]."""
+    """Read an authors/ or keywords/ file -> [(label, categories, words), ...].
+    words (authors only): the paper must contain one of them, if any."""
     out = []
     for line in path.read_text(encoding="utf-8").splitlines():
         line = line.strip()
@@ -142,13 +145,16 @@ def read_lines(path, kind):
             continue
         parts = [p.strip() for p in line.split("|")]
         cats = DEFAULT_CATS
-        # authors: "name | query | cats" (query is no longer used)
+        # authors: "name | query | cats | words" (query is no longer used)
         # keywords: "expression | cats"
         cat_field = parts[2] if kind == "authors" and len(parts) > 2 else (
             parts[1] if kind == "keywords" and len(parts) > 1 else "")
         if cat_field:
             cats = {c.strip() for c in cat_field.split(",") if c.strip()}
-        out.append((parts[0], cats))
+        words = []
+        if kind == "authors" and len(parts) > 3:
+            words = [w.strip() for w in parts[3].split(",") if norm(w)]
+        out.append((parts[0], cats, words))
     return out
 
 
@@ -328,24 +334,39 @@ def save_store(store):
                                 sort_keys=True), encoding="utf-8")
 
 
+def line_matches(kind, line, paper, text):
+    """True if paper (text = its normalized title + abstract) matches line."""
+    label, cats, words = line
+    if not set(paper["cats"]) & cats:
+        return False
+    if kind == "keywords":
+        return keyword_matches(label, text)
+    return (any(name_matches(label, a) for a in paper["authors"])
+            and (not words or any(keyword_matches(w, text) for w in words)))
+
+
+def paper_text(paper):
+    return " ".join(norm(paper["title"] + " " + paper["summary"]))
+
+
 def clean_store(store, rules):
-    """Remove stored matches of single-letter keywords ('r-spin') that do not
-    start a word; papers left without any match leave the store.
-    Returns the number of matches removed."""
+    """Re-check stored matches of the strict lines: single-letter keywords
+    ('r-spin') and authors with keywords. Papers left without any match leave
+    the store. Returns the number of matches removed."""
     removed = 0
     for paper_id, entry in list(store.items()):
-        text = " ".join(norm(entry["title"] + " " + entry["summary"]))
+        text = paper_text(entry)
         for feed, (kind, lines) in rules.items():
-            if kind != "keywords" or feed not in entry["feeds"]:
-                continue
-            bad = {label for label, _ in lines if starts_with_letter(label)
-                   and label in entry["feeds"][feed]
-                   and not keyword_matches(label, text)}
+            stored = entry["feeds"].get(feed, [])
+            strict = {l[0] for l in lines if l[0] in stored and
+                      (l[2] or (kind == "keywords" and starts_with_letter(l[0])))}
+            bad = {label for label in strict
+                   if not any(line_matches(kind, l, entry, text)
+                              for l in lines if l[0] == label)}
             if not bad:
                 continue
             removed += len(bad)
-            entry["feeds"][feed] = [l for l in entry["feeds"][feed]
-                                    if l not in bad]
+            entry["feeds"][feed] = [l for l in stored if l not in bad]
             if not entry["feeds"][feed]:
                 del entry["feeds"][feed]
             entry["matched"] = sorted({l for ls in entry["feeds"].values()
@@ -437,7 +458,7 @@ def main():
     store = load_store()
     days = load_days(store)
 
-    # 1. the rules: feed name -> (kind, [(label, categories)])
+    # 1. the rules: feed name -> (kind, [(label, categories, words)])
     rules = {}
     for kind in ("authors", "keywords"):
         for path in sorted((ROOT / kind).glob("*.txt")):
@@ -447,7 +468,7 @@ def main():
     before = len(store)
     cleaned = clean_store(store, rules)
     if cleaned:
-        print(f"Cleaning: {cleaned} wrong keyword matches removed,"
+        print(f"Cleaning: {cleaned} stored matches removed,"
               f" {before - len(store)} papers dropped")
 
     todo = [c for c in CATEGORIES if c not in days.get(today.isoformat(), set())]
@@ -522,17 +543,11 @@ def main():
     added, per_feed_new = 0, {}
     for paper in {p["id"]: p for p in late + announced}.values():
         hits = {}
-        text = " ".join(norm(paper["title"] + " " + paper["summary"]))
+        text = paper_text(paper)
         for feed, (kind, lines) in rules.items():
-            for label, cats in lines:
-                if not set(paper["cats"]) & cats:
-                    continue
-                if kind == "authors":
-                    ok = any(name_matches(label, a) for a in paper["authors"])
-                else:
-                    ok = keyword_matches(label, text)
-                if ok:
-                    hits.setdefault(feed, []).append(label)
+            for line in lines:
+                if line_matches(kind, line, paper, text):
+                    hits.setdefault(feed, []).append(line[0])
         if not hits:
             continue
         entry = store.get(paper["id"])
@@ -561,7 +576,7 @@ def main():
     for day, count in sorted(caught.items()):
         report.append(f"Caught up: {day} ({count} announcements)")
     if cleaned:
-        report.append(f"Cleaned: {cleaned} wrong keyword matches removed")
+        report.append(f"Cleaned: {cleaned} stored matches removed")
     still = sorted({d.isoformat() for d, _ in missing_pages(days, today)})
     report.append(f"Missed days still to catch up: {', '.join(still) or 'none'}"
                   + (f" ({late_failures} catchup pages failed)"
