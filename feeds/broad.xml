@@ -4,7 +4,31 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 27 Dec 2026 12:43:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:40:31 +0000</lastBuildDate>
+    <item>
+      <title>Riemann-Hilbert problems for flopping contractions</title>
+      <link>https://arxiv.org/abs/2612.01447</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.01447</guid>
+      <pubDate>Sun, 27 Dec 2026 14:35:36 +0000</pubDate>
+      <author>Naoki Koseki</author>
+      <description>&lt;p&gt;&lt;b&gt;Naoki Koseki&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · math.AG, hep-th · cross · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We solve the Riemann-Hilbert problem associated to the Donaldson-Thomas theory for an arbitrary flopping contraction. Using the solution, we construct a tau function on the space of Bridgeland stability conditions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.01447"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cosmological spectroscopy: from KdV invariants to universal bounds on graviton production</title>
+      <link>https://arxiv.org/abs/2612.00124</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.00124</guid>
+      <pubDate>Sun, 27 Dec 2026 14:35:36 +0000</pubDate>
+      <author>Yulia A. Ageeva, Maxim A. Stepanov</author>
+      <description>&lt;p&gt;&lt;b&gt;Yulia A. Ageeva, Maxim A. Stepanov&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · hep-th, gr-qc, math-ph · new · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We develop a framework for cosmological spectroscopy that connects cosmological particle production with one-dimensional scattering theory and nonlinear integrable systems. Using the relationship between the Korteweg--de Vries equation and its modified counterpart, we construct continuous families of distinct, regular cosmological histories that generate identical tensor particle-production spectra in general relativity. The nonuniqueness of cosmological reconstruction thus emerges as a consequence of isospectral deformations. Despite this degeneracy, exact information about cosmological evolution remains accessible through spectral invariants. Scattering trace identities relate the logarithmic moments of particle-production spectra to the conserved integrals of the KdV hierarchy, thereby establishing exact constraints on the background geometry. Building on these relations, we derive a universal lower bound on the integrated tensor response to a finite contraction followed by re-expansion between static regions. This bound depends solely on the logarithmic depth of contraction and the total conformal duration of the evolution, independently of the detailed scale-factor profile. We characterize the sharp bound through a variational problem and establish its implications for the number density of produced gravitons and the vacuum-persistence probability. We illustrate our analytical results using two nonsingular bouncing backgrounds, demonstrating how integral properties of particle-production spectra can be constrained without reconstructing their full momentum dependence.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.00124"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Jordan blocks of quantum KdV from resonant BLZ polynomials at $c=-2$</title>
+      <link>https://arxiv.org/abs/2612.01968</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.01968</guid>
+      <pubDate>Sun, 27 Dec 2026 14:35:36 +0000</pubDate>
+      <author>Ye Zhou</author>
+      <description>&lt;p&gt;&lt;b&gt;Ye Zhou&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV · hep-th, math-ph, nlin.SI · cross · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;{At the free-fermion point $c=-2$, distinct quantum KdV eigenstates can acquire the same Bazhanov--Lukyanov--Zamolodchikov (BLZ) polynomial at integer momentum. We recover the joint action of the local charges on each resonant Virasoro Verma sector, up to simultaneous similarity, from the Wronskian coefficients and their first momentum derivatives along the colliding branches. We obtain the exact size of the largest Jordan block at each level and integer momentum. It is the same for every higher charge and grows as the square root of the level at fixed momentum. Within each joint generalized eigenspace the longest chains of all higher charges end on its unique common eigenline. The line survives in the irreducible quotient precisely when the continued monic Wronskian has nonzero constant term. Otherwise the multiplicity of its zero at the origin gives the level of the deepest singular submodule containing the line. We classify all even rational extensions of the oscillator with trivial local monodromy away from the origin and prove the projected-eigenvector count conjectured by Masoero and Ruzza. On the first singular level at even momentum, we also determine exactly how many local charges this count requires.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.01968"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds</title>
       <link>https://arxiv.org/abs/2612.38690</link>

@@ -4,7 +4,15 @@
     <title>arXiv – Mathematical Physics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Sun, 27 Dec 2026 12:43:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:40:31 +0000</lastBuildDate>
+    <item>
+      <title>Integrable kernels on Riemann surfaces, Riemann-Hilbert problems, and Fredholm determinants</title>
+      <link>https://arxiv.org/abs/2612.00372</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.00372</guid>
+      <pubDate>Sun, 27 Dec 2026 14:35:36 +0000</pubDate>
+      <author>Marco Bertola, Giulio Ruzza</author>
+      <description>&lt;p&gt;&lt;b&gt;Marco Bertola, Giulio Ruzza&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Giulio Ruzza, Marco Bertola · math-ph, math.AG, nlin.SI · cross · annoncé le 2 décembre 2026&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We extend the theory of integrable operators of Its--Izergin--Korepin--Slavnov type to contours embedded in a compact Riemann surface, $\mathcal R$, replacing the genus-zero scalar Cauchy kernel by the matrix Cauchy kernel associated with the Tyurin data of a framed vector bundle on $\mathcal R$. We then formulate a Riemann--Hilbert problem whose unique solvability is equivalent to the invertibility of the operator; the resolvent operator is again integrable and its kernel is expressed in terms of the solution to the Riemann--Hilbert problem and the matrix Cauchy kernel of an associated vector bundle. In contrast with the genus-zero case, existence of a solution to the Riemann--Hilbert problem does not imply uniqueness, and the geometric origin of this phenomenon is the non-vanishing of the first cohomology group of the associated bundle. We finally derive variational formulæ for the corresponding Fredholm determinant in terms of the Riemann--Hilbert solution, the associated Fay connections, and variations of the Tyurin data.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.00372"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Bouchard--Eynard topological recursion: x-y duality and integrability</title>
       <link>https://arxiv.org/abs/2612.39573</link>
