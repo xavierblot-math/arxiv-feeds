@@ -1,5 +1,6 @@
 # Feed: Algebraic Geometry
 # Format: Display name | query sent to arXiv as au:"query" | optional categories
+# Optional 4th column: keywords separated by commas; keep only papers containing at least one.
 # Rare surname -> just the surname. Common name -> "Firstname Surname" (+ categories).
 Adam Afandi | Afandi
 Pierrick Bousseau | Bousseau
@@ -17,7 +18,7 @@ Aitor Iribar López | Iribar
 Felix Janda | Janda
 Hannah Larson | Hannah Larson
 Jun Li | Jun Li | math.AG
-Kefeng Liu | Kefeng Liu | math.AG,math.DG
+Kefeng Liu | Kefeng Liu | math.AG | intersection number, Weil-Petersson, tautological, Witten, Gromov, moduli space, KdV, mirror, enumerative
 Melissa Liu | Melissa Liu | math.AG,math.SG
 Xiaobo Liu | Xiaobo Liu | math.AG,math-ph
 Steffen Marcus | Steffen Marcus
