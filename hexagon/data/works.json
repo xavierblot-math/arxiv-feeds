@@ -739,6 +739,43 @@
   "understanding": "none",
   "withdrawn": false
  },
+ "2612.04851": {
+  "arxiv": null,
+  "authors": [
+   "Ashton Wilson"
+  ],
+  "cats": [
+   "math.MP",
+   "math.CA",
+   "math.DS",
+   "math.NA",
+   "math.SP",
+   "math.ST",
+   "cs.NA",
+   "math-ph"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.04851",
+  "link": "https://hexagonmath.org/abs/2612.04851v1",
+  "matched": [
+   "resurgence"
+  ],
+  "origin": "mixed",
+  "pages": 42,
+  "pdf": "https://hexagonmath.org/pdf/2612.04851v1",
+  "seen": "2026-12-28T08:07:52.635000+00:00",
+  "summary": "We present a cross-domain mathematical synthesis, random-effects meta-analysis, discrepancy retrospective, and five-pillar frontier discharge unifying three monographs on Hopf-bundle attitude–orbit mechanics, triaxial small-body dynamics, and null-cone quantum gravity with Hagedorn nuclearity. Through a four-stage systematic review ($148$ records screened to $90$ primary sources; $42$ sub-models consolidated into an $18$-system cohort across six mechanisms and three domains), every model is re-derived from its governing differential, variational, or operator equation. Twenty closed-form theorems unify the Hopf coordinate $y=\\sin^2(\\theta/2)$ on $S^3$; prescribed-loss Keplerian dissipation barriers ($R_{\\mathrm{diss}}>9.32$); Legendre sign duality on Bennu ($3C_{22}+J_2/2=0.030846$); extended-body equilibrium shifts and two-window planar $L_4$ stability; Poncelet–Clark–Behringer regolith braking ($11.51\\text{ cm}$ at $600\\text{ kg/m}^3$ for a hypothetical $3.0\\text{ m}$-radius lander ring) with an unconditional overburden floor; Woltjer–Arnold $m=1$ Beltrami coercivity and cubic Morse index; conformal $S^2_R$ collar Hilbert–Schmidt norms; pairwise heterogeneity and restricted maximum likelihood (REML) estimators; plus five frontier discharges covering $(\\varphi,\\sqrt{2})$ Bryuno–Melnikov overlap, conditional $S^3$ near-helical cones and forced Beltrami basins, $4\\times 4$ cohort decoupling with Borel–Écalle resurgence, 3D Bethe percolation with Volterra–Poncelet memory, and certified interval branch-and-bound maximization on the Log-Cholesky manifold. Across the cohort ($\\hat{\\mu}_{\\mathrm{RE}}=4.44\\pm 0.43$, $Q_{\\mathrm{total}}=839.61$), mechanism explains $99.37\\%$ of heterogeneity versus $0.48\\%$ for domain, and governing-equation checks detect $24/24$ discrepancies versus $0/12$ pre-derivation items for scalar checks. Companion Lean 4 suites ($30$ choice-free, $17$ real/complex) fully formalize the algebraic, variational, spectral-collar, meta-analytic, and abstract branch-and-bound theorems and verify component lemmas for the remaining ODE, PDE, and analytic results alongside prose proofs and interval enclosures.",
+  "title": "Hopf Gauge Mechanics, Multipole Equilibria, and Horizon Nuclearity: Meta-Analysis and Retrospective",
+  "tools": [
+   "Gemini Neon"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
  "2612.08298": {
   "arxiv": null,
   "authors": [
@@ -820,6 +857,65 @@
   "title": "Balancing genus-zero Witten 6-spin descendant numbers",
   "tools": [],
   "understanding": "all",
+  "withdrawn": false
+ },
+ "2612.09922": {
+  "arxiv": null,
+  "authors": [
+   "Yexu Xing"
+  ],
+  "cats": [
+   "math.AG",
+   "math.MP",
+   "math.RT"
+  ],
+  "feeds": {
+   "topics": [
+    "topological recursion"
+   ]
+  },
+  "id": "2612.09922",
+  "link": "https://hexagonmath.org/abs/2612.09922v1",
+  "matched": [
+   "topological recursion"
+  ],
+  "origin": "mixed",
+  "pages": 76,
+  "pdf": "https://hexagonmath.org/pdf/2612.09922v1",
+  "seen": "2026-12-28T03:38:13.312000+00:00",
+  "summary": "For a quiver with $m$ vertices and $f$ arrows per ordered pair, we prove that the wave function of topological recursion recovers the motivic Donaldson--Thomas series to all orders, for all positive integers $m$ and $f$. When $r\\geq 2$ simple zeros of the second coordinate coalesce, the recursion uses a local root of the projection to select $r$ of the $fr$ sheets at the resulting pole. We determine the change of integration endpoint and extend the construction to rational second coordinates, including the residue at infinity at resonance. For a general symmetric quiver we construct connected multipoint functions by cutting and joining colored cyclic words. A quartic identity in the vertex weights characterizes when generalized topological recursion on a sphere recovers these functions at generic weights. We also obtain residue formulas on the Nahm discriminant, sharp pole bounds and meromorphic continuation of the stable functions on a logarithmic cover for every symmetric quiver. Adding two loops at each vertex of the uniform two-vertex quiver produces a pole at an unramified point of the equal-weight branch. For every integer $\\chi>0$, the coefficient of $\\hbar^\\chi$ in the logarithm of the wave has pole order $2\\chi$ there, with leading coefficient invariant under independent formal shifts.",
+  "title": "Motivic Donaldson--Thomas series and topological recursion for symmetric quivers",
+  "tools": [],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.10037": {
+  "arxiv": null,
+  "authors": [
+   "Santiago Pineda Montoya",
+   "Vedran Menđušić"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "marked curves"
+   ]
+  },
+  "id": "2612.10037",
+  "link": "https://hexagonmath.org/abs/2612.10037v1",
+  "matched": [
+   "marked curves"
+  ],
+  "origin": "mixed",
+  "pages": 17,
+  "pdf": "https://hexagonmath.org/pdf/2612.10037v1",
+  "seen": "2026-12-28T05:59:01.361000+00:00",
+  "summary": "We give a marked inverse period dictionary from the trinomial coordinates of a six-line double plane to a two-Wilson-line Narain chart of its K3 partner. An index-two even sublattice is essential. Four primitive gauge embeddings give explicit representatives. Rational period lines give constant torsion holonomies in each frame. A short-vector test in the dual moving lattice recovers all extra roots and the Mordell–Weil height forms of four elliptic frames. We give the parameters of the seven trinomial curves and work out their fibre configurations. At the point N16 the four frames have the same height lattice of determinant six. A symmetric-square construction glues the period data on a congruence cover and detects a global cusp obstruction. The identifications of the marked curves use the period calibration of the companion studies.",
+  "title": "Wilson coordinates, enhanced roots and four elliptic frames of trinomial K3 partners",
+  "tools": [],
+  "understanding": "some",
   "withdrawn": false
  }
 }
