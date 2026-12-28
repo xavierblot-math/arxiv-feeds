@@ -1,4 +1,4 @@
-Last run: 2026-12-27 20:42 UTC
+Last run: 2026-12-28 02:13 UTC
 Announcements downloaded: 0 (0 category feeds failed)
 New papers stored this run: 0
 Missed days still to catch up: none
