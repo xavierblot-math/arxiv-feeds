@@ -7890,5 +7890,191 @@
   "seen": "2026-12-25T13:07:23.873900+00:00",
   "summary": "We realize the descendant integrals of every semisimple cohomological field theory over $\\mathbb{C}$ with a flat unit as categorical enumerative invariants for all stable $(g,n)$ with $n\\geq 1$. Our construction starts from a product of Clifford algebras. A change of splitting of the noncommutative Hodge filtration implements the $R$-matrix action in Givental-Teleman reconstruction. Using the divisor equation of Shen and Tu, we show that varying the higher multiplications produces the translation required to preserve the flat unit.",
   "title": "Categorical enumerative invariants and semisimple cohomological field theories"
+ },
+ "2612.42381": {
+  "announce": "cross",
+  "announced": "2026-12-29",
+  "authors": [
+   "Alexei Rybkin"
+  ],
+  "cats": [
+   "math.AP",
+   "math-ph",
+   "math.MP",
+   "math.SP",
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ]
+  },
+  "id": "2612.42381",
+  "link": "https://arxiv.org/abs/2612.42381",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries"
+  ],
+  "seen": "2026-12-29T12:41:39.912607+00:00",
+  "summary": "We construct an inverse scattering transform for the Korteweg-de Vries equation with arbitrary real initial data $q\\in L^2(\\mathbb{R})$. Splitting $q$ at the origin, we take the reflection coefficient of each fragment for incidence from its free half-line. Their values on the positive half-axis determine the two Titchmarsh-Weyl functions, including the singular parts of the spectral measures. We solve the left Marchenko equation in the Hardy space $H^2_+$. In the equivalent integral realization a single Marchenko row gives both the left Jost wave and the transmitted wave. We recover the solution from a regularized Fredholm determinant with an explicit diagonal correction and a second, ordinary Fredholm determinant. Both factors are strictly positive. Under $L^2$ approximation the corresponding operators converge in Hilbert-Schmidt norm and trace norm, respectively. A localized conservation law upgrades weak convergence of the fields to strong convergence in $L^2$, uniformly on compact time intervals, and gives the strong initial trace. An explicit Coulomb tail supported on the right half-line produces logarithmic displacement of the leading soliton; we derive its profile and phase directly from the reconstruction formula.",
+  "title": "An Inverse Scattering Transform for KdV with General Square-Integrable Initial Data"
+ },
+ "2612.42681": {
+  "announce": "new",
+  "announced": "2026-12-29",
+  "authors": [
+   "Xiao-Lei Liu",
+   "Jia-Yao Wang"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Xiaobo Liu"
+   ]
+  },
+  "id": "2612.42681",
+  "link": "https://arxiv.org/abs/2612.42681",
+  "matched": [
+   "Xiaobo Liu"
+  ],
+  "seen": "2026-12-29T12:41:39.912607+00:00",
+  "summary": "We determine the sharp lower bounds for the modular invariants of non-isotrivial fibrations of genus three over smooth projective curves.",
+  "title": "Sharp lower bounds for modular invariants of fibrations of genus three"
+ },
+ "2612.42758": {
+  "announce": "new",
+  "announced": "2026-12-29",
+  "authors": [
+   "Samuel Grushevsky",
+   "David Holmes",
+   "Martin M\\\"oller"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Samuel Grushevsky"
+   ]
+  },
+  "id": "2612.42758",
+  "link": "https://arxiv.org/abs/2612.42758",
+  "matched": [
+   "Samuel Grushevsky"
+  ],
+  "seen": "2026-12-29T12:41:39.912607+00:00",
+  "summary": "We construct a proper moduli stack containing the strata of abelian differentials on curves, defined in every characteristic, in which the strata are dense away from an explicit finite set of primes. In characteristic zero it coincides with the multi-scale compactification of [BCGGM3]. We show that our new compactification is smooth with normal crossings boundary away from this finite set of primes. The main technical step is to make sense of the global residue condition in arbitrary characteristic. We use the compactification to determine the number of connected components of strata of abelian differentials in large enough positive characteristic. In the special case of the genus one strata of type $(p,-p)$ we retrieve Katz-Mazur's proper integral model of the modular curves $X_1(p)$ from a new viewpoint.",
+  "title": "The irreducible components of strata of curves with a differential in positive characteristic"
+ },
+ "2612.43121": {
+  "announce": "cross",
+  "announced": "2026-12-29",
+  "authors": [
+   "Leon A Takhtajan"
+  ],
+  "cats": [
+   "math.AG",
+   "hep-th"
+  ],
+  "feeds": {
+   "topics": [
+    "moduli of curves"
+   ]
+  },
+  "id": "2612.43121",
+  "link": "https://arxiv.org/abs/2612.43121",
+  "matched": [
+   "moduli of curves"
+  ],
+  "seen": "2026-12-29T12:41:39.912607+00:00",
+  "summary": "This survey addresses various topics in the complex, symplectic, spectral, and algebraic geometry of moduli spaces of algebraic curves and of stable vector bundles over a curve.",
+  "title": "Analytic geometry of moduli of curves and bundles"
+ },
+ "2612.43562": {
+  "announce": "new",
+  "announced": "2026-12-29",
+  "authors": [
+   "Teruhisa Tsuda"
+  ],
+  "cats": [
+   "nlin.SI"
+  ],
+  "feeds": {
+   "broad": [
+    "tau function"
+   ]
+  },
+  "id": "2612.43562",
+  "link": "https://arxiv.org/abs/2612.43562",
+  "matched": [
+   "tau function"
+  ],
+  "seen": "2026-12-29T12:41:39.912607+00:00",
+  "summary": "In this paper we study a $q$-analogue of the third Painlev\\'e equation of type $D_7$ using the $\\tau$-function formalism for the birational action of the extended affine Weyl group $\\widetilde W(A_4^{(1)})$. The time evolution is induced by a half-translation, and a quotient of its centralizer gives rise to the $\\widetilde W(A_1^{(1)})$-symmetry of the equation. This symmetry generates a sequence of algebraic solutions from a simple one. We present a Casorati determinant formula for the associated $\\tau$-functions, in which the matrix entries are given by a $q$-analogue of Laguerre polynomials. The key to the proof is to exploit two lowering operators for these polynomials, thereby identifying a Toda-type recurrence relation for the $\\tau$-functions with Jacobi's identity. In the continuous limit, the Casorati determinants naturally reduce to Wronski determinants of Laguerre polynomials, yielding an explicit formula for algebraic solutions of the third Painlev\\'e equation of type $D_7$.",
+  "title": "Determinant formula for algebraic solutions of a $q$-analogue of the third Painlev\\'e equation of type $D_7$"
+ },
+ "2612.45139": {
+  "announce": "new",
+  "announced": "2026-12-29",
+  "authors": [
+   "Yoshiki Fukusumi",
+   "Himanshu Parihar"
+  ],
+  "cats": [
+   "hep-th",
+   "cond-mat.stat-mech",
+   "cond-mat.str-el",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV",
+    "Korteweg-de Vries"
+   ],
+   "topics": [
+    "quantum KdV"
+   ]
+  },
+  "id": "2612.45139",
+  "link": "https://arxiv.org/abs/2612.45139",
+  "matched": [
+   "KdV",
+   "Korteweg-de Vries",
+   "quantum KdV"
+  ],
+  "seen": "2026-12-29T12:41:39.912607+00:00",
+  "summary": "We construct the quantum Korteweg-de Vries (KdV) charges of two-dimensional Carrollian conformal field theory whose symmetry algebra is the centrally extended BMS$_3$ algebra with superrotation current $T$ and supertranslation current $M$. Contracting the Virasoro KdV charges on the vacuum that the ultra-relativistic limit selects, we obtain a closed form expression for all spins. The resulting charges form a supertranslation tower $I^M_{2n-1}$ that is given by the classical part of the Virasoro charge transcribed to $M$, and a mixed tower $I^L_{2n-1}$, linear in $T$ which inherits genuine quantum corrections. An intrinsic construction on the BMS$_3$ cylinder reproduces this through spin six and shows that the corrections are required for commutativity. On highest-weight modules the charges are non-diagonalisable, their generalised eigenvalues are polynomial in $(h_L,h_M,c_L,c_M)$ and depend on a descendant only through its oscillator content, and resum the KdV-deformed characters into closed infinite products. The construction extends to the Carrollian $W_N$-algebras built from free fields. For $N=3$ we obtain the charges of spins $2$, $3$, $5$ and $6$ from the quantum Boussinesq hierarchy and find a one-loop term that no local lower charge can absorb, together with algebraic generalised eigenvalues whose characters nevertheless remain in closed form.",
+  "title": "Quantum KdV charges in Carrollian conformal field theory"
+ },
+ "2612.45211": {
+  "announce": "new",
+  "announced": "2026-12-29",
+  "authors": [
+   "Gavril Farkas"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Gavril Farkas"
+   ],
+   "topics": [
+    "moduli space of curves"
+   ]
+  },
+  "id": "2612.45211",
+  "link": "https://arxiv.org/abs/2612.45211",
+  "matched": [
+   "Gavril Farkas",
+   "moduli space of curves"
+  ],
+  "seen": "2026-12-29T12:41:39.912607+00:00",
+  "summary": "By computing the class of a non-abelian Brill--Noether divisor, we establish that the moduli space of curves of genus 19 is of general type. This is the smallest genus for which such a result is known. A variation of this construction also shows that both M_{20} and (virtually) M_{21} are also of general type. We then compute the class of the Mukai-Petri divisor on M_{16} and, as an application, we show that the moduli space R_{16} of stable Prym curves of genus 16 is of general type. This case remained opened, due to the failure of the Prym-Green Conjecture in genus 16.",
+  "title": "Non-abelian Brill-Noether divisors and the Kodaira dimension of M_{19} and M_{20}"
  }
 }

@@ -4,7 +4,31 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:14:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:44:14 +0000</lastBuildDate>
+    <item>
+      <title>An Inverse Scattering Transform for KdV with General Square-Integrable Initial Data</title>
+      <link>https://arxiv.org/abs/2612.42381</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42381</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
+      <author>Alexei Rybkin</author>
+      <description>&lt;p&gt;&lt;b&gt;Alexei Rybkin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · math.AP, math-ph, math.MP, math.SP, nlin.SI · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct an inverse scattering transform for the Korteweg-de Vries equation with arbitrary real initial data $q\in L^2(\mathbb{R})$. Splitting $q$ at the origin, we take the reflection coefficient of each fragment for incidence from its free half-line. Their values on the positive half-axis determine the two Titchmarsh-Weyl functions, including the singular parts of the spectral measures. We solve the left Marchenko equation in the Hardy space $H^2_+$. In the equivalent integral realization a single Marchenko row gives both the left Jost wave and the transmitted wave. We recover the solution from a regularized Fredholm determinant with an explicit diagonal correction and a second, ordinary Fredholm determinant. Both factors are strictly positive. Under $L^2$ approximation the corresponding operators converge in Hilbert-Schmidt norm and trace norm, respectively. A localized conservation law upgrades weak convergence of the fields to strong convergence in $L^2$, uniformly on compact time intervals, and gives the strong initial trace. An explicit Coulomb tail supported on the right half-line produces logarithmic displacement of the leading soliton; we derive its profile and phase directly from the reconstruction formula.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.42381"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quantum KdV charges in Carrollian conformal field theory</title>
+      <link>https://arxiv.org/abs/2612.45139</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45139</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
+      <author>Yoshiki Fukusumi, Himanshu Parihar</author>
+      <description>&lt;p&gt;&lt;b&gt;Yoshiki Fukusumi, Himanshu Parihar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · hep-th, cond-mat.stat-mech, cond-mat.str-el, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct the quantum Korteweg-de Vries (KdV) charges of two-dimensional Carrollian conformal field theory whose symmetry algebra is the centrally extended BMS$_3$ algebra with superrotation current $T$ and supertranslation current $M$. Contracting the Virasoro KdV charges on the vacuum that the ultra-relativistic limit selects, we obtain a closed form expression for all spins. The resulting charges form a supertranslation tower $I^M_{2n-1}$ that is given by the classical part of the Virasoro charge transcribed to $M$, and a mixed tower $I^L_{2n-1}$, linear in $T$ which inherits genuine quantum corrections. An intrinsic construction on the BMS$_3$ cylinder reproduces this through spin six and shows that the corrections are required for commutativity. On highest-weight modules the charges are non-diagonalisable, their generalised eigenvalues are polynomial in $(h_L,h_M,c_L,c_M)$ and depend on a descendant only through its oscillator content, and resum the KdV-deformed characters into closed infinite products. The construction extends to the Carrollian $W_N$-algebras built from free fields. For $N=3$ we obtain the charges of spins $2$, $3$, $5$ and $6$ from the quantum Boussinesq hierarchy and find a one-loop term that no local lower charge can absorb, together with algebraic generalised eigenvalues whose characters nevertheless remain in closed form.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45139"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Determinant formula for algebraic solutions of a $q$-analogue of the third Painlev\'e equation of type $D_7$</title>
+      <link>https://arxiv.org/abs/2612.43562</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.43562</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
+      <author>Teruhisa Tsuda</author>
+      <description>&lt;p&gt;&lt;b&gt;Teruhisa Tsuda&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · nlin.SI · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper we study a $q$-analogue of the third Painlev\&amp;#x27;e equation of type $D_7$ using the $\tau$-function formalism for the birational action of the extended affine Weyl group $\widetilde W(A_4^{(1)})$. The time evolution is induced by a half-translation, and a quotient of its centralizer gives rise to the $\widetilde W(A_1^{(1)})$-symmetry of the equation. This symmetry generates a sequence of algebraic solutions from a simple one. We present a Casorati determinant formula for the associated $\tau$-functions, in which the matrix entries are given by a $q$-analogue of Laguerre polynomials. The key to the proof is to exploit two lowering operators for these polynomials, thereby identifying a Toda-type recurrence relation for the $\tau$-functions with Jacobi&amp;#x27;s identity. In the continuous limit, the Casorati determinants naturally reduce to Wronski determinants of Laguerre polynomials, yielding an explicit formula for algebraic solutions of the third Painlev\&amp;#x27;e equation of type $D_7$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.43562"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Cosmological spectroscopy: from KdV invariants to universal bounds on graviton production</title>
       <link>https://arxiv.org/abs/2612.00124</link>

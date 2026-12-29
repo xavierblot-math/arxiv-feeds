@@ -4,7 +4,31 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:14:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:44:14 +0000</lastBuildDate>
+    <item>
+      <title>Sharp lower bounds for modular invariants of fibrations of genus three</title>
+      <link>https://arxiv.org/abs/2612.42681</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42681</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
+      <author>Xiao-Lei Liu, Jia-Yao Wang</author>
+      <description>&lt;p&gt;&lt;b&gt;Xiao-Lei Liu, Jia-Yao Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Xiaobo Liu · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We determine the sharp lower bounds for the modular invariants of non-isotrivial fibrations of genus three over smooth projective curves.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.42681"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The irreducible components of strata of curves with a differential in positive characteristic</title>
+      <link>https://arxiv.org/abs/2612.42758</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42758</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
+      <author>Samuel Grushevsky, David Holmes, Martin M\"oller</author>
+      <description>&lt;p&gt;&lt;b&gt;Samuel Grushevsky, David Holmes, Martin M\&amp;quot;oller&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Samuel Grushevsky · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct a proper moduli stack containing the strata of abelian differentials on curves, defined in every characteristic, in which the strata are dense away from an explicit finite set of primes. In characteristic zero it coincides with the multi-scale compactification of [BCGGM3]. We show that our new compactification is smooth with normal crossings boundary away from this finite set of primes. The main technical step is to make sense of the global residue condition in arbitrary characteristic. We use the compactification to determine the number of connected components of strata of abelian differentials in large enough positive characteristic. In the special case of the genus one strata of type $(p,-p)$ we retrieve Katz-Mazur&amp;#x27;s proper integral model of the modular curves $X_1(p)$ from a new viewpoint.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.42758"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Non-abelian Brill-Noether divisors and the Kodaira dimension of M_{19} and M_{20}</title>
+      <link>https://arxiv.org/abs/2612.45211</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45211</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
+      <author>Gavril Farkas</author>
+      <description>&lt;p&gt;&lt;b&gt;Gavril Farkas&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gavril Farkas · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;By computing the class of a non-abelian Brill--Noether divisor, we establish that the moduli space of curves of genus 19 is of general type. This is the smallest genus for which such a result is known. A variation of this construction also shows that both M_{20} and (virtually) M_{21} are also of general type. We then compute the class of the Mukai-Petri divisor on M_{16} and, as an application, we show that the moduli space R_{16} of stable Prym curves of genus 16 is of general type. This case remained opened, due to the failure of the Prym-Green Conjecture in genus 16.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45211"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The asymptotic slopes of $\bar{M}_g$ and $\bar{A}_g$</title>
       <link>https://arxiv.org/abs/2612.02343</link>
