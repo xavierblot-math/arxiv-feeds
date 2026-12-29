@@ -4,7 +4,15 @@
     <title>Hexagon – Authors and keywords</title>
     <link>https://hexagonmath.org</link>
     <description>Hexagon works (personal feed)</description>
-    <lastBuildDate>Mon, 28 Dec 2026 10:27:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:26:48 +0000</lastBuildDate>
+    <item>
+      <title>[AI] The Virasoro Gerbe and Perret Gravity II: Quantum Theory</title>
+      <link>https://hexagonmath.org/abs/2612.10694v1</link>
+      <guid isPermaLink="false">hexagon:2612.10694</guid>
+      <pubDate>Tue, 29 Dec 2026 00:19:33 +0000</pubDate>
+      <author>Ryan Mickler</author>
+      <description>&lt;p&gt;&lt;b&gt;Ryan Mickler&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: AI · Human understanding: partial · Tools: Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6, Claude Fable 5.1, Claude Fable 5.2, GPT-6.3 Astra · 145 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: resurgence · math-ph, math.GT, math.QA, math.DG&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In Paper I of this series we introduced the Virasoro gerbe of a Seifert fibration, the lifting bundle gerbe constructed from the Virasoro central extension, and computed its holonomy, whose logarithm is the action of Perret gravity, a three-dimensional field theory. This paper asks the question: what topological quantum field theory does the gerbe describe? Starting from a formal reduction of the path integral along the fibres, we define a partition function for Perret gravity, at the admissible central charges, on every closed oriented Seifert fibration $X$ over an orientable base with nonzero Euler number. It is a phase times the value of a two-dimensional topological field theory on the base orbifold, with a continuous set of labels and a partially defined trace, in which each exceptional fibre is a local operator with an explicit formula. It depends only on the oriented $3$-manifold and not on the fibration, and at every rational admissible central charge it is a finite sum. Let $X$ be a Brieskorn sphere with three exceptional fibres, oriented as the link of a singularity. At the central charges $12-6K$ and $12+6K$, for integers $K\ge3$, the partition function is $\sqrt2$ times the $\mathrm{SU}(2)$ Witten--Reshetikhin--Turaev invariant at level $K-2$, of $-X$ and of $X$ respectively, plus a constant times a regularized sum of residues of a meromorphic function. The nonzero residues fall into finitely many groups, one for each irreducible flat $\mathrm{SL}(2,\mathbb{C})$-connection. Each $\mathrm{SU}(2)$-connection gives a nonzero term, and the groups of the connections that come from classical solutions of Perret gravity have regularized sum zero. The main motivation for many of the calculations is the work of Gukov, Mariño and Putrov on resurgence in complex Chern--Simons theory. For their example $\Sigma(2,3,7)$ we give an explicit formula for the partition function at every rational central charge other than $12$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.10694v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.10694v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[mixed] Hopf Gauge Mechanics, Multipole Equilibria, and Horizon Nuclearity: Meta-Analysis and Retrospective</title>
       <link>https://hexagonmath.org/abs/2612.04851v1</link>

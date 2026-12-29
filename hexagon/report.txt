@@ -1,10 +1,8 @@
-Last run with changes: 2026-12-28 10:26 UTC
-Works read: 600
+Last run with changes: 2026-12-29 04:26 UTC
+Works read: 500
 Still to read: nothing
-New works stored: 3
-Items in the feed: 29 (store: 29)
+New works stored: 1
+Items in the feed: 30 (store: 30)
 
 Matched this run (100 most recent at most):
-  2026-12-28 | resurgence                               | [mixed] Hopf Gauge Mechanics, Multipole Equilibria, and Horizon Nuclearity: Me
-  2026-12-28 | marked curves                            | [mixed] Wilson coordinates, enhanced roots and four elliptic frames of trinomi
-  2026-12-28 | topological recursion                    | [mixed] Motivic Donaldson--Thomas series and topological recursion for symmetr
+  2026-12-29 | resurgence                               | [AI] The Virasoro Gerbe and Perret Gravity II: Quantum Theory
