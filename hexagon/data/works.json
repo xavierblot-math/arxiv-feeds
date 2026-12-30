@@ -956,5 +956,99 @@
   ],
   "understanding": "some",
   "withdrawn": false
+ },
+ "2612.12117": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.AG",
+   "math.NT",
+   "math.RT"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12117",
+  "link": "https://hexagonmath.org/abs/2612.12117v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 40,
+  "pdf": "https://hexagonmath.org/pdf/2612.12117v1",
+  "seen": "2026-12-30T08:53:31.853000+00:00",
+  "summary": "We propose a proof of the strong arithmetic density conjecture of Esnault and Kerz. For a smooth geometrically connected variety over a finite field of characteristic $p$ and a fixed semisimple residual class in characteristic $\\ell\\ne p$, Frobenius-periodic points are dense in every closed subset stable under a positive power of Frobenius preserving the residual class. The proof uses a finite geometric image argument that includes $\\ell=2$. We then apply density to the geometric assertions of Kashiwara over separably closed fields of positive characteristic. For semisimple perverse $\\overline{\\mathbf Q}_\\ell$-sheaves, these include decomposition under proper direct image, relative hard Lefschetz for projective morphisms, and semisimplicity of the graded pieces of the centered monodromy filtration on nearby and vanishing cycles.",
+  "title": "Arithmetic density and Kashiwara’s conjectures in positive characteristic",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.12165": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12165",
+  "link": "https://hexagonmath.org/abs/2612.12165v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 22,
+  "pdf": "https://hexagonmath.org/pdf/2612.12165v1",
+  "seen": "2026-12-30T10:18:47.290000+00:00",
+  "summary": "Let $E$ be a nonisotrivial elliptic curve over a one-variable function field $F$ with algebraically closed constants. In characteristic zero we propose a proof that every nontorsion point $P$ satisfies $\\widehat h_{E/F}(P)\\ge 1/(655360D)$, where $D$ is the degree of $P$ over the field obtained by adjoining all torsion points. This implies the inverse-degree bound in Silverman’s Conjecture 1 over the original field. In characteristic $p>0$ we obtain an inverse-degree bound over the maximal separable part of the torsion field, including in characteristics two and three. Over the perfect torsion field we give a correction in terms of translations of a finite orbit. The argument uses ramification at supersingular fibres, a differential on the point curve, specialization of divisors and gonality on full modular curves.",
+  "title": "Relative elliptic heights over geometric function fields",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.12167": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.CO",
+   "math.NT"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12167",
+  "link": "https://hexagonmath.org/abs/2612.12167v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 3,
+  "pdf": "https://hexagonmath.org/pdf/2612.12167v1",
+  "seen": "2026-12-30T10:13:12.143000+00:00",
+  "summary": "We give a negative answer to a question of Alon, Angel, Benjamini and Lubetzky about sums and products along a matching. For every sufficiently large $n$ we construct a labeling of the endpoints of $n$ disjoint edges by $2n$ distinct positive integers such that the number of distinct edge sums and the number of distinct edge products are both $O((n\\log n)^{6/7})$. A congruence cancels a denominator in the sum and makes it possible to recover each edge from either endpoint.",
+  "title": "Sublinear sums and products on an integer matching",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "some",
+  "withdrawn": false
  }
 }

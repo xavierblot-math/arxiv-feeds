@@ -1,8 +1,10 @@
-Last run with changes: 2026-12-29 04:26 UTC
-Works read: 500
+Last run with changes: 2026-12-30 12:21 UTC
+Works read: 700
 Still to read: nothing
-New works stored: 1
-Items in the feed: 30 (store: 30)
+New works stored: 3
+Items in the feed: 33 (store: 33)
 
 Matched this run (100 most recent at most):
-  2026-12-29 | resurgence                               | [AI] The Virasoro Gerbe and Perret Gravity II: Quantum Theory
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Relative elliptic heights over geometric function fields
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Sublinear sums and products on an integer matching
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Arithmetic density and Kashiwara’s conjectures in positive characteris
