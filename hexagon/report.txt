@@ -1,10 +1,10 @@
-Last run with changes: 2026-12-30 12:21 UTC
-Works read: 700
+Last run with changes: 2026-12-30 19:56 UTC
+Works read: 600
 Still to read: nothing
 New works stored: 3
-Items in the feed: 33 (store: 33)
+Items in the feed: 36 (store: 36)
 
 Matched this run (100 most recent at most):
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Relative elliptic heights over geometric function fields
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Sublinear sums and products on an integer matching
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Arithmetic density and Kashiwara’s conjectures in positive characteris
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Integrality of isolated local systems with fixed boundary classes
+  2026-12-30 | KdV                                      | [mixed] Zero-Root Logarithmic-Bell and Syzygy-Graded Bilinear-Macaulay Lineari
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Freeness of Mellin transforms on the full comparison locus

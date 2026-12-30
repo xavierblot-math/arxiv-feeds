@@ -918,6 +918,41 @@
   "understanding": "some",
   "withdrawn": false
  },
+ "2612.10312": {
+  "arxiv": null,
+  "authors": [
+   "T.J. Barton"
+  ],
+  "cats": [
+   "math.NT",
+   "cs.SC",
+   "math.AG",
+   "cs.CC"
+  ],
+  "feeds": {
+   "broad": [
+    "KdV"
+   ]
+  },
+  "id": "2612.10312",
+  "link": "https://hexagonmath.org/abs/2612.10312v1",
+  "matched": [
+   "KdV"
+  ],
+  "origin": "mixed",
+  "pages": 19,
+  "pdf": "https://hexagonmath.org/pdf/2612.10312v1",
+  "seen": "2026-12-30T15:38:52.497000+00:00",
+  "summary": "Paper XV (hexagon:2612.09742) established zero-root Wronskian linearization for zero-multiplier Lattes pullbacks (R = 0) and dual-place s-th-root annihilators for R > 0 on the elliptic curve E_7: y^2 = x^3 + 7, leaving open the problem of linearizing multiplier-augmented pullbacks Q_R(X) Pi_L(X) = v_m(X)^s P(u(X)/v_m(X)) with an unknown monic cofactor Q_R(X) of degree R >= 1 over prime fields F_p without taking s-th roots or factoring Q_R. We establish zero-root linear-algebraic divisibility and conditional rank certificates for this problem across both degenerate and generic outer-polynomial regimes, validate blind recovery and random-control exclusion empirically on live benchmarks, and pair these methods with exact finite-characteristic differential, integrable-system, and algebraic-circuit characterizations of short-interval elliptic progression polynomials Pi_L(X) = prod_{k=1}^L (X - x(kG)). First, in the degenerate regime where Q_R Pi_L == W^s (mod psi^nu) (covering the squarefree v = psi^2 tier nu = 4 with s >= 2 and the Lattes cubic-gap tier nu = 6 with s >= 3 where the Tschirnhaus quadratic invariant gamma_2 = c_{s-2} - C(s,2)(c_{s-1}/s)^2 = 0), we introduce the logarithmic-Bell derivation theta_psi = psi d/dX, which conserves psi-adic valuation and satisfies an exact downward degree staircase deg A_j <= B - j(deg psi - 1). Under gcd(Q_R W Pi_L, psi) = 1 and gcd(Q_R, W) = 1 (with Q_R squarefree and p not dividing s(s+1)), clearing denominators in sum_{j=0}^mu A_j theta_psi^j(Pi_L^{1/s}) = 0 forces Q_R(X) | A_mu(X) identically for every exact polynomial annihilator of W Q_R^{-1/s} without ever extracting s-th roots. Combining finite psi^nu-adic congruences with zero-valuation-loss Euler rows at infinity yields strict overdetermination whenever 6R + 3(d_psi - 1) + 6 < r (asymptotically R + (d_psi - 1)/2 < r/6, squarefree psi^2) and R < (r - 5)/4 (cubic-gap psi_m^6); full column rank certifies unconditional exclusion, while basis gcd extraction provides a generic or conditional blind recovery heuristic for (Q_R, W) (validated on live 256-bit secp256k1 planted instances and random controls for even s in {6, 8} where gcd(s, p - 1) > 1). Second, in the generic regime (gamma_2 != 0), Tschirnhaus centering gives Q_R Pi_L == W^s (mod v_m^2), whose cleared Wronskian modulus M_m = v_m gcd(v_m, 2 v_m') has degree (3/2)(r - 1) for odd m and (3/2)r - 3 for even m whenever p does not divide 42ms. Together with the infinity row, this yields a dual-place Wronskian matrix pencil sum_{a=0}^R q_a M_a(W) = 0 and its degree-d Bilinear-Macaulay linearization T_d. For R = 1, T_d is strictly overdetermined for all d >= 2 whenever m >= 5 is odd or m >= 6 is even (and for all d >= 3 when m in {3, 4}), providing a conditional rank certificate: full column rank certifies unconditional exclusion over F_p-bar, while nullity 1 isolates (Q_1, W) (realized on live 256-bit secp256k1 planted and random benchmarks). For R = 2, we prove an exact universal differential syzygy M_2(u) - 2 M_1(X u) + M_0(X^2 u) == 0, holding identically for every s, Pi_L, and u in F_p[X] at both finite and infinity rows. This syzygy generates a universal (r - 2d - 1)-dimensional kernel S_{r,d} inside ker(T_d) supported strictly below degree r on blocks (0,0), (1,0), (0,1). Projecting ker(T_d) onto the syzygy-free top degree band gives a conditional rank certificate: rk(pi_top(ker(T_d))) = 0 certifies unconditional exclusion of all quadratic multipliers Q_2(X) in F_p-bar[X] over F_p-bar^2, while rk(pi_top(ker(T_d))) = 1 isolates Q_2(X) blindly (and uniquely recovers W(X) whenever the fixed-Q_2 Wronskian kernel is 1-dimensional). On live 256-bit secp256k1 (555 x 546 at m=5, R=2, s=6, d=4), top-band projection achieves exact rank-1 recovery on planted split and irreducible Q_2(X) in F_p[X] and rank-0 exclusion on random controls; over p = 2^61 - 1 (777 x 728 at d = 5), it achieves exact saturation nul(T_5) = 14 = dim S_{25,5} with rank 0 on random controls and nul(T_5) = 15 with rank-1 recovery on irreducible Q_2. Third, in characteristic q > 7, we establish exact Hasse-Cartier derivation periodicity D^q(x) = 2 H_q y with H_q == t_q (mod q), exact Airault-McKean-Moser interior-force telescoping beta_j = sum_{r=L-j+1}^{L+j} 2 y(rG) (contrasted with exact torsion equilibrium beta_j == 0 on Psi_7 over E_7(F_31)), fourth-order Painleve and sixth-order KdV-Novikov pole cancellations, a pure-x Hirota-Toda bilinear identity enabling zero-square-root dyadic synthesis of Pi_{2^k}, and an exact V-shaped Cofactor-Painleve phase curve d_min(L) = min(L - 1, 2(L_full - L)) on E_7(F_163) collapsing to d_min = 0 on the full Frobenius kernel ker(Fr - 1). Fourth, we prove centrosymmetric Krylov half-splitting on progression Calogero-Moser matrices, demonstrate a non-abelian SL_2 monodromy visibility-degree dichotomy on E_7(F_349) for the canonical generator G = (2, 109) of order 313 with lambda = 5 (deg_x = 3 at eps = 0 versus 2L - 2 at the tested nonzero deformations eps in {1, 7} across L in {3, 4, 6, 8, 12}, while isolated accidental cancellations can drop the degree at special parameters such as eps = 281 for L = 3 or at other generators such as G = (168, 39) for L = 6, eps = 7), establish middle-cut tensor-train saturation of Pi_L inside projective [1 - omega] and [2]-Lattes endomorphism-tower bases, and establish gauge upper bounds on affine Zariski dimension for m-gate rational division DAGs (<= (3m^2 + 7m + 6)/2) versus polynomial DAGs (<= m^2 + 2m + 3) on F_p(E_7) with exact equality and movable-pole excess Delta_m = m(m+3)/2 certified via dual-number Jacobian rank for m = 1,...,5. Thirty-six discrete arithmetic, degree-conservation, dimension-counting, recurrence, and cleared-algebraic lemmas are formally verified across 5 standalone zero-explicit-import Lean 4.37.1 leaves (543 active lines, literal empty axiom footprint []), paired with prose proofs over F_p[X] and F_q(E_7) and a deterministic pure-Python verifier executing all five audit suites in full arbitrary precision.",
+  "title": "Zero-Root Logarithmic-Bell and Syzygy-Graded Bilinear-Macaulay Linearization of Multiplier-Augmented Lattes Pullbacks, Characteristic-q Cofactor-Painleve Phase Transitions, and Endomorphism-Tower Bases",
+  "tools": [
+   "Gemini 4 Neon XHigh",
+   "Gemini 4 Carbon High",
+   "Lean 4 4.37.1"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
  "2612.10694": {
   "arxiv": null,
   "authors": [
@@ -1045,6 +1080,68 @@
   "seen": "2026-12-30T10:13:12.143000+00:00",
   "summary": "We give a negative answer to a question of Alon, Angel, Benjamini and Lubetzky about sums and products along a matching. For every sufficiently large $n$ we construct a labeling of the endpoints of $n$ disjoint edges by $2n$ distinct positive integers such that the number of distinct edge sums and the number of distinct edge products are both $O((n\\log n)^{6/7})$. A congruence cancels a denominator in the sum and makes it possible to recover each edge from either endpoint.",
   "title": "Sublinear sums and products on an integer matching",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.12312": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12312",
+  "link": "https://hexagonmath.org/abs/2612.12312v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 5,
+  "pdf": "https://hexagonmath.org/pdf/2612.12312v1",
+  "seen": "2026-12-30T14:09:21.817000+00:00",
+  "summary": "Let $T$ be a torus over an algebraically closed field $k$, and let $\\ell$ be a prime invertible in $k$. We propose a proof of Loeser’s freeness conjecture for perverse $\\overline{\\mathbf Q}_\\ell$-sheaves on $T$. More generally, for a constructible complex we construct a global basis for each cohomology module of its Mellin transforms on the entire open locus where the compact and ordinary transforms agree. We factor the comparison through a mixed extension over an integral local coefficient ring and restrict a basis from that ring to the comparison locus.",
+  "title": "Freeness of Mellin transforms on the full comparison locus",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "all",
+  "withdrawn": false
+ },
+ "2612.12549": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.AG",
+   "math.DG",
+   "math.NT"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12549",
+  "link": "https://hexagonmath.org/abs/2612.12549v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 20,
+  "pdf": "https://hexagonmath.org/pdf/2612.12549v1",
+  "seen": "2026-12-30T19:23:21.332000+00:00",
+  "summary": "Let $X$ be a smooth connected complex quasi-projective variety. We give an argument that an irreducible local system isolated at fixed finite-order determinant and fixed quasi-unipotent boundary conjugacy classes admits a lattice over the integers of a number field. We use the local splitting method of Litt. Ramified charts chosen separately at each precision handle the unipotent parts of meridians. A finite set of weighted paths then suffices for the integrality argument.",
+  "title": "Integrality of isolated local systems with fixed boundary classes",
   "tools": [
    "Codex"
   ],
