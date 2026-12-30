@@ -8076,5 +8076,142 @@
   "seen": "2026-12-29T12:41:39.912607+00:00",
   "summary": "By computing the class of a non-abelian Brill--Noether divisor, we establish that the moduli space of curves of genus 19 is of general type. This is the smallest genus for which such a result is known. A variation of this construction also shows that both M_{20} and (virtually) M_{21} are also of general type. We then compute the class of the Mukai-Petri divisor on M_{16} and, as an application, we show that the moduli space R_{16} of stable Prym curves of genus 16 is of general type. This case remained opened, due to the failure of the Prym-Green Conjecture in genus 16.",
   "title": "Non-abelian Brill-Noether divisors and the Kodaira dimension of M_{19} and M_{20}"
+ },
+ "2612.45472": {
+  "announce": "new",
+  "announced": "2026-12-30",
+  "authors": [
+   "A. Zabrodin"
+  ],
+  "cats": [
+   "nlin.SI",
+   "math-ph",
+   "math.MP"
+  ],
+  "feeds": {
+   "broad": [
+    "integrable hierarch"
+   ]
+  },
+  "id": "2612.45472",
+  "link": "https://arxiv.org/abs/2612.45472",
+  "matched": [
+   "integrable hierarch"
+  ],
+  "seen": "2026-12-30T11:56:56.846073+00:00",
+  "summary": "The known connection between integrable hierarchies of type A (Toda, KP) in the dispersionless limit and classical problems of complex analysis such as conformal mappings, boundary value problems, and the inverse problem of potential theory, is extended to hierarchies of type B (large and small BKP). If the 2D Toda hierarchy with zero dispersion governs conformal mappings of simply connected domains of arbitrary shape in the complex plane onto the unit disk, then the BKP-type hierarchies are similarly related to mappings of domains that possess a certain symmetry with respect to reflections. Specifically, the large BKP hierarchy governs mappings of domains symmetric with respect to the real axis, and the small BKP does so for domains that are symmetric with respect to both real and imaginary axes.",
+  "title": "Integrable hierarchies of BKP type, conformal maps and inverse problem of potential theory"
+ },
+ "2612.45882": {
+  "announce": "new",
+  "announced": "2026-12-30",
+  "authors": [
+   "Andrei Bud"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Andrei Bud"
+   ]
+  },
+  "id": "2612.45882",
+  "link": "https://arxiv.org/abs/2612.45882",
+  "matched": [
+   "Andrei Bud"
+  ],
+  "seen": "2026-12-30T11:56:56.846073+00:00",
+  "summary": "We study pointed Hurwitz-Prym-Brill-Noether loci, for both \\'etale and ramified double covers. We prove Conjecture 1.4 of Jensen concerning the dimension of Prym-Brill-Noether loci with gonality, and we provide dimension estimates for his Conjecture 1.5, concerning loci with a prescribed splitting type.",
+  "title": "Three approaches to pointed and ramified Hurwitz-Prym-Brill-Noether Theory"
+ },
+ "2612.45979": {
+  "announce": "new",
+  "announced": "2026-12-30",
+  "authors": [
+   "Bohan Fang",
+   "Chiu-Chu Melissa Liu",
+   "Song Yu",
+   "Zhengyu Zong"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "ag": [
+    "Melissa Liu"
+   ],
+   "broad": [
+    "Gromov-Witten"
+   ],
+   "topics": [
+    "topological recursion"
+   ]
+  },
+  "id": "2612.45979",
+  "link": "https://arxiv.org/abs/2612.45979",
+  "matched": [
+   "Gromov-Witten",
+   "Melissa Liu",
+   "topological recursion"
+  ],
+  "seen": "2026-12-30T11:56:56.846073+00:00",
+  "summary": "We prove two structural results on the higher-genus Gromov-Witten theory of toric Calabi-Yau 3-orbifolds: the all-genus Crepant Transformation Conjecture and the Bershadsky-Cecotti-Ooguri-Vafa holomorphic anomaly equations. We establish both results for the closed theory, the primary theory, the equivariant descendant theory with integral structures, and the open theory relative to Aganagic-Vafa branes. Our proofs are based on the all-genus mirror symmetry for the different types of Gromov-Witten theories via the higher-genus B-model provided by the Chekhov-Eynard-Orantin topological recursion on the mirror curve. Along the way, we formulate and prove the all-genus primary mirror theorem that relates the Gromov-Witten potentials with primary insertions to period integrals of the topological recursion invariants.",
+  "title": "Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations"
+ },
+ "2612.46260": {
+  "announce": "new",
+  "announced": "2026-12-30",
+  "authors": [
+   "A. L. Mu{\\~n}oz Casta\\~neda",
+   "F. J. Plaza Mart{\\'i}n"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "pointed curves"
+   ]
+  },
+  "id": "2612.46260",
+  "link": "https://arxiv.org/abs/2612.46260",
+  "matched": [
+   "pointed curves"
+  ],
+  "seen": "2026-12-30T11:56:56.846073+00:00",
+  "summary": "A rigidified $r$-pointed curve is a pointed curve equipped with formal coordinates at its $r$ marked points. Over an arbitrary base, however, completion along the marked section may be a nontrivial fpqc form of a power-series algebra, so global coordinates need not exist. We develop the relative theory on $\\Schfpqc$: more concretely, we introduce split sheaves of power series, show that their stack $\\PS^{\\times r}$ is a neutral gerbe, and construct the fpqc stack $\\RC$ of rigidified $r$-pointed curves. The forgetful morphism $\\RC\\to\\PC_r$ to the stack of pointed curves is an equivalence, inducing canonical equivalences of topoi, categories of quasi-coherent modules, and deformation categories for objects over fields. We also present $\\RC\\to\\PC_r\\times_{\\Schfpqc}\\PS^{\\times r}$ as a torsor under the coordinate-automorphism sheaf $\\cG$ and recover $\\PC_r$ by rigidifying $[\\RC/\\cG]$ by its relative inertia. Our approach allows to characterize the residue as a morphism of modules over the localized site $\\Schfpqc[S]$. The framework recovers the standard Tsuchiya--Ueno--Yamada-type construction of the relative affine Kac--Moody algebras and quasi-coherent sheaves of coinvariants on $\\RC$ and $\\PC_r$.",
+  "title": "The stack of rigidified curves"
+ },
+ "2612.46324": {
+  "announce": "cross",
+  "announced": "2026-12-30",
+  "authors": [
+   "Wu-yen Chuang",
+   "Yi-Jing Tseng"
+  ],
+  "cats": [
+   "math.AG",
+   "hep-th"
+  ],
+  "feeds": {
+   "broad": [
+    "Gromov-Witten"
+   ],
+   "topics": [
+    "cohomological field theory",
+    "of stable curves"
+   ]
+  },
+  "id": "2612.46324",
+  "link": "https://arxiv.org/abs/2612.46324",
+  "matched": [
+   "Gromov-Witten",
+   "cohomological field theory",
+   "of stable curves"
+  ],
+  "seen": "2026-12-30T11:56:56.846073+00:00",
+  "summary": "Differential forms representing the cycle classes of a Chow-valued cohomological field theory need not satisfy the gluing identities exactly. For an ungraded state space over $\\mathbb C$, we construct a differential graded Batalin--Vilkovisky algebra on stable graphs and correct these discrepancies on products of moduli spaces of stable curves. For representatives closed under $d$ and $d^c$, we solve the quantum master equation by induction on edges using the $dd^c$-lemma. The $d^c$-exact corrections are unique up to gauge transformations fixing the representatives. This extends to Gromov--Witten theory for smooth projective complex targets. For constant maps to the projective line, a choice of metric forces a nonzero one-edge correction. Interior markings yield Bousseau's refined tropical summands at arbitrary cycle rank. Logarithmic comparison and a genus-two Hodge relation recover elliptic plane counts recursively from refined rational counts and their fourth derivatives with respect to $\\log q$, both evaluated at $q=1$.",
+  "title": "BV-algebras on stable graphs and the gluing identities of cohomological field theories"
  }
 }

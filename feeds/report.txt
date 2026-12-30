@@ -1,20 +1,17 @@
-Last run: 2026-12-29 12:41 UTC
-Announcements downloaded: 688 (0 category feeds failed)
-New papers stored this run: 7
-Caught up: 2026-12-28 (0 announcements)
+Last run: 2026-12-30 11:56 UTC
+Announcements downloaded: 353 (0 category feeds failed)
+New papers stored this run: 5
 Missed days still to catch up: none
 
-ag             |   65 items |   3 new this run
+ag             |   67 items |   2 new this run
 amplituhedron  |    8 items |   0 new this run
-broad          |  153 items |   3 new this run
+broad          |  156 items |   3 new this run
 mathphys       |   41 items |   0 new this run
-topics         |   94 items |   3 new this run
+topics         |   97 items |   3 new this run
 
 Matched this run:
-  Xiaobo Liu                               | Sharp lower bounds for modular invariants of fibrations of genus three
-  Samuel Grushevsky                        | The irreducible components of strata of curves with a differential in 
-  moduli of curves                         | Analytic geometry of moduli of curves and bundles
-  Gavril Farkas, moduli space of curves    | Non-abelian Brill-Noether divisors and the Kodaira dimension of M_{19}
-  KdV, Korteweg-de Vries                   | An Inverse Scattering Transform for KdV with General Square-Integrable
-  KdV, Korteweg-de Vries, quantum KdV      | Quantum KdV charges in Carrollian conformal field theory
-  tau function                             | Determinant formula for algebraic solutions of a $q$-analogue of the t
+  Andrei Bud                               | Three approaches to pointed and ramified Hurwitz-Prym-Brill-Noether Th
+  Gromov-Witten, Melissa Liu, topological recursion | Topological Recursion, Crepant Transformation Conjecture, and Holomorp
+  pointed curves                           | The stack of rigidified curves
+  Gromov-Witten, cohomological field theory, of stable curves | BV-algebras on stable graphs and the gluing identities of cohomologica
+  integrable hierarch                      | Integrable hierarchies of BKP type, conformal maps and inverse problem

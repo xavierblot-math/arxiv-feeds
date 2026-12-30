@@ -4,7 +4,23 @@
     <title>arXiv – Algebraic Geometry</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 29 Dec 2026 12:44:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:57:22 +0000</lastBuildDate>
+    <item>
+      <title>Three approaches to pointed and ramified Hurwitz-Prym-Brill-Noether Theory</title>
+      <link>https://arxiv.org/abs/2612.45882</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45882</guid>
+      <pubDate>Wed, 30 Dec 2026 11:56:56 +0000</pubDate>
+      <author>Andrei Bud</author>
+      <description>&lt;p&gt;&lt;b&gt;Andrei Bud&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Andrei Bud · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study pointed Hurwitz-Prym-Brill-Noether loci, for both \&amp;#x27;etale and ramified double covers. We prove Conjecture 1.4 of Jensen concerning the dimension of Prym-Brill-Noether loci with gonality, and we provide dimension estimates for his Conjecture 1.5, concerning loci with a prescribed splitting type.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45882"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations</title>
+      <link>https://arxiv.org/abs/2612.45979</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45979</guid>
+      <pubDate>Wed, 30 Dec 2026 11:56:56 +0000</pubDate>
+      <author>Bohan Fang, Chiu-Chu Melissa Liu, Song Yu, Zhengyu Zong</author>
+      <description>&lt;p&gt;&lt;b&gt;Bohan Fang, Chiu-Chu Melissa Liu, Song Yu, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Melissa Liu · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove two structural results on the higher-genus Gromov-Witten theory of toric Calabi-Yau 3-orbifolds: the all-genus Crepant Transformation Conjecture and the Bershadsky-Cecotti-Ooguri-Vafa holomorphic anomaly equations. We establish both results for the closed theory, the primary theory, the equivariant descendant theory with integral structures, and the open theory relative to Aganagic-Vafa branes. Our proofs are based on the all-genus mirror symmetry for the different types of Gromov-Witten theories via the higher-genus B-model provided by the Chekhov-Eynard-Orantin topological recursion on the mirror curve. Along the way, we formulate and prove the all-genus primary mirror theorem that relates the Gromov-Witten potentials with primary insertions to period integrals of the topological recursion invariants.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45979"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Sharp lower bounds for modular invariants of fibrations of genus three</title>
       <link>https://arxiv.org/abs/2612.42681</link>

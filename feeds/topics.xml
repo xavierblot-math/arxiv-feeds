@@ -4,7 +4,31 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Tue, 29 Dec 2026 12:44:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:57:22 +0000</lastBuildDate>
+    <item>
+      <title>Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations</title>
+      <link>https://arxiv.org/abs/2612.45979</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45979</guid>
+      <pubDate>Wed, 30 Dec 2026 11:56:56 +0000</pubDate>
+      <author>Bohan Fang, Chiu-Chu Melissa Liu, Song Yu, Zhengyu Zong</author>
+      <description>&lt;p&gt;&lt;b&gt;Bohan Fang, Chiu-Chu Melissa Liu, Song Yu, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: topological recursion · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove two structural results on the higher-genus Gromov-Witten theory of toric Calabi-Yau 3-orbifolds: the all-genus Crepant Transformation Conjecture and the Bershadsky-Cecotti-Ooguri-Vafa holomorphic anomaly equations. We establish both results for the closed theory, the primary theory, the equivariant descendant theory with integral structures, and the open theory relative to Aganagic-Vafa branes. Our proofs are based on the all-genus mirror symmetry for the different types of Gromov-Witten theories via the higher-genus B-model provided by the Chekhov-Eynard-Orantin topological recursion on the mirror curve. Along the way, we formulate and prove the all-genus primary mirror theorem that relates the Gromov-Witten potentials with primary insertions to period integrals of the topological recursion invariants.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45979"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The stack of rigidified curves</title>
+      <link>https://arxiv.org/abs/2612.46260</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.46260</guid>
+      <pubDate>Wed, 30 Dec 2026 11:56:56 +0000</pubDate>
+      <author>A. L. Mu{\~n}oz Casta\~neda, F. J. Plaza Mart{\'i}n</author>
+      <description>&lt;p&gt;&lt;b&gt;A. L. Mu{\~n}oz Casta\~neda, F. J. Plaza Mart{\&amp;#x27;i}n&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: pointed curves · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A rigidified $r$-pointed curve is a pointed curve equipped with formal coordinates at its $r$ marked points. Over an arbitrary base, however, completion along the marked section may be a nontrivial fpqc form of a power-series algebra, so global coordinates need not exist. We develop the relative theory on $\Schfpqc$: more concretely, we introduce split sheaves of power series, show that their stack $\PS^{\times r}$ is a neutral gerbe, and construct the fpqc stack $\RC$ of rigidified $r$-pointed curves. The forgetful morphism $\RC\to\PC_r$ to the stack of pointed curves is an equivalence, inducing canonical equivalences of topoi, categories of quasi-coherent modules, and deformation categories for objects over fields. We also present $\RC\to\PC_r\times_{\Schfpqc}\PS^{\times r}$ as a torsor under the coordinate-automorphism sheaf $\cG$ and recover $\PC_r$ by rigidifying $[\RC/\cG]$ by its relative inertia. Our approach allows to characterize the residue as a morphism of modules over the localized site $\Schfpqc[S]$. The framework recovers the standard Tsuchiya--Ueno--Yamada-type construction of the relative affine Kac--Moody algebras and quasi-coherent sheaves of coinvariants on $\RC$ and $\PC_r$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.46260"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BV-algebras on stable graphs and the gluing identities of cohomological field theories</title>
+      <link>https://arxiv.org/abs/2612.46324</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.46324</guid>
+      <pubDate>Wed, 30 Dec 2026 11:56:56 +0000</pubDate>
+      <author>Wu-yen Chuang, Yi-Jing Tseng</author>
+      <description>&lt;p&gt;&lt;b&gt;Wu-yen Chuang, Yi-Jing Tseng&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: cohomological field theory, of stable curves · math.AG, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Differential forms representing the cycle classes of a Chow-valued cohomological field theory need not satisfy the gluing identities exactly. For an ungraded state space over $\mathbb C$, we construct a differential graded Batalin--Vilkovisky algebra on stable graphs and correct these discrepancies on products of moduli spaces of stable curves. For representatives closed under $d$ and $d^c$, we solve the quantum master equation by induction on edges using the $dd^c$-lemma. The $d^c$-exact corrections are unique up to gauge transformations fixing the representatives. This extends to Gromov--Witten theory for smooth projective complex targets. For constant maps to the projective line, a choice of metric forces a nonzero one-edge correction. Interior markings yield Bousseau&amp;#x27;s refined tropical summands at arbitrary cycle rank. Logarithmic comparison and a genus-two Hodge relation recover elliptic plane counts recursively from refined rational counts and their fourth derivatives with respect to $\log q$, both evaluated at $q=1$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.46324"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Analytic geometry of moduli of curves and bundles</title>
       <link>https://arxiv.org/abs/2612.43121</link>
@@ -14,20 +38,20 @@
       <description>&lt;p&gt;&lt;b&gt;Leon A Takhtajan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli of curves · math.AG, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;This survey addresses various topics in the complex, symplectic, spectral, and algebraic geometry of moduli spaces of algebraic curves and of stable vector bundles over a curve.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.43121"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Non-abelian Brill-Noether divisors and the Kodaira dimension of M_{19} and M_{20}</title>
-      <link>https://arxiv.org/abs/2612.45211</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45211</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
-      <author>Gavril Farkas</author>
-      <description>&lt;p&gt;&lt;b&gt;Gavril Farkas&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli space of curves · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;By computing the class of a non-abelian Brill--Noether divisor, we establish that the moduli space of curves of genus 19 is of general type. This is the smallest genus for which such a result is known. A variation of this construction also shows that both M_{20} and (virtually) M_{21} are also of general type. We then compute the class of the Mukai-Petri divisor on M_{16} and, as an application, we show that the moduli space R_{16} of stable Prym curves of genus 16 is of general type. This case remained opened, due to the failure of the Prym-Green Conjecture in genus 16.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45211"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Quantum KdV charges in Carrollian conformal field theory</title>
       <link>https://arxiv.org/abs/2612.45139</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.45139</guid>
       <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
       <author>Yoshiki Fukusumi, Himanshu Parihar</author>
       <description>&lt;p&gt;&lt;b&gt;Yoshiki Fukusumi, Himanshu Parihar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: quantum KdV · hep-th, cond-mat.stat-mech, cond-mat.str-el, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct the quantum Korteweg-de Vries (KdV) charges of two-dimensional Carrollian conformal field theory whose symmetry algebra is the centrally extended BMS$_3$ algebra with superrotation current $T$ and supertranslation current $M$. Contracting the Virasoro KdV charges on the vacuum that the ultra-relativistic limit selects, we obtain a closed form expression for all spins. The resulting charges form a supertranslation tower $I^M_{2n-1}$ that is given by the classical part of the Virasoro charge transcribed to $M$, and a mixed tower $I^L_{2n-1}$, linear in $T$ which inherits genuine quantum corrections. An intrinsic construction on the BMS$_3$ cylinder reproduces this through spin six and shows that the corrections are required for commutativity. On highest-weight modules the charges are non-diagonalisable, their generalised eigenvalues are polynomial in $(h_L,h_M,c_L,c_M)$ and depend on a descendant only through its oscillator content, and resum the KdV-deformed characters into closed infinite products. The construction extends to the Carrollian $W_N$-algebras built from free fields. For $N=3$ we obtain the charges of spins $2$, $3$, $5$ and $6$ from the quantum Boussinesq hierarchy and find a one-loop term that no local lower charge can absorb, together with algebraic generalised eigenvalues whose characters nevertheless remain in closed form.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45139"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Non-abelian Brill-Noether divisors and the Kodaira dimension of M_{19} and M_{20}</title>
+      <link>https://arxiv.org/abs/2612.45211</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45211</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:39 +0000</pubDate>
+      <author>Gavril Farkas</author>
+      <description>&lt;p&gt;&lt;b&gt;Gavril Farkas&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli space of curves · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;By computing the class of a non-abelian Brill--Noether divisor, we establish that the moduli space of curves of genus 19 is of general type. This is the smallest genus for which such a result is known. A variation of this construction also shows that both M_{20} and (virtually) M_{21} are also of general type. We then compute the class of the Mukai-Petri divisor on M_{16} and, as an application, we show that the moduli space R_{16} of stable Prym curves of genus 16 is of general type. This case remained opened, due to the failure of the Prym-Green Conjecture in genus 16.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45211"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cosmological spectroscopy: from KdV invariants to universal bounds on graviton production</title>
