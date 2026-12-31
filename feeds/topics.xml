@@ -4,7 +4,23 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 30 Dec 2026 11:57:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:31:29 +0000</lastBuildDate>
+    <item>
+      <title>Frobenius-trivial bundles and variation of the local fundamental group schemes of curves in characteristic two</title>
+      <link>https://arxiv.org/abs/2612.48094</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.48094</guid>
+      <pubDate>Thu, 31 Dec 2026 09:31:03 +0000</pubDate>
+      <author>Lingguang Li, Shusuke Otabe, Lei Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Lingguang Li, Shusuke Otabe, Lei Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli space of curves · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct parameter stacks of stable bundles with trivial determinant whose pullbacks under an iterate of Frobenius are trivial in every characteristic $p&amp;gt;0$ and for every rank $r\ge 2$. These stacks are of finite type, and their images in the moduli stack $\mathcal M_g$ of curves of genus $g\ge 2$ form an increasing sequence of constructible loci. In the case where $p=r=2$, we prove that these loci give rise to closed subsets of the moduli space of curves. We also establish that the least finite trivialization level is unbounded among ordinary genus-two curves over $\overline{\mathbb F}_2$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.48094"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hirota equations and reduced multi-component KP integrability of total descendant potential</title>
+      <link>https://arxiv.org/abs/2612.47417</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47417</guid>
+      <pubDate>Thu, 31 Dec 2026 09:31:03 +0000</pubDate>
+      <author>Guido Carlet, Johan van de Leur, Sergey Shadrin</author>
+      <description>&lt;p&gt;&lt;b&gt;Guido Carlet, Johan van de Leur, Sergey Shadrin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Frobenius manifold · nlin.SI, math-ph, math.DG, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the total descendant potentials of genus zero Hurwitz Dubrovin-Frobenius manifolds with arbitrary prescribed pole orders and the standard primary differential. We construct Hirota bilinear equations and identify the hierarchy obtained by fixing the logarithmic times with a reduction of the multi-component KP hierarchy. We derive Lax formulations in the form of multigraded Toda flows and of generalized constrained KP with logarithmic flows and Darboux transformations between lattice points.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.47417"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations</title>
       <link>https://arxiv.org/abs/2612.45979</link>

@@ -1,17 +1,17 @@
-Last run: 2026-12-30 11:56 UTC
-Announcements downloaded: 353 (0 category feeds failed)
+Last run: 2026-12-31 09:31 UTC
+Announcements downloaded: 371 (0 category feeds failed)
 New papers stored this run: 5
 Missed days still to catch up: none
 
-ag             |   67 items |   2 new this run
+ag             |   69 items |   2 new this run
 amplituhedron  |    8 items |   0 new this run
-broad          |  156 items |   3 new this run
-mathphys       |   41 items |   0 new this run
-topics         |   97 items |   3 new this run
+broad          |  156 items |   0 new this run
+mathphys       |   43 items |   2 new this run
+topics         |   99 items |   2 new this run
 
 Matched this run:
-  Andrei Bud                               | Three approaches to pointed and ramified Hurwitz-Prym-Brill-Noether Th
-  Gromov-Witten, Melissa Liu, topological recursion | Topological Recursion, Crepant Transformation Conjecture, and Holomorp
-  pointed curves                           | The stack of rigidified curves
-  Gromov-Witten, cohomological field theory, of stable curves | BV-algebras on stable graphs and the gluing identities of cohomologica
-  integrable hierarch                      | Integrable hierarchies of BKP type, conformal maps and inverse problem
+  Hannah Larson                            | Construction of monodromy elements in Hurwitz--Brill--Noether theory
+  moduli space of curves                   | Frobenius-trivial bundles and variation of the local fundamental group
+  Hannah Larson                            | Monodromy groups in Hurwtiz--Brill--Noether theory
+  Frobenius manifold, Guido Carlet, Sergey Shadrin | Hirota equations and reduced multi-component KP integrability of total
+  Boris Feigin                             | Towards complete dual description of $\eta$-deformed OSp sigma models

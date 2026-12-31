@@ -4,7 +4,15 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Wed, 30 Dec 2026 11:57:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:31:29 +0000</lastBuildDate>
+    <item>
+      <title>Integrable hierarchies of BKP type, conformal maps and inverse problem of potential theory</title>
+      <link>https://arxiv.org/abs/2612.45472</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45472</guid>
+      <pubDate>Wed, 30 Dec 2026 11:56:56 +0000</pubDate>
+      <author>A. Zabrodin</author>
+      <description>&lt;p&gt;&lt;b&gt;A. Zabrodin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: integrable hierarch · nlin.SI, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;The known connection between integrable hierarchies of type A (Toda, KP) in the dispersionless limit and classical problems of complex analysis such as conformal mappings, boundary value problems, and the inverse problem of potential theory, is extended to hierarchies of type B (large and small BKP). If the 2D Toda hierarchy with zero dispersion governs conformal mappings of simply connected domains of arbitrary shape in the complex plane onto the unit disk, then the BKP-type hierarchies are similarly related to mappings of domains that possess a certain symmetry with respect to reflections. Specifically, the large BKP hierarchy governs mappings of domains symmetric with respect to the real axis, and the small BKP does so for domains that are symmetric with respect to both real and imaginary axes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45472"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations</title>
       <link>https://arxiv.org/abs/2612.45979</link>
@@ -20,14 +28,6 @@
       <pubDate>Wed, 30 Dec 2026 11:56:56 +0000</pubDate>
       <author>Wu-yen Chuang, Yi-Jing Tseng</author>
       <description>&lt;p&gt;&lt;b&gt;Wu-yen Chuang, Yi-Jing Tseng&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, hep-th · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Differential forms representing the cycle classes of a Chow-valued cohomological field theory need not satisfy the gluing identities exactly. For an ungraded state space over $\mathbb C$, we construct a differential graded Batalin--Vilkovisky algebra on stable graphs and correct these discrepancies on products of moduli spaces of stable curves. For representatives closed under $d$ and $d^c$, we solve the quantum master equation by induction on edges using the $dd^c$-lemma. The $d^c$-exact corrections are unique up to gauge transformations fixing the representatives. This extends to Gromov--Witten theory for smooth projective complex targets. For constant maps to the projective line, a choice of metric forces a nonzero one-edge correction. Interior markings yield Bousseau&amp;#x27;s refined tropical summands at arbitrary cycle rank. Logarithmic comparison and a genus-two Hodge relation recover elliptic plane counts recursively from refined rational counts and their fourth derivatives with respect to $\log q$, both evaluated at $q=1$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.46324"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Integrable hierarchies of BKP type, conformal maps and inverse problem of potential theory</title>
-      <link>https://arxiv.org/abs/2612.45472</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45472</guid>
-      <pubDate>Wed, 30 Dec 2026 11:56:56 +0000</pubDate>
-      <author>A. Zabrodin</author>
-      <description>&lt;p&gt;&lt;b&gt;A. Zabrodin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: integrable hierarch · nlin.SI, math-ph, math.MP · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;The known connection between integrable hierarchies of type A (Toda, KP) in the dispersionless limit and classical problems of complex analysis such as conformal mappings, boundary value problems, and the inverse problem of potential theory, is extended to hierarchies of type B (large and small BKP). If the 2D Toda hierarchy with zero dispersion governs conformal mappings of simply connected domains of arbitrary shape in the complex plane onto the unit disk, then the BKP-type hierarchies are similarly related to mappings of domains that possess a certain symmetry with respect to reflections. Specifically, the large BKP hierarchy governs mappings of domains symmetric with respect to the real axis, and the small BKP does so for domains that are symmetric with respect to both real and imaginary axes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.45472"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>An Inverse Scattering Transform for KdV with General Square-Integrable Initial Data</title>

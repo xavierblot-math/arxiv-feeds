@@ -658,5 +658,15 @@
   "math.QA",
   "math.SG",
   "nlin.SI"
+ ],
+ "2026-12-31": [
+  "hep-th",
+  "math-ph",
+  "math.AG",
+  "math.CO",
+  "math.DG",
+  "math.QA",
+  "math.SG",
+  "nlin.SI"
  ]
 }
