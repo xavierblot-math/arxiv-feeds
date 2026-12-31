@@ -4,7 +4,39 @@
     <title>Hexagon – Authors and keywords</title>
     <link>https://hexagonmath.org</link>
     <description>Hexagon works (personal feed)</description>
-    <lastBuildDate>Thu, 31 Dec 2026 01:22:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:54:06 +0000</lastBuildDate>
+    <item>
+      <title>[mixed] Rational models of connected monodromy groups and the parity of multiplicity</title>
+      <link>https://hexagonmath.org/abs/2612.12946v1</link>
+      <guid isPermaLink="false">hexagon:2612.12946</guid>
+      <pubDate>Thu, 31 Dec 2026 04:54:34 +0000</pubDate>
+      <author>Ishan Singh</author>
+      <description>&lt;p&gt;&lt;b&gt;Ishan Singh&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: Codex · 6 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Ishan Jaztar Singh · math.NT, math.AG&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give a negative answer to Hui and Yu&amp;#x27;s Question 3(ii) for a pure semisimple compatible system with connected algebraic monodromy. Its rank is sixteen. The abstract groups have a common rational form, but their inclusions in the general linear group admit a common rational model exactly on even numbers of copies. We construct the system from a genus-four Jacobian with quaternionic multiplication. A four-dimensional auxiliary representation recovers the real obstruction from the local Lie algebras, even when the proposed rational model can relabel the simple factors.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12946v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12946v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[mixed] Word invariants for the complex group of type G2</title>
+      <link>https://hexagonmath.org/abs/2612.12943v1</link>
+      <guid isPermaLink="false">hexagon:2612.12943</guid>
+      <pubDate>Thu, 31 Dec 2026 04:54:28 +0000</pubDate>
+      <author>Ishan Singh</author>
+      <description>&lt;p&gt;&lt;b&gt;Ishan Singh&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: Codex · 3 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Ishan Jaztar Singh · math.RT, math.AG&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For simultaneous conjugation on two or more copies of the complex group of type $G_2$, class functions evaluated on words do not generate the invariant ring. We construct an invariant whose mixed quadratic coefficients on a four-dimensional slice violate a symmetry forced by every word. This answers Jun Yu&amp;#x27;s Question 4.1 and Lawton and Sikora&amp;#x27;s Question 11 negatively.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12943v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12943v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[mixed] Finitely many formal singularity types on Betti schemes</title>
+      <link>https://hexagonmath.org/abs/2612.12942v1</link>
+      <guid isPermaLink="false">hexagon:2612.12942</guid>
+      <pubDate>Thu, 31 Dec 2026 04:53:18 +0000</pubDate>
+      <author>Ishan Singh</author>
+      <description>&lt;p&gt;&lt;b&gt;Ishan Singh&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: Codex · 8 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Ishan Jaztar Singh · math.AG, math.RT&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fix a connected smooth complex quasi-projective variety and a rank. We prove that only finitely many pairs of completed local algebras occur, up to isomorphism, at semisimple representations on the framed scheme and their images on the character scheme. We retain nilpotents. A uniform jet criterion makes the relation constructible, and periodic points of products of deformation spaces reduce the number of types in one local ball to a countable set. A Baire argument then gives finiteness.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12942v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12942v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[mixed] Universal singularities, unfoldings and monodromy at minimal tensor border rank</title>
+      <link>https://hexagonmath.org/abs/2612.12857v1</link>
+      <guid isPermaLink="false">hexagon:2612.12857</guid>
+      <pubDate>Thu, 31 Dec 2026 02:48:21 +0000</pubDate>
+      <author>Eren Ercan</author>
+      <description>&lt;p&gt;&lt;b&gt;Eren Ercan&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: ChatGPT, Codex · 127 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Frobenius manifold · math.AG&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We realize every faithful coherent module on a pointed affine complex scheme by conormal torsion in the Jacobian scheme of a cubic orbit closure, up to smooth equivalence and exactly for transverse finite local pairs. One involution gives Murphy&amp;#x27;s law for fixed Jacobian schemes. Embedded components occur in every codimension $r\ge2$ with smooth reduced support, answering Aluffi&amp;#x27;s question. We realize all finitely presented local groups, finite connected transverse dual complexes and isolated hypersurface dg singularity categories. Flat orbit families preserve unfoldings, primitive forms and Frobenius manifolds. We reduce strong monodromy for ideals to factorial terminal double points, preserving pole and root multiplicities. Both cubics have minimal ordinary and Waring border rank. For three-tensors of minimal border rank $N\ge9$, a second family has exponentially many branches and Cohen–Macaulay defect $\lfloor(N-3)^2/8\rfloor$ at the same point.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12857v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12857v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[mixed] Products of sumsets with polynomially many multipliers</title>
       <link>https://hexagonmath.org/abs/2612.12681v1</link>

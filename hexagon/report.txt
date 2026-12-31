@@ -1,12 +1,11 @@
-Last run with changes: 2026-12-31 01:22 UTC
-Works read: 500
+Last run with changes: 2026-12-31 09:53 UTC
+Works read: 600
 Still to read: nothing
-New works stored: 5
-Items in the feed: 41 (store: 41)
+New works stored: 4
+Items in the feed: 45 (store: 45)
 
 Matched this run (100 most recent at most):
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Products of sumsets with polynomially many multipliers
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Leading constants for simple and iterated sums and products
-  2026-12-30 | resurgence                               | [AI] The Waldschmidt constant of the Klein configuration
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Equilateral sets on the flat Euclidean torus
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Arithmetic non-density on the core
+  2026-12-31 | Ishan Jaztar Singh                       | [mixed] Rational models of connected monodromy groups and the parity of multip
+  2026-12-31 | Ishan Jaztar Singh                       | [mixed] Word invariants for the complex group of type G2
+  2026-12-31 | Ishan Jaztar Singh                       | [mixed] Finitely many formal singularity types on Betti schemes
+  2026-12-31 | Frobenius manifold                       | [mixed] Universal singularities, unfoldings and monodromy at minimal tensor bo
