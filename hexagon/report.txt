@@ -1,11 +1,10 @@
-Last run with changes: 2026-12-31 09:53 UTC
-Works read: 600
+Last run with changes: 2026-12-31 18:15 UTC
+Works read: 700
 Still to read: nothing
-New works stored: 4
-Items in the feed: 45 (store: 45)
+New works stored: 3
+Items in the feed: 48 (store: 48)
 
 Matched this run (100 most recent at most):
-  2026-12-31 | Ishan Jaztar Singh                       | [mixed] Rational models of connected monodromy groups and the parity of multip
-  2026-12-31 | Ishan Jaztar Singh                       | [mixed] Word invariants for the complex group of type G2
-  2026-12-31 | Ishan Jaztar Singh                       | [mixed] Finitely many formal singularity types on Betti schemes
-  2026-12-31 | Frobenius manifold                       | [mixed] Universal singularities, unfoldings and monodromy at minimal tensor bo
+  2026-12-31 | tau function                             | [mixed] K3 atoms of the cubic fourfold and the BPS structure of the Painlevé I
+  2026-12-31 | Ishan Jaztar Singh                       | [mixed] The minimum product of Hadwiger numbers
+  2026-12-31 | Gromov-Witten, Kefeng Liu, Virasoro, Vir | [mixed] Direct and recursive proofs of Virasoro conjecture for Gromov--Witten 

@@ -4,7 +4,31 @@
     <title>Hexagon – Authors and keywords</title>
     <link>https://hexagonmath.org</link>
     <description>Hexagon works (personal feed)</description>
-    <lastBuildDate>Thu, 31 Dec 2026 09:54:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:15:58 +0000</lastBuildDate>
+    <item>
+      <title>[mixed] K3 atoms of the cubic fourfold and the BPS structure of the Painlevé I determinant line</title>
+      <link>https://hexagonmath.org/abs/2612.13430v1</link>
+      <guid isPermaLink="false">hexagon:2612.13430</guid>
+      <pubDate>Thu, 31 Dec 2026 16:49:35 +0000</pubDate>
+      <author>Mark Raugas</author>
+      <description>&lt;p&gt;&lt;b&gt;Mark Raugas&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: full · Tools: Claude Opus 5.5, Claude Fable 5.2, Claude Sonnet 5.6, Claude Code, Lean 4.38.0-rc2 · 156 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: tau function · math.AG, math-ph&lt;/i&gt;&lt;/p&gt;&lt;p&gt;The $K3$ Hodge atom of the cubic fourfold $X$, the birational invariant of Katzarkov--Kontsevich--Pantev--Yu carried by the rank-$24$ zero-eigenvalue block of quantum multiplication by $c_1(X)$, is conjectured to be dynamically protected: reading the semiorthogonal decomposition $\mathrm{D}^{\mathrm{b}}(X) = \langle \mathcal{A}_X, \mathcal{O}, \mathcal{O}(1), \mathcal{O}(2)\rangle$ as a selection rule, no stable BPS state should bind the exceptional sectors to $\mathcal{A}_X$. We reduce this conjecture to a chamber statement for glued stability conditions along the quantum cohomology path and test it in the two minimal local models of a two-class interaction. In the uncoupled case, $\mathbb{P}^1$ and $\mathbb{P}^1\times\mathbb{P}^1$ at resonance, the path leaves the geometric chamber at a unique finite time given by Bessel functions, after which its stable spectrum is constant. For $X$ itself we build glued lifts of the quantum central charge that are split sectorial past a finite time, along which the decomposition with $\mathcal{A}_X$ unrefined is terminal; earlier walls remain conjectural, and the blow-ups of $X$ are not treated. The coupled model is the $A_2$ quiver, whose Riemann--Hilbert problem is solved by the deformed cubic oscillator and whose tau function is Painlev\&amp;#x27;e I. For the spectral determinant of the oscillator we prove all-orders WKB asymptotics on the symmetric slice and on an explicitly defined region off it, a two-term Stokes formula and a Bohr--Sommerfeld rule from the $A_2$ $T$-system, a computer-assisted census of its zeros, and Borel summability in $a^{5/4}/\hbar$ in every direction but two, with Stokes constant $1$ and exact median weight $1/2$ on the Stokes ray. Many exact statements are formalized in Lean 4.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.13430v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.13430v1"&gt;PDF&lt;/a&gt; · &lt;a href="https://arxiv.org/abs/2608.12191v4"&gt;also on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[mixed] The minimum product of Hadwiger numbers</title>
+      <link>https://hexagonmath.org/abs/2612.12590v1</link>
+      <guid isPermaLink="false">hexagon:2612.12590</guid>
+      <pubDate>Thu, 31 Dec 2026 14:07:27 +0000</pubDate>
+      <author>Ishan Singh</author>
+      <description>&lt;p&gt;&lt;b&gt;Ishan Singh&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: Codex, Lean 4.34.1 · 5 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Ishan Jaztar Singh · math.CO&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that the product of the Hadwiger numbers of graphs covering the edges of the complete graph on $n$ vertices is at least $n$. For edge partitions with $n\ge2$, equality requires either a single nonempty part or two complementary paths on four vertices, up to empty parts. Both results have Lean proofs.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12590v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12590v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[mixed] Direct and recursive proofs of Virasoro conjecture for Gromov--Witten invariants</title>
+      <link>https://hexagonmath.org/abs/2612.13261v1</link>
+      <guid isPermaLink="false">hexagon:2612.13261</guid>
+      <pubDate>Thu, 31 Dec 2026 12:08:12 +0000</pubDate>
+      <author>Kefeng Liu, Hao Xu</author>
+      <description>&lt;p&gt;&lt;b&gt;Kefeng Liu, Hao Xu&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · 113 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten, Kefeng Liu, Virasoro, Virasoro conjecture, Virasoro constraint · math.AG, math.MP&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove the Virasoro constraints for ordinary Gromov--Witten descendants of smooth complex projective manifolds in every genus and curve class, including odd insertions. Both proofs use a determinant on the universal curve. Localization at the nodes gives the corrected cubic integral as \(-1/2\) times the ordered cut sum in mode two. We classify covariant cubics in the jets of one Atiyah field that vanish on tests of weight above three and use one supported locally on \(\mathbb C[t]/(t^4)\).&lt;/p&gt;&lt;p&gt;The \emph{direct geometric proof} applies this comparison to every positive-genus list of the required bidegree. The genus-zero theorem, the string equation and the Virasoro brackets give all modes.&lt;/p&gt;&lt;p&gt;The \emph{recursive proof} varies the marked Liu--Xu relation proved by Liu and Pandharipande. For each fixed target, positive genus and effective curve class, the resulting recursion for the Virasoro defects and geometric reductions leave finitely many mode-two tests in a chosen Hodge basis. We apply the comparison only to these tests and induct on target dimension.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.13261v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.13261v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[mixed] Rational models of connected monodromy groups and the parity of multiplicity</title>
       <link>https://hexagonmath.org/abs/2612.12946v1</link>
