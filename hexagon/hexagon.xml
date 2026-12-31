@@ -4,7 +4,47 @@
     <title>Hexagon – Authors and keywords</title>
     <link>https://hexagonmath.org</link>
     <description>Hexagon works (personal feed)</description>
-    <lastBuildDate>Wed, 30 Dec 2026 19:56:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:22:20 +0000</lastBuildDate>
+    <item>
+      <title>[mixed] Products of sumsets with polynomially many multipliers</title>
+      <link>https://hexagonmath.org/abs/2612.12681v1</link>
+      <guid isPermaLink="false">hexagon:2612.12681</guid>
+      <pubDate>Wed, 30 Dec 2026 23:38:33 +0000</pubDate>
+      <author>Ishan Singh</author>
+      <description>&lt;p&gt;&lt;b&gt;Ishan Singh&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: Codex · 9 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Ishan Jaztar Singh · math.CO, math.NT&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Let $A,B$ be complex sets of size $n$, and let $T$ be a set of at most $n^C$ nonzero complex numbers. For every fixed $C,\epsilon&amp;gt;0$ we prove $|T(A+B)|\gg_{C,\epsilon} |T|n^{1-\epsilon}$. This gives near-quadratic growth for $A(A+A)$ and near-cubic growth for $(A+A)(A+A)(A+A)$. The proof combines entropy compression with height estimates over all places and a planar equal-distance bound.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12681v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12681v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[mixed] Leading constants for simple and iterated sums and products</title>
+      <link>https://hexagonmath.org/abs/2612.12680v1</link>
+      <guid isPermaLink="false">hexagon:2612.12680</guid>
+      <pubDate>Wed, 30 Dec 2026 23:38:28 +0000</pubDate>
+      <author>Ishan Singh</author>
+      <description>&lt;p&gt;&lt;b&gt;Ishan Singh&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: Codex · 9 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Ishan Jaztar Singh · math.CO, math.NT&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Over every characteristic-zero field, the logarithm of the minimum total number of subset sums and subset products of an $n$-element set is asymptotic to $(\log n)^2/\log\log n$. For sums and products of $k$ elements with repetitions allowed, take the lower limiting exponent as the set size tends to infinity at fixed $k$. Over the reals and complexes this exponent is asymptotic to $\log k/\log\log k$ as $k\to\infty$. Both lower bounds hold uniformly in characteristic zero. The proof uses a moment inequality that controls additive dimension and multiplicative rank separately.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12680v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12680v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI] The Waldschmidt constant of the Klein configuration</title>
+      <link>https://hexagonmath.org/abs/2612.12674v2</link>
+      <guid isPermaLink="false">hexagon:2612.12674</guid>
+      <pubDate>Wed, 30 Dec 2026 23:23:45 +0000</pubDate>
+      <author>Daniel Cahill</author>
+      <description>&lt;p&gt;&lt;b&gt;Daniel Cahill&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: AI · Human understanding: partial · 11 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: resurgence · math.AG&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We prove that $28H-2E_4-5E_3$ is nef on the blowup of the complex projective plane at the $49$ singular points of the Klein arrangement, as conjectured by Bauer, Di Rocco, Harbourne, Huizenga, Seceleanu and Szemberg. It follows that the Waldschmidt constant of the reduced point ideal is $13/2$ and its asymptotic resurgence is $16/13$. The proof uses an explicit irreducible degree-$28$ form over $\mathbb F_{169}$ with orders $2$ at the $21$ quadruple points and $5$ at the $28$ triple points. A finite-jet argument proves the needed Bézout bound, and specialization of mixed-jet matrices transfers the inequality to every complex form, without a degree cutoff or a symmetry hypothesis. A uniform saturation estimate proved by elementary graded Rees-algebra patching yields resurgence. An accompanying Lean 4 formalization verifies the numerical curve criterion for the standard plane-blowup presentation, and the two exact invariants of the actual point ideal. This revised AI-assisted preprint gives a different, purely algebraic proof of the statements made in version 1.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12674v2"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12674v2"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[mixed] Equilateral sets on the flat Euclidean torus</title>
+      <link>https://hexagonmath.org/abs/2612.12591v1</link>
+      <guid isPermaLink="false">hexagon:2612.12591</guid>
+      <pubDate>Wed, 30 Dec 2026 20:53:03 +0000</pubDate>
+      <author>Ishan Singh</author>
+      <description>&lt;p&gt;&lt;b&gt;Ishan Singh&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: Codex · 12 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Ishan Jaztar Singh · math.MG, math.CO&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For every sufficiently large $d$ we construct an equilateral set of at least $d(\log d)^{1/40}$ points in the standard flat Euclidean torus of dimension $d$. This disproves the proposed linear bound for the Euclidean metric. We combine a signed construction on the circle with a finite field construction and correct the exceptional frequencies by short real coordinates.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12591v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12591v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[mixed] Arithmetic non-density on the core</title>
+      <link>https://hexagonmath.org/abs/2612.12580v1</link>
+      <guid isPermaLink="false">hexagon:2612.12580</guid>
+      <pubDate>Wed, 30 Dec 2026 20:23:34 +0000</pubDate>
+      <author>Ishan Singh</author>
+      <description>&lt;p&gt;&lt;b&gt;Ishan Singh&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Text: mixed · Human understanding: partial · Tools: Codex · 9 pages&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Ishan Jaztar Singh · math.NT, math.AG&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We deduce Campana&amp;#x27;s Conjecture 9.21, $\mathrm{IV}_A$, from the bounded-degree truncated Vojta inequality over number fields. A modification of the base controls intersections at contracted divisors. We pass to finitely generated fields by bounding degrees of specialized sections and interpolating on a fixed grid. The exceptional subset may depend on the field. In particular potential density implies specialness.&lt;/p&gt;&lt;p&gt;&lt;a href="https://hexagonmath.org/abs/2612.12580v1"&gt;Hexagon page&lt;/a&gt; · &lt;a href="https://hexagonmath.org/pdf/2612.12580v1"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[mixed] Integrality of isolated local systems with fixed boundary classes</title>
       <link>https://hexagonmath.org/abs/2612.12549v1</link>

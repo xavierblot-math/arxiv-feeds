@@ -1,10 +1,12 @@
-Last run with changes: 2026-12-30 19:56 UTC
-Works read: 600
+Last run with changes: 2026-12-31 01:22 UTC
+Works read: 500
 Still to read: nothing
-New works stored: 3
-Items in the feed: 36 (store: 36)
+New works stored: 5
+Items in the feed: 41 (store: 41)
 
 Matched this run (100 most recent at most):
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Integrality of isolated local systems with fixed boundary classes
-  2026-12-30 | KdV                                      | [mixed] Zero-Root Logarithmic-Bell and Syzygy-Graded Bilinear-Macaulay Lineari
-  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Freeness of Mellin transforms on the full comparison locus
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Products of sumsets with polynomially many multipliers
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Leading constants for simple and iterated sums and products
+  2026-12-30 | resurgence                               | [AI] The Waldschmidt constant of the Klein configuration
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Equilateral sets on the flat Euclidean torus
+  2026-12-30 | Ishan Jaztar Singh                       | [mixed] Arithmetic non-density on the core

@@ -1147,5 +1147,157 @@
   ],
   "understanding": "some",
   "withdrawn": false
+ },
+ "2612.12580": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12580",
+  "link": "https://hexagonmath.org/abs/2612.12580v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 9,
+  "pdf": "https://hexagonmath.org/pdf/2612.12580v1",
+  "seen": "2026-12-30T20:23:34.130000+00:00",
+  "summary": "We deduce Campana's Conjecture 9.21, $\\mathrm{IV}_A$, from the bounded-degree truncated Vojta inequality over number fields. A modification of the base controls intersections at contracted divisors. We pass to finitely generated fields by bounding degrees of specialized sections and interpolating on a fixed grid. The exceptional subset may depend on the field. In particular potential density implies specialness.",
+  "title": "Arithmetic non-density on the core",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.12591": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.MG",
+   "math.CO"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12591",
+  "link": "https://hexagonmath.org/abs/2612.12591v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 12,
+  "pdf": "https://hexagonmath.org/pdf/2612.12591v1",
+  "seen": "2026-12-30T20:53:03.975000+00:00",
+  "summary": "For every sufficiently large $d$ we construct an equilateral set of at least $d(\\log d)^{1/40}$ points in the standard flat Euclidean torus of dimension $d$. This disproves the proposed linear bound for the Euclidean metric. We combine a signed construction on the circle with a finite field construction and correct the exceptional frequencies by short real coordinates.",
+  "title": "Equilateral sets on the flat Euclidean torus",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.12674": {
+  "arxiv": null,
+  "authors": [
+   "Daniel Cahill"
+  ],
+  "cats": [
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "resurgence"
+   ]
+  },
+  "id": "2612.12674",
+  "link": "https://hexagonmath.org/abs/2612.12674v2",
+  "matched": [
+   "resurgence"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 11,
+  "pdf": "https://hexagonmath.org/pdf/2612.12674v2",
+  "seen": "2026-12-30T23:23:45.367000+00:00",
+  "summary": "We prove that $28H-2E_4-5E_3$ is nef on the blowup of the complex projective plane at the $49$ singular points of the Klein arrangement, as conjectured by Bauer, Di Rocco, Harbourne, Huizenga, Seceleanu and Szemberg. It follows that the Waldschmidt constant of the reduced point ideal is $13/2$ and its asymptotic resurgence is $16/13$. The proof uses an explicit irreducible degree-$28$ form over $\\mathbb F_{169}$ with orders $2$ at the $21$ quadruple points and $5$ at the $28$ triple points. A finite-jet argument proves the needed Bézout bound, and specialization of mixed-jet matrices transfers the inequality to every complex form, without a degree cutoff or a symmetry hypothesis. A uniform saturation estimate proved by elementary graded Rees-algebra patching yields resurgence. An accompanying Lean 4 formalization verifies the numerical curve criterion for the standard plane-blowup presentation, and the two exact invariants of the actual point ideal. This revised AI-assisted preprint gives a different, purely algebraic proof of the statements made in version 1.",
+  "title": "The Waldschmidt constant of the Klein configuration",
+  "tools": [],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.12680": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.CO",
+   "math.NT"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12680",
+  "link": "https://hexagonmath.org/abs/2612.12680v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 9,
+  "pdf": "https://hexagonmath.org/pdf/2612.12680v1",
+  "seen": "2026-12-30T23:38:28.714000+00:00",
+  "summary": "Over every characteristic-zero field, the logarithm of the minimum total number of subset sums and subset products of an $n$-element set is asymptotic to $(\\log n)^2/\\log\\log n$. For sums and products of $k$ elements with repetitions allowed, take the lower limiting exponent as the set size tends to infinity at fixed $k$. Over the reals and complexes this exponent is asymptotic to $\\log k/\\log\\log k$ as $k\\to\\infty$. Both lower bounds hold uniformly in characteristic zero. The proof uses a moment inequality that controls additive dimension and multiplicative rank separately.",
+  "title": "Leading constants for simple and iterated sums and products",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "some",
+  "withdrawn": false
+ },
+ "2612.12681": {
+  "arxiv": null,
+  "authors": [
+   "Ishan Singh"
+  ],
+  "cats": [
+   "math.CO",
+   "math.NT"
+  ],
+  "feeds": {
+   "mathphys": [
+    "Ishan Jaztar Singh"
+   ]
+  },
+  "id": "2612.12681",
+  "link": "https://hexagonmath.org/abs/2612.12681v1",
+  "matched": [
+   "Ishan Jaztar Singh"
+  ],
+  "origin": "mixed",
+  "pages": 9,
+  "pdf": "https://hexagonmath.org/pdf/2612.12681v1",
+  "seen": "2026-12-30T23:38:33.729000+00:00",
+  "summary": "Let $A,B$ be complex sets of size $n$, and let $T$ be a set of at most $n^C$ nonzero complex numbers. For every fixed $C,\\epsilon>0$ we prove $|T(A+B)|\\gg_{C,\\epsilon} |T|n^{1-\\epsilon}$. This gives near-quadratic growth for $A(A+A)$ and near-cubic growth for $(A+A)(A+A)(A+A)$. The proof combines entropy compression with height estimates over all places and a planar equal-distance bound.",
+  "title": "Products of sumsets with polynomially many multipliers",
+  "tools": [
+   "Codex"
+  ],
+  "understanding": "some",
+  "withdrawn": false
  }
 }
