@@ -4,14 +4,46 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Thu, 31 Dec 2026 09:31:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:05:01 +0000</lastBuildDate>
     <item>
-      <title>Frobenius-trivial bundles and variation of the local fundamental group schemes of curves in characteristic two</title>
-      <link>https://arxiv.org/abs/2612.48094</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.48094</guid>
-      <pubDate>Thu, 31 Dec 2026 09:31:03 +0000</pubDate>
-      <author>Lingguang Li, Shusuke Otabe, Lei Zhang</author>
-      <description>&lt;p&gt;&lt;b&gt;Lingguang Li, Shusuke Otabe, Lei Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli space of curves · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct parameter stacks of stable bundles with trivial determinant whose pullbacks under an iterate of Frobenius are trivial in every characteristic $p&amp;gt;0$ and for every rank $r\ge 2$. These stacks are of finite type, and their images in the moduli stack $\mathcal M_g$ of curves of genus $g\ge 2$ form an increasing sequence of constructible loci. In the case where $p=r=2$, we prove that these loci give rise to closed subsets of the moduli space of curves. We also establish that the least finite trivialization level is unbounded among ordinary genus-two curves over $\overline{\mathbb F}_2$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.48094"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+      <title>orbifold Landau-Ginzburg mirror symmetry for $x^p+y^q$</title>
+      <link>https://arxiv.org/abs/2612.49694</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49694</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
+      <author>Weiqiang He, Si Li</author>
+      <description>&lt;p&gt;&lt;b&gt;Weiqiang He, Si Li&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Givental · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;The Landau--Ginzburg/Landau--Ginzburg closed string mirror symmetry predicts the equivalence of FJRW theory for invertible singularities $W$ with the maximal diagonal symmetry $G_W$ and the Saito-Givenral theory of $W^T$. In this paper we study a matrix factorization version of orbifold Landau-Ginzburg mirror symmetry for the plane curve singularities $W=x^p+y^q$, $p,q\geq 2$, and every admissible diagonal symmetry group $G\subset G_W$. The $A$-model we study here is the Polishchuk--Vaintrob theory, constructed via matrix factorization and conjecturally equivalent to FJRW theory. The $B$-model is constructed from the noncommutative unfolding of the dual orbifold. We identify this $B$-model with Tu&amp;#x27;s categorical Saito theory and establish genus-zero mirror symmetry through WDVV reconstruction and explicit computations of four-point invariants involving broad and twisted sectors. We further prove generic semisimplicity, which yields the all-genus correspondence by Givental--Teleman reconstruction.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.49694"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nonperturbative topological recursion, all flux topological vertex, and ADKMV conjecture for toric Calabi-Yau 3-orbifolds</title>
+      <link>https://arxiv.org/abs/2612.50491</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50491</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
+      <author>Jinghao Yu, Zhengyu Zong</author>
+      <description>&lt;p&gt;&lt;b&gt;Jinghao Yu, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: topological recursion · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We identify the all-flux total partition function with nonperturbative topological recursion for a smooth semi-projective toric Calabi-Yau threefold with multiple outer Aganagic-Vafa branes. As an application, we prove the ADKMV integrability conjecture for toric Calabi-Yau 3-orbifolds by relating the partition function of the open Gromov-Witten invariants with the all-flux total partition function of its crepant resolution. In this process, one important ingredient is the Crepant Transformation Conjecture for toric Calabi-Yau 3-orbifolds.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50491"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From $tt^*$ bundles to Frobenius manifolds via holomorphic limits</title>
+      <link>https://arxiv.org/abs/2612.50753</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50753</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
+      <author>Huijun Fan, Jieran Wang</author>
+      <description>&lt;p&gt;&lt;b&gt;Huijun Fan, Jieran Wang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Frobenius manifold · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;In this paper we study the relation between the $tt^*$ geometry of a Landau--Ginzburg model and the Frobenius structure on the deformation space of its superpotential. By multiplying the superpotential by a complex parameter $\tau$, we obtain a family of $tt^*$ connections. We first consider $\tau$ and $\bar\tau$ as independent variables and study the limit as the latter tends to zero. For weighted homogeneous singularities with positive deformation weights, we prove the existence of this holomorphic limit under suitable regularity, harmonic comparison and flatness assumptions at small nonzero scales. We show that the class of the standard volume form is parallel for the limiting connection and yields the Frobenius structure associated with a primitive form. We also study the semi-classical limit as $|\tau|$ tends to infinity. Under uniform Morse and growth conditions on a complete K\&amp;quot;ahler manifold, we obtain an exponential estimate for the remainder in the normalized $tt^*$ metric and its first derivatives. We give a criterion for the two limiting Chern connections to coincide and show that they differ already for the universal unfolding of a cubic polynomial.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50753"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The moving point and the Virasoro equations for the Kiem--Li theory</title>
+      <link>https://arxiv.org/abs/2612.50762</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50762</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
+      <author>Hsian-Hua Tseng</author>
+      <description>&lt;p&gt;&lt;b&gt;Hsian-Hua Tseng&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Virasoro · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give an all-genus proof of the Virasoro equations for the Kiem--Li cosection operation with stabilization factor $|G|^g/\deg(\mathrm{st})$, the spin sign and the metric determined by the unit triple. The argument includes invariant broad states. We compare two specializations of a Koszul class over the third infinitesimal neighborhood of a moving point. On the ordinary fiber we identify the supported trace with the cosection operation by relative periods. On a nodal curve we compare the adjoints before substituting the gradient. The comparison gives the weighted residue diagonal even for singular matching matrices. An independent genus-one calculation with unit descendants determines the error introduced by division by the ordinary degree alone. For $W=X^3$ the two-unit coefficient of the second equation has error $4/9$. Transfer to the analytic broad-sector theory requires a separate comparison of graded descendant tensors.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50762"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Global Moduli and Kuranishi Diffusions: Re-centring, Weil-Petersson Brownian Motion and Equivariant Lifts</title>
+      <link>https://arxiv.org/abs/2612.50698</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50698</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
+      <author>Andrej Srakar</author>
+      <description>&lt;p&gt;&lt;b&gt;Andrej Srakar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli of curves · math.PR, math.AG, math.DG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A Kuranishi chart of a compact complex manifold carries a natural K\&amp;quot;ahler metric, the pull-back of the $L^2$ metric on Beltrami differentials, and hence a local Brownian motion. We ask whether these local diffusions descend to a canonical diffusion on a global moduli space, equivariantly under automorphisms and mapping classes. Taken literally, the answer is negative: a single metric agreeing with the chart metric centred at every point must be the Weil-Petersson metric $G$, and on Teichm\&amp;quot;uller spaces and Siegel spaces the chart metrics are flat while $G$ is not. On the other hand, the generator of the chart centred at $p$, evaluated at $p$, always equals $\frac12\Delta_G$. Consequently, the procedure converges to Weil-Petersson Brownian motion, which is equivariant and independent of the holomorphic gauge. We prove that this diffusion is conservative, recurrent and ergodic whenever $G$ is dominated by a complete finite-volume metric, which covers moduli of curves and of polarised Calabi--Yau manifolds although $G$ may be incomplete. In Kuranishi coordinates we expand the Weil--Petersson potential to fourth order and compare it with the chart metric. For elliptic curves there is a global equivariant holomorphic isometric lift into $\ell^2$, along which Brownian motion is a conformal martingale; no invariant such lift exists, and for abelian varieties of dimension at least two and polarised K3 surfaces there is not even a local one. Finally, without a polarisation there may be no equivariant diffusion at all: for complex tori of dimension $n\ge2$ no $SL(2n,\mathbb{Z})$-invariant non-degenerate diffusion coefficient exists.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50698"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Hirota equations and reduced multi-component KP integrability of total descendant potential</title>
@@ -20,6 +52,14 @@
       <pubDate>Thu, 31 Dec 2026 09:31:03 +0000</pubDate>
       <author>Guido Carlet, Johan van de Leur, Sergey Shadrin</author>
       <description>&lt;p&gt;&lt;b&gt;Guido Carlet, Johan van de Leur, Sergey Shadrin&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Frobenius manifold · nlin.SI, math-ph, math.DG, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We study the total descendant potentials of genus zero Hurwitz Dubrovin-Frobenius manifolds with arbitrary prescribed pole orders and the standard primary differential. We construct Hirota bilinear equations and identify the hierarchy obtained by fixing the logarithmic times with a reduction of the multi-component KP hierarchy. We derive Lax formulations in the form of multigraded Toda flows and of generalized constrained KP with logarithmic flows and Darboux transformations between lattice points.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.47417"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Frobenius-trivial bundles and variation of the local fundamental group schemes of curves in characteristic two</title>
+      <link>https://arxiv.org/abs/2612.48094</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.48094</guid>
+      <pubDate>Thu, 31 Dec 2026 09:31:03 +0000</pubDate>
+      <author>Lingguang Li, Shusuke Otabe, Lei Zhang</author>
+      <description>&lt;p&gt;&lt;b&gt;Lingguang Li, Shusuke Otabe, Lei Zhang&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli space of curves · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We construct parameter stacks of stable bundles with trivial determinant whose pullbacks under an iterate of Frobenius are trivial in every characteristic $p&amp;gt;0$ and for every rank $r\ge 2$. These stacks are of finite type, and their images in the moduli stack $\mathcal M_g$ of curves of genus $g\ge 2$ form an increasing sequence of constructible loci. In the case where $p=r=2$, we prove that these loci give rise to closed subsets of the moduli space of curves. We also establish that the least finite trivialization level is unbounded among ordinary genus-two curves over $\overline{\mathbb F}_2$.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.48094"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Topological Recursion, Crepant Transformation Conjecture, and Holomorphic Anomaly Equations</title>
