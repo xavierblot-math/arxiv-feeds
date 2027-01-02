@@ -1531,5 +1531,36 @@
   ],
   "understanding": "all",
   "withdrawn": false
+ },
+ "2701.01573": {
+  "arxiv": null,
+  "authors": [
+   "Junmin Yan"
+  ],
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ],
+  "feeds": {
+   "topics": [
+    "pointed curves"
+   ]
+  },
+  "id": "2701.01573",
+  "link": "https://hexagonmath.org/abs/2701.01573v1",
+  "matched": [
+   "pointed curves"
+  ],
+  "origin": "no-human-author-claimed",
+  "pages": 115,
+  "pdf": "https://hexagonmath.org/pdf/2701.01573v1",
+  "seen": "2027-01-02T10:19:01.220000+00:00",
+  "summary": "Let $(C,O)$ be a smooth pointed projective curve over an algebraically closed field, and let $R=k[C\\setminus\\{O\\}]$. We study the equation $x^2+y^2+f^2=Afxy$ in $R$, with prescribed $A,f$ and with the pole orders of $x$ and $y$ strictly smaller than that of $f$, up to interchange and simultaneous negation.\n\nWe give two geometric formulas for the number of solution classes, in terms of bounded relations in the Picard group of a quadratic order and rational intermediate fields of a function field extension.\n\nIn characteristic zero, for a nonzero constant coefficient, the sharp maximum at pole order $d$, as the pointed curve varies, is the number of distinct prime divisors of $d$. The least genera admitting two, three and four classes are respectively $1$, $15$ and $192$. For a nonconstant coefficient there are at most two classes. We characterize equality by means of pointed covers of hyperelliptic curves and principal divisors. In genus $g\\geq 2$, we determine the maximum pole order $12g-8$ in the two-class case and enumerate the pointed curves attaining it.\n\nWe also study fields of definition, simultaneous solubility, reduction and the behavior of solution classes under finite covers. In odd positive characteristic every positive number of geometric classes occurs.\n\nConversely, we show that the unicity locus in a bounded space of functions determines the pointed curve. In characteristic zero the sharp uniform bound for the normalized equation is $4g+2$ for $g\\geq 1$. For a nonconstant coefficient of pole order $a$, the bound $\\max\\{3a,a+4g+4\\}$ recovers both the pointed curve and the coefficient up to a scalar.",
+  "title": "Markoff Unicity on Curves",
+  "tools": [
+   "ChatGPT"
+  ],
+  "understanding": "some",
+  "withdrawn": false
  }
 }
