@@ -4,15 +4,7 @@
     <title>arXiv – Broad</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Fri, 01 Jan 2027 07:05:01 +0000</lastBuildDate>
-    <item>
-      <title>Nonperturbative topological recursion, all flux topological vertex, and ADKMV conjecture for toric Calabi-Yau 3-orbifolds</title>
-      <link>https://arxiv.org/abs/2612.50491</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.50491</guid>
-      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
-      <author>Jinghao Yu, Zhengyu Zong</author>
-      <description>&lt;p&gt;&lt;b&gt;Jinghao Yu, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We identify the all-flux total partition function with nonperturbative topological recursion for a smooth semi-projective toric Calabi-Yau threefold with multiple outer Aganagic-Vafa branes. As an application, we prove the ADKMV integrability conjecture for toric Calabi-Yau 3-orbifolds by relating the partition function of the open Gromov-Witten invariants with the all-flux total partition function of its crepant resolution. In this process, one important ingredient is the Crepant Transformation Conjecture for toric Calabi-Yau 3-orbifolds.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50491"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
+    <lastBuildDate>Sat, 02 Jan 2027 06:35:48 +0000</lastBuildDate>
     <item>
       <title>Asymptotic Analysis and Collision Dynamics for $N$-Soliton Solutions of the Defocusing Modified KdV equation on the Nonzero Background</title>
       <link>https://arxiv.org/abs/2612.49865</link>
@@ -20,6 +12,14 @@
       <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
       <author>Niansen Li, Tao Xu, Yuxin Yang, Alexey Slunyaev, Yuzhi Zhang, Min Li</author>
       <description>&lt;p&gt;&lt;b&gt;Niansen Li, Tao Xu, Yuxin Yang, Alexey Slunyaev, Yuzhi Zhang, Min Li&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: KdV, Korteweg-de Vries · nlin.SI · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;For the defocusing modified Korteweg-de Vries (mKdV) equation, we first establish the $N$-fold binary Darboux transformation (DT) and derive its $N$th-order solutions in the determinant form. Then, we perform a rigorous asymptotic analysis for the ordinary and hybrid $N$th-order solutions, which can describe the multi-soliton interactions on a constant pedestal and along a kink/anti-kink, respectively. Based on the explicit asymptotic expressions as $t\to\pm\infty$, we obtain the parametric conditions for real and regular asymptotic solitons, which are also necessary for the regularity of $N$-soliton solutions. Furthermore, we study the dynamics of $N$-soliton collisions based on the information of asymptotic solitons. Particularly for the hybrid solutions, we show that the asymptotic solitons exhibit a sign difference as $t\to\pm\infty$, and that the position shift induced by the collision of a soliton with the kink/anti-kink is one half of that caused by its collision with another soliton. We numerically construct the $N$-soliton solutions by the iterative DT algorithm, and demonstrate the collision scenarios within positive- and negative-soliton ensembles as well as the collisions of these ensembles in the presence of one kink/anti-kink. These results may be useful for further exploration of dynamical and statistical properties of soliton gases in the defocusing mKdV or Gardner framework.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.49865"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nonperturbative topological recursion, all flux topological vertex, and ADKMV conjecture for toric Calabi-Yau 3-orbifolds</title>
+      <link>https://arxiv.org/abs/2612.50491</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50491</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
+      <author>Jinghao Yu, Zhengyu Zong</author>
+      <description>&lt;p&gt;&lt;b&gt;Jinghao Yu, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Gromov-Witten · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We identify the all-flux total partition function with nonperturbative topological recursion for a smooth semi-projective toric Calabi-Yau threefold with multiple outer Aganagic-Vafa branes. As an application, we prove the ADKMV integrability conjecture for toric Calabi-Yau 3-orbifolds by relating the partition function of the open Gromov-Witten invariants with the all-flux total partition function of its crepant resolution. In this process, one important ingredient is the Crepant Transformation Conjecture for toric Calabi-Yau 3-orbifolds.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50491"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Integrable hierarchies of BKP type, conformal maps and inverse problem of potential theory</title>

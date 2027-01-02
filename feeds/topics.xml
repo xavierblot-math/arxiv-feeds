@@ -4,7 +4,7 @@
     <title>arXiv – Topics</title>
     <link>https://arxiv.org</link>
     <description>arXiv announcements (personal feed)</description>
-    <lastBuildDate>Fri, 01 Jan 2027 07:05:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:35:48 +0000</lastBuildDate>
     <item>
       <title>orbifold Landau-Ginzburg mirror symmetry for $x^p+y^q$</title>
       <link>https://arxiv.org/abs/2612.49694</link>
@@ -22,6 +22,14 @@
       <description>&lt;p&gt;&lt;b&gt;Jinghao Yu, Zhengyu Zong&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: topological recursion · math.AG, math-ph, math.MP · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We identify the all-flux total partition function with nonperturbative topological recursion for a smooth semi-projective toric Calabi-Yau threefold with multiple outer Aganagic-Vafa branes. As an application, we prove the ADKMV integrability conjecture for toric Calabi-Yau 3-orbifolds by relating the partition function of the open Gromov-Witten invariants with the all-flux total partition function of its crepant resolution. In this process, one important ingredient is the Crepant Transformation Conjecture for toric Calabi-Yau 3-orbifolds.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50491"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Global Moduli and Kuranishi Diffusions: Re-centring, Weil-Petersson Brownian Motion and Equivariant Lifts</title>
+      <link>https://arxiv.org/abs/2612.50698</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50698</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
+      <author>Andrej Srakar</author>
+      <description>&lt;p&gt;&lt;b&gt;Andrej Srakar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli of curves · math.PR, math.AG, math.DG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A Kuranishi chart of a compact complex manifold carries a natural K\&amp;quot;ahler metric, the pull-back of the $L^2$ metric on Beltrami differentials, and hence a local Brownian motion. We ask whether these local diffusions descend to a canonical diffusion on a global moduli space, equivariantly under automorphisms and mapping classes. Taken literally, the answer is negative: a single metric agreeing with the chart metric centred at every point must be the Weil-Petersson metric $G$, and on Teichm\&amp;quot;uller spaces and Siegel spaces the chart metrics are flat while $G$ is not. On the other hand, the generator of the chart centred at $p$, evaluated at $p$, always equals $\frac12\Delta_G$. Consequently, the procedure converges to Weil-Petersson Brownian motion, which is equivariant and independent of the holomorphic gauge. We prove that this diffusion is conservative, recurrent and ergodic whenever $G$ is dominated by a complete finite-volume metric, which covers moduli of curves and of polarised Calabi--Yau manifolds although $G$ may be incomplete. In Kuranishi coordinates we expand the Weil--Petersson potential to fourth order and compare it with the chart metric. For elliptic curves there is a global equivariant holomorphic isometric lift into $\ell^2$, along which Brownian motion is a conformal martingale; no invariant such lift exists, and for abelian varieties of dimension at least two and polarised K3 surfaces there is not even a local one. Finally, without a polarisation there may be no equivariant diffusion at all: for complex tori of dimension $n\ge2$ no $SL(2n,\mathbb{Z})$-invariant non-degenerate diffusion coefficient exists.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50698"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>From $tt^*$ bundles to Frobenius manifolds via holomorphic limits</title>
       <link>https://arxiv.org/abs/2612.50753</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.50753</guid>
@@ -36,14 +44,6 @@
       <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
       <author>Hsian-Hua Tseng</author>
       <description>&lt;p&gt;&lt;b&gt;Hsian-Hua Tseng&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Virasoro · math.AG · new&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We give an all-genus proof of the Virasoro equations for the Kiem--Li cosection operation with stabilization factor $|G|^g/\deg(\mathrm{st})$, the spin sign and the metric determined by the unit triple. The argument includes invariant broad states. We compare two specializations of a Koszul class over the third infinitesimal neighborhood of a moving point. On the ordinary fiber we identify the supported trace with the cosection operation by relative periods. On a nodal curve we compare the adjoints before substituting the gradient. The comparison gives the weighted residue diagonal even for singular matching matrices. An independent genus-one calculation with unit descendants determines the error introduced by division by the ordinary degree alone. For $W=X^3$ the two-unit coefficient of the second equation has error $4/9$. Transfer to the analytic broad-sector theory requires a separate comparison of graded descendant tensors.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50762"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Global Moduli and Kuranishi Diffusions: Re-centring, Weil-Petersson Brownian Motion and Equivariant Lifts</title>
-      <link>https://arxiv.org/abs/2612.50698</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.50698</guid>
-      <pubDate>Fri, 01 Jan 2027 07:04:36 +0000</pubDate>
-      <author>Andrej Srakar</author>
-      <description>&lt;p&gt;&lt;b&gt;Andrej Srakar&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: moduli of curves · math.PR, math.AG, math.DG · cross&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A Kuranishi chart of a compact complex manifold carries a natural K\&amp;quot;ahler metric, the pull-back of the $L^2$ metric on Beltrami differentials, and hence a local Brownian motion. We ask whether these local diffusions descend to a canonical diffusion on a global moduli space, equivariantly under automorphisms and mapping classes. Taken literally, the answer is negative: a single metric agreeing with the chart metric centred at every point must be the Weil-Petersson metric $G$, and on Teichm\&amp;quot;uller spaces and Siegel spaces the chart metrics are flat while $G$ is not. On the other hand, the generator of the chart centred at $p$, evaluated at $p$, always equals $\frac12\Delta_G$. Consequently, the procedure converges to Weil-Petersson Brownian motion, which is equivariant and independent of the holomorphic gauge. We prove that this diffusion is conservative, recurrent and ergodic whenever $G$ is dominated by a complete finite-volume metric, which covers moduli of curves and of polarised Calabi--Yau manifolds although $G$ may be incomplete. In Kuranishi coordinates we expand the Weil--Petersson potential to fourth order and compare it with the chart metric. For elliptic curves there is a global equivariant holomorphic isometric lift into $\ell^2$, along which Brownian motion is a conformal martingale; no invariant such lift exists, and for abelian varieties of dimension at least two and polarised K3 surfaces there is not even a local one. Finally, without a polarisation there may be no equivariant diffusion at all: for complex tori of dimension $n\ge2$ no $SL(2n,\mathbb{Z})$-invariant non-degenerate diffusion coefficient exists.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2612.50698"&gt;PDF&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Hirota equations and reduced multi-component KP integrability of total descendant potential</title>

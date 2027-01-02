@@ -1,21 +1,10 @@
-Last run: 2027-01-01 07:04 UTC
-Announcements downloaded: 459 (0 category feeds failed)
-New papers stored this run: 9
+Last run: 2027-01-02 06:35 UTC
+Announcements downloaded: 0 (0 category feeds failed)
+New papers stored this run: 0
 Missed days still to catch up: none
 
-ag             |   73 items |   4 new this run
+ag             |   73 items |   0 new this run
 amplituhedron  |    8 items |   0 new this run
-broad          |  158 items |   2 new this run
+broad          |  158 items |   0 new this run
 mathphys       |   43 items |   0 new this run
-topics         |  104 items |   5 new this run
-
-Matched this run:
-  Givental                                 | orbifold Landau-Ginzburg mirror symmetry for $x^p+y^q$
-  Gromov-Witten, topological recursion     | Nonperturbative topological recursion, all flux topological vertex, an
-  Samuel Grushevsky                        | Conormal Gauss maps of subvarieties of ${\mathcal A}_g$
-  Frobenius manifold                       | From $tt^*$ bundles to Frobenius manifolds via holomorphic limits
-  Samuel Grushevsky                        | Boundaries of subvarieties of ${\mathcal A}_g$, and vanishing theta gr
-  Hsian-Hua Tseng, Virasoro                | The moving point and the Virasoro equations for the Kiem--Li theory
-  Fenglong You                             | Relative mirror symmetry for varieties with nef anticanonical class an
-  moduli of curves                         | Global Moduli and Kuranishi Diffusions: Re-centring, Weil-Petersson Br
-  KdV, Korteweg-de Vries                   | Asymptotic Analysis and Collision Dynamics for $N$-Soliton Solutions o
+topics         |  104 items |   0 new this run
